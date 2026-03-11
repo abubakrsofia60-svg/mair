@@ -202,6 +202,39 @@
             transition: opacity 0.2s;
         }
         #mair-mobile-auth-link:hover { opacity: 0.7; }
+
+        /* ── Mobile top-bar: hidden on desktop, flex on mobile ── */
+        #mair-mobile-topbar { display: none !important; }
+        @media (max-width: 767px) {
+            #mair-mobile-topbar { display: flex !important; align-items: center; gap: 12px; }
+        }
+
+        /* ── Mobile menu: dropdown instead of slide-out drawer ── */
+        @media (max-width: 767px) {
+            #mobile-menu {
+                transform: none !important;
+                position: fixed !important;
+                top: 57px !important;
+                left: 0 !important; right: 0 !important;
+                width: 100% !important; height: auto !important;
+                max-height: 0 !important;
+                overflow: hidden !important;
+                border-right: none !important;
+                border-bottom: 1px solid #1a1a1a;
+                transition: max-height 0.35s ease !important;
+                padding: 0 !important;
+            }
+            #mobile-menu.open {
+                max-height: 85vh !important;
+                overflow-y: auto !important;
+            }
+            #mobile-menu > div {
+                padding: 1.25rem 1.5rem !important;
+            }
+            #menu-overlay {
+                top: 57px !important;
+            }
+        }
     `;
     document.head.appendChild(style);
 
@@ -400,27 +433,33 @@
         if (mobileMenuBtn) {
             const mobileTopBar = document.createElement('div');
             mobileTopBar.id = 'mair-mobile-topbar';
-            mobileTopBar.style.cssText = 'display:flex;align-items:center;gap:14px;margin-right:4px;';
+            // CSS controls display (none on desktop, flex on mobile)
             mobileTopBar.innerHTML = `
                 <!-- Cart icon -->
-                <a href="cart.html" id="mair-mob-cart" style="position:relative;display:flex;align-items:center;">
+                <a href="cart.html" id="mair-mob-cart" style="position:relative;display:flex;align-items:center;color:inherit;">
                     <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
                         <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
                     </svg>
-                    <span id="mair-mob-cart-count" style="display:none;position:absolute;top:-6px;right:-8px;min-width:18px;height:18px;border-radius:50%;background:#fff;color:#000;font-size:10px;font-weight:700;display:none;align-items:center;justify-content:center;line-height:1;padding:2px;"></span>
+                    <span id="mair-mob-cart-count" style="display:none;position:absolute;top:-6px;right:-8px;min-width:18px;height:18px;border-radius:50%;background:#fff;color:#000;font-size:10px;font-weight:700;align-items:center;justify-content:center;line-height:1;padding:2px;"></span>
                 </a>
                 <!-- Login / avatar -->
-                <button id="mair-mob-login-btn" style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid #444;padding:5px 10px;background:transparent;color:#f5f5f0;cursor:pointer;">Login</button>
-                <div id="mair-mob-user" style="display:none;align-items:center;gap:8px;">
-                    <div id="mair-mob-avatar" style="width:28px;height:28px;border-radius:50%;background:#2a2a2a;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;cursor:pointer;">?</div>
+                <button id="mair-mob-login-btn" style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid #555;padding:5px 10px;background:transparent;color:#f5f5f0;cursor:pointer;white-space:nowrap;">Login</button>
+                <div id="mair-mob-user" style="display:none;align-items:center;">
+                    <div id="mair-mob-avatar" style="width:28px;height:28px;border-radius:50%;background:#2a2a2a;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;cursor:pointer;border:1px solid #444;">?</div>
                 </div>
             `;
-            mobileMenuBtn.before(mobileTopBar);
+
+            // Insert the group WHERE the hamburger is, then move hamburger INTO the group
+            // This keeps cart+login+hamburger all together at the far right
+            mobileMenuBtn.parentNode.insertBefore(mobileTopBar, mobileMenuBtn);
+            mobileTopBar.appendChild(mobileMenuBtn); // hamburger is last item in group
 
             document.getElementById('mair-mob-login-btn').addEventListener('click', openModal);
-            document.getElementById('mair-mob-avatar').addEventListener('click', () => window.MairFirebase && window.MairFirebase.signOutUser());
+            document.getElementById('mair-mob-avatar').addEventListener('click', () => {
+                window.MairFirebase && window.MairFirebase.signOutUser();
+            });
 
-            // Sync cart count badge with existing cart-count spans
+            // Sync cart count badge
             function syncMobCartCount() {
                 const mainCount = document.getElementById('cart-count');
                 const mobCount = document.getElementById('mair-mob-cart-count');
@@ -434,7 +473,6 @@
                     }
                 }
             }
-            // Check periodically (cart count may update after page load)
             setInterval(syncMobCartCount, 800);
         }
 
