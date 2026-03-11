@@ -370,17 +370,15 @@
 
     // ── Inject Navbar Auth UI ─────────────────────────────────
     function injectNavbarAuth() {
-        // Desktop nav — Tailwind class 'md:flex' contains a colon which breaks
-        // CSS attribute selectors, so we find it programmatically instead.
+        // ── 1. Desktop nav auth (login / avatar chip) ─────────
         const desktopNav = Array.from(document.querySelectorAll('nav div')).find(el =>
             el.classList.contains('hidden') && el.classList.contains('items-center') && el.classList.contains('space-x-8')
         );
         if (desktopNav) {
-            // Build the auth wrapper
             const navAuth = document.createElement('div');
             navAuth.id = 'mair-nav-auth';
             navAuth.innerHTML = `
-                <span id="mair-nav-login-btn" class="hover-fade text-sm uppercase tracking-wider">Login</span>
+                <span id="mair-nav-login-btn" class="hover-fade text-sm uppercase tracking-wider cursor-pointer">Login</span>
                 <div id="mair-nav-user">
                     <div id="mair-nav-avatar" title="Account">?</div>
                     <span id="mair-nav-display-name"></span>
@@ -389,21 +387,58 @@
                     </div>
                 </div>
             `;
-            // Insert AFTER the Cart anchor
             const cartLink = desktopNav.querySelector('a[href="cart.html"]');
-            if (cartLink) {
-                cartLink.after(navAuth);
-            } else {
-                desktopNav.appendChild(navAuth);
-            }
+            if (cartLink) cartLink.after(navAuth);
+            else desktopNav.appendChild(navAuth);
 
             document.getElementById('mair-nav-login-btn').addEventListener('click', openModal);
-            document.getElementById('mair-nav-signout').addEventListener('click', () => {
-                window.MairFirebase.signOutUser();
-            });
+            document.getElementById('mair-nav-signout').addEventListener('click', () => window.MairFirebase.signOutUser());
         }
 
-        // Mobile nav — add after the last <a> in the mobile nav
+        // ── 2. Mobile top-bar: inject cart icon + login/avatar BEFORE hamburger ──
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        if (mobileMenuBtn) {
+            const mobileTopBar = document.createElement('div');
+            mobileTopBar.id = 'mair-mobile-topbar';
+            mobileTopBar.style.cssText = 'display:flex;align-items:center;gap:14px;margin-right:4px;';
+            mobileTopBar.innerHTML = `
+                <!-- Cart icon -->
+                <a href="cart.html" id="mair-mob-cart" style="position:relative;display:flex;align-items:center;">
+                    <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/>
+                    </svg>
+                    <span id="mair-mob-cart-count" style="display:none;position:absolute;top:-6px;right:-8px;min-width:18px;height:18px;border-radius:50%;background:#fff;color:#000;font-size:10px;font-weight:700;display:none;align-items:center;justify-content:center;line-height:1;padding:2px;"></span>
+                </a>
+                <!-- Login / avatar -->
+                <button id="mair-mob-login-btn" style="font-size:11px;text-transform:uppercase;letter-spacing:.08em;border:1px solid #444;padding:5px 10px;background:transparent;color:#f5f5f0;cursor:pointer;">Login</button>
+                <div id="mair-mob-user" style="display:none;align-items:center;gap:8px;">
+                    <div id="mair-mob-avatar" style="width:28px;height:28px;border-radius:50%;background:#2a2a2a;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;cursor:pointer;">?</div>
+                </div>
+            `;
+            mobileMenuBtn.before(mobileTopBar);
+
+            document.getElementById('mair-mob-login-btn').addEventListener('click', openModal);
+            document.getElementById('mair-mob-avatar').addEventListener('click', () => window.MairFirebase && window.MairFirebase.signOutUser());
+
+            // Sync cart count badge with existing cart-count spans
+            function syncMobCartCount() {
+                const mainCount = document.getElementById('cart-count');
+                const mobCount = document.getElementById('mair-mob-cart-count');
+                if (mainCount && mobCount) {
+                    const n = mainCount.textContent.trim();
+                    if (n && !mainCount.classList.contains('hidden')) {
+                        mobCount.textContent = n;
+                        mobCount.style.display = 'flex';
+                    } else {
+                        mobCount.style.display = 'none';
+                    }
+                }
+            }
+            // Check periodically (cart count may update after page load)
+            setInterval(syncMobCartCount, 800);
+        }
+
+        // ── 3. Mobile drawer — login/signout link ─────────────
         const mobileNav = document.querySelector('#mobile-menu nav');
         if (mobileNav) {
             const mobileAuthBtn = document.createElement('button');
@@ -411,7 +446,6 @@
             mobileAuthBtn.textContent = 'Login';
             mobileNav.appendChild(mobileAuthBtn);
             mobileAuthBtn.addEventListener('click', () => {
-                // Close mobile menu first
                 const mm = document.getElementById('mobile-menu');
                 const mo = document.getElementById('menu-overlay');
                 if (mm) mm.classList.remove('open');
@@ -424,28 +458,49 @@
 
     // ── Update navbar based on auth state ─────────────────────
     function updateNavAuth(user) {
+        // Desktop
         const loginBtn = document.getElementById('mair-nav-login-btn');
         const userChip = document.getElementById('mair-nav-user');
         const avatar = document.getElementById('mair-nav-avatar');
         const displayName = document.getElementById('mair-nav-display-name');
+        // Mobile drawer
         const mobileAuthBtn = document.getElementById('mair-mobile-auth-link');
+        // Mobile top-bar
+        const mobLoginBtn = document.getElementById('mair-mob-login-btn');
+        const mobUser = document.getElementById('mair-mob-user');
+        const mobAvatar = document.getElementById('mair-mob-avatar');
 
         if (user) {
-            // Logged in
-            if (loginBtn) loginBtn.style.display = 'none';
-            if (userChip) userChip.style.display = 'flex';
             const name = user.displayName || user.email || '';
             const initial = name.charAt(0).toUpperCase();
+            const short = (user.displayName || user.email || '').split(' ')[0];
+
+            // Desktop
+            if (loginBtn) loginBtn.style.display = 'none';
+            if (userChip) userChip.style.display = 'flex';
             if (avatar) avatar.textContent = initial;
-            if (displayName) displayName.textContent = (user.displayName || user.email || '').split(' ')[0];
+            if (displayName) displayName.textContent = short;
+
+            // Mobile top-bar
+            if (mobLoginBtn) mobLoginBtn.style.display = 'none';
+            if (mobUser) { mobUser.style.display = 'flex'; }
+            if (mobAvatar) mobAvatar.textContent = initial;
+
+            // Mobile drawer
             if (mobileAuthBtn) {
-                mobileAuthBtn.textContent = 'Sign Out';
+                mobileAuthBtn.textContent = 'Sign Out (' + short + ')';
                 mobileAuthBtn.onclick = () => window.MairFirebase.signOutUser();
             }
         } else {
-            // Logged out
+            // Desktop
             if (loginBtn) loginBtn.style.display = '';
             if (userChip) userChip.style.display = 'none';
+
+            // Mobile top-bar
+            if (mobLoginBtn) mobLoginBtn.style.display = '';
+            if (mobUser) mobUser.style.display = 'none';
+
+            // Mobile drawer
             if (mobileAuthBtn) {
                 mobileAuthBtn.textContent = 'Login';
                 mobileAuthBtn.onclick = () => {
