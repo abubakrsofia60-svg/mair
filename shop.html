@@ -162,6 +162,8 @@
     </style>
     <script src="products_clustered.js"></script>
     <script src="cart.js"></script>
+    <script src="firebase.js" defer></script>
+    <script src="auth-modal.js" defer></script>
 </head>
 
 <body class="bg-black text-beige">
@@ -371,7 +373,7 @@
 
             return `
             <div class="product-card group space-y-3" data-category="${cat}">
-                <a href="product.html?id=${encodedId}" class="block">
+                <a href="/product?id=${encodedId}" class="block">
                     <div class="image-placeholder aspect-square rounded-sm overflow-hidden mb-3 hover-scale grunge-overlay cursor-pointer">
                         <img 
                             src="${imgSrc}" 

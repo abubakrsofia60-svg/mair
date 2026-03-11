@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,7 +8,9 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&family=Dancing+Script:wght@400;600&display=swap"
+        rel="stylesheet">
     <style>
         body {
             font-family: 'Inter', sans-serif;
@@ -15,63 +18,81 @@
             color: #f5f5f0;
             overflow-x: hidden;
         }
+
         .heading-serif {
             font-family: 'Playfair Display', serif;
         }
+
         .text-beige {
             color: #f5f5f0;
         }
+
         .bg-charcoal {
             background-color: #1a1a1a;
         }
+
         .text-metallic {
             color: #c0c0c0;
         }
+
         .hover-scale {
             transition: transform 0.3s ease, opacity 0.3s ease;
         }
+
         .hover-scale:hover {
             transform: scale(1.02);
             opacity: 0.9;
         }
+
         .hover-fade {
             transition: opacity 0.3s ease;
         }
+
         .hover-fade:hover {
             opacity: 0.8;
         }
+
         .image-placeholder {
             background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
             border: 1px solid #333;
         }
+
         .grunge-overlay {
-            background-image: 
+            background-image:
                 radial-gradient(circle at 20% 50%, rgba(139, 90, 90, 0.03) 0%, transparent 50%),
                 radial-gradient(circle at 80% 80%, rgba(90, 122, 107, 0.03) 0%, transparent 50%);
         }
+
         .image-placeholder img {
             object-fit: cover;
             object-position: center;
         }
+
         .mobile-menu {
             transform: translateX(-100%);
             transition: transform 0.3s ease-in-out;
         }
+
         .mobile-menu.open {
             transform: translateX(0);
         }
+
         .menu-overlay {
             opacity: 0;
             visibility: hidden;
             transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
         }
+
         .menu-overlay.open {
             opacity: 1;
             visibility: visible;
         }
     </style>
     <script src="cart.js"></script>
+    <script src="firebase.js" defer></script>
+    <script src="auth-modal.js" defer></script>
 </head>
+
 <body class="bg-black text-beige">
     <!-- Navbar -->
     <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
@@ -83,43 +104,57 @@
                 <div class="hidden md:flex items-center space-x-8">
                     <a href="index.html" class="hover-fade text-sm uppercase tracking-wider">Home</a>
                     <a href="shop.html" class="hover-fade text-sm uppercase tracking-wider">Shop</a>
-                    <a href="collections.html" class="hover-fade text-sm uppercase tracking-wider border-b border-beige">Collections</a>
+                    <a href="collections.html"
+                        class="hover-fade text-sm uppercase tracking-wider border-b border-beige">Collections</a>
                     <a href="about.html" class="hover-fade text-sm uppercase tracking-wider">About</a>
                     <a href="contact.html" class="hover-fade text-sm uppercase tracking-wider">Contact</a>
-                    <a href="https://www.instagram.com/wear_mair/" target="_blank" class="hover-fade text-sm uppercase tracking-wider">Social</a>
+                    <a href="https://www.instagram.com/wear_mair/" target="_blank"
+                        class="hover-fade text-sm uppercase tracking-wider">Social</a>
                     <a href="cart.html" class="relative hover-fade text-sm uppercase tracking-wider flex items-center">
                         Cart
-                        <span id="cart-count" class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold rounded-full items-center justify-center"></span>
+                        <span id="cart-count"
+                            class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold rounded-full items-center justify-center"></span>
                     </a>
                 </div>
                 <button id="mobile-menu-btn" class="md:hidden text-beige p-2" aria-label="Toggle menu">
                     <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
                     </svg>
                     <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                        </path>
                     </svg>
                 </button>
             </div>
         </div>
         <!-- Mobile Menu -->
         <div id="menu-overlay" class="menu-overlay fixed inset-0 bg-black/80 z-40 md:hidden"></div>
-        <div id="mobile-menu" class="mobile-menu fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto">
+        <div id="mobile-menu"
+            class="mobile-menu fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto">
             <div class="p-6">
                 <div class="flex items-center justify-between mb-8">
                     <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">mair.</a>
                 </div>
                 <nav class="space-y-4">
-                    <a href="index.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Home</a>
-                    <a href="shop.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Shop</a>
-                    <a href="collections.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Collections</a>
-                    <a href="about.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">About</a>
-                    <a href="contact.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Contact</a>
-                    <a href="cart.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade flex items-center justify-between">
+                    <a href="index.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Home</a>
+                    <a href="shop.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Shop</a>
+                    <a href="collections.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Collections</a>
+                    <a href="about.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">About</a>
+                    <a href="contact.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Contact</a>
+                    <a href="cart.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade flex items-center justify-between">
                         Cart
-                        <span id="cart-count-mobile" class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold rounded-full items-center justify-center"></span>
+                        <span id="cart-count-mobile"
+                            class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold rounded-full items-center justify-center"></span>
                     </a>
-                    <a href="https://www.instagram.com/wear_mair/" target="_blank" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Social</a>
+                    <a href="https://www.instagram.com/wear_mair/" target="_blank"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Social</a>
                 </nav>
             </div>
         </div>
@@ -143,16 +178,20 @@
                 <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl font-bold">The First Piece</h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden shadow-2xl hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.49.jpeg" alt="The First Piece" class="w-full h-full object-cover">
+                <div
+                    class="image-placeholder aspect-square rounded-sm overflow-hidden shadow-2xl hover-scale grunge-overlay">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.49.jpeg" alt="The First Piece"
+                        class="w-full h-full object-cover">
                 </div>
                 <div class="space-y-6">
                     <p class="text-sm uppercase tracking-wider text-metallic">The very first piece ever created</p>
                     <h3 class="heading-serif text-2xl md:text-3xl lg:text-4xl font-bold">Where It All Began</h3>
                     <p class="text-base md:text-lg text-gray-300 leading-relaxed">
-                        This piece marks the beginning of the Mair journey. The first hand-painted wearable artwork that started it all, embodying the artistic vision and craftsmanship that defines our brand.
+                        This piece marks the beginning of the Mair journey. The first hand-painted wearable artwork that
+                        started it all, embodying the artistic vision and craftsmanship that defines our brand.
                     </p>
-                    <a href="contact.html" class="inline-block bg-white text-black px-6 py-3 md:px-8 md:py-4 uppercase tracking-wider text-sm font-bold hover-scale hover:bg-gray-100 transition-all duration-300 shadow-lg min-h-[44px] flex items-center justify-center">
+                    <a href="contact.html"
+                        class="inline-block bg-white text-black px-6 py-3 md:px-8 md:py-4 uppercase tracking-wider text-sm font-bold hover-scale hover:bg-gray-100 transition-all duration-300 shadow-lg min-h-[44px] flex items-center justify-center">
                         Inquire About This Piece
                     </a>
                 </div>
@@ -168,16 +207,21 @@
                 <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl font-bold">The Latest Creation</h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden shadow-2xl hover-scale grunge-overlay order-2 md:order-1">
-                    <img src="WhatsApp Image 2025-12-04 at 10.24.01.jpeg" alt="The Latest Creation" class="w-full h-full object-cover">
+                <div
+                    class="image-placeholder aspect-square rounded-sm overflow-hidden shadow-2xl hover-scale grunge-overlay order-2 md:order-1">
+                    <img src="WhatsApp Image 2025-12-04 at 10.24.01.jpeg" alt="The Latest Creation"
+                        class="w-full h-full object-cover">
                 </div>
                 <div class="space-y-6 order-1 md:order-2">
                     <p class="text-sm uppercase tracking-wider text-metallic">Our most recent piece</p>
                     <h3 class="heading-serif text-2xl md:text-3xl lg:text-4xl font-bold">The Latest Masterpiece</h3>
                     <p class="text-base md:text-lg text-gray-300 leading-relaxed">
-                        Our most recent creation represents the evolution of our craft. Showcasing refined techniques and artistic growth, this piece embodies where we are today while honoring the journey that brought us here.
+                        Our most recent creation represents the evolution of our craft. Showcasing refined techniques
+                        and artistic growth, this piece embodies where we are today while honoring the journey that
+                        brought us here.
                     </p>
-                    <a href="contact.html" class="inline-block bg-white text-black px-6 py-3 md:px-8 md:py-4 uppercase tracking-wider text-sm font-bold hover-scale hover:bg-gray-100 transition-all duration-300 shadow-lg min-h-[44px] flex items-center justify-center">
+                    <a href="contact.html"
+                        class="inline-block bg-white text-black px-6 py-3 md:px-8 md:py-4 uppercase tracking-wider text-sm font-bold hover-scale hover:bg-gray-100 transition-all duration-300 shadow-lg min-h-[44px] flex items-center justify-center">
                         Inquire About This Piece
                     </a>
                 </div>
@@ -191,7 +235,8 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-8 md:mb-12">
                 <div>
                     <a href="index.html" class="heading-serif text-2xl font-bold mb-4 block">mair.</a>
-                    <p class="text-gray-500 text-sm">Hand-painted wearable art. One-of-one pieces crafted with intention.</p>
+                    <p class="text-gray-500 text-sm">Hand-painted wearable art. One-of-one pieces crafted with
+                        intention.</p>
                 </div>
                 <div>
                     <h4 class="uppercase tracking-wider text-sm mb-4 text-metallic">Shop</h4>
@@ -258,6 +303,5 @@
         });
     </script>
 </body>
+
 </html>
-
-
