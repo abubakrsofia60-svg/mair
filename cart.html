@@ -9,30 +9,62 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&family=Dancing+Script:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400;500&display=swap"
         rel="stylesheet">
     <style>
+        :root {
+            --black: #0A0A0A;
+            --charcoal: #161616;
+            --graphite: #222222;
+            --cream: #F5F0EB;
+            --blush: #D4B5A8;
+            --dusty-rose: #C4938A;
+            --mauve: #9B7B7B;
+            --gold: #B8956A;
+            --warm-white: #FAF7F4;
+        }
+
+        * { border-radius: 0 !important; }
+
         body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0a0a0a;
-            color: #f5f5f0;
+            font-family: 'Jost', sans-serif;
+            font-weight: 300;
+            background-color: var(--black);
+            color: var(--cream);
             overflow-x: hidden;
         }
 
+        .font-logo { font-family: 'Special Elite', cursive; }
+
         .heading-serif {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            line-height: 1.05;
+        }
+
+        .font-label {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+        }
+
+        .handwritten {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            font-style: italic;
+            letter-spacing: 0.01em;
         }
 
         .text-beige {
-            color: #f5f5f0;
+            color: var(--cream);
         }
 
         .bg-charcoal {
-            background-color: #1a1a1a;
+            background-color: var(--charcoal);
         }
 
         .text-metallic {
-            color: #c0c0c0;
+            color: var(--blush);
         }
 
         .hover-scale {
@@ -53,20 +85,31 @@
         }
 
         .image-placeholder {
-            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
-            border: 1px solid #333;
+            background: linear-gradient(135deg, var(--graphite) 0%, var(--charcoal) 100%);
+            border: 1px solid rgba(255,255,255,0.06);
         }
 
         .grunge-overlay {
             background-image:
-                radial-gradient(circle at 20% 50%, rgba(139, 90, 90, 0.03) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(90, 122, 107, 0.03) 0%, transparent 50%);
+                radial-gradient(circle at 20% 50%, rgba(196,147,138,0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(184,149,106,0.03) 0%, transparent 50%);
         }
 
         .image-placeholder img {
             object-fit: cover;
             object-position: center;
+            filter: grayscale(0.15);
+            transition: transform 0.6s ease;
         }
+
+        .image-placeholder:hover img { transform: scale(1.03); }
+
+        nav a {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.25em;
+            font-size: 10px;
+        }
+        nav .font-logo { font-size: 22px; letter-spacing: 0.02em; }
 
         .mobile-menu {
             transform: translateX(-100%);
@@ -125,7 +168,7 @@
     <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
         <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4">
             <div class="flex items-center justify-between">
-                <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">
+                <a href="index.html" class="font-logo text-2xl tracking-tight">
                     mair.
                 </a>
                 <div class="hidden md:flex items-center space-x-8">
@@ -161,7 +204,7 @@
             class="mobile-menu fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto">
             <div class="p-6">
                 <div class="flex items-center justify-between mb-8">
-                    <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">mair.</a>
+                    <a href="index.html" class="font-logo text-2xl tracking-tight">mair.</a>
                 </div>
                 <nav class="space-y-4">
                     <a href="index.html"
@@ -296,7 +339,7 @@
         <div class="max-w-7xl mx-auto">
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-8 md:mb-12">
                 <div>
-                    <a href="index.html" class="heading-serif text-2xl font-bold mb-4 block">mair.</a>
+                    <a href="index.html" class="font-logo text-2xl mb-4 block">mair.</a>
                     <p class="text-gray-500 text-sm">Hand-painted wearable art. One-of-one pieces crafted with
                         intention.</p>
                 </div>
