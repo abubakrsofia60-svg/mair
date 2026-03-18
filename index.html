@@ -90,7 +90,16 @@
         .carousel-dot { width: 20px; height: 2px; background: rgba(245,240,235,0.25); transition: all 0.4s ease; cursor: pointer; }
         .carousel-dot.active { background: var(--cream); width: 32px; }
         /* Announcement bar */
-        .announce-bar { font-family: 'Cinzel', serif; letter-spacing: 0.2em; font-size: 9px; }
+        .announce-bar {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.2em;
+            font-size: 9px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 60;
+        }
         /* Email capture */
         .email-input { background: transparent; border: 1px solid rgba(245,240,235,0.3); color: var(--cream); font-family: 'Jost', sans-serif; font-weight: 300; outline: none; padding: 14px 20px; width: 100%; }
         .email-input::placeholder { color: var(--mauve); }
@@ -104,11 +113,11 @@
 
 <body class="bg-black text-beige">
     <!-- Announcement Bar -->
-    <div class="announce-bar w-full text-center py-2 px-4" style="background:var(--graphite);color:var(--blush);">
+    <div id="announce-bar" class="announce-bar w-full text-center py-2 px-4" style="background:var(--graphite);color:var(--blush);">
         Free shipping on orders above ₹999 &nbsp;·&nbsp; All pieces are one-of-one &nbsp;·&nbsp; Custom commissions open
     </div>
     <!-- Navbar -->
-    <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900" style="top:33px;">
+    <nav id="main-nav" class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
         <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4">
             <div class="flex items-center justify-between">
                 <a href="index.html" class="font-logo text-2xl tracking-tight">
@@ -174,14 +183,14 @@
     </nav>
 
     <!-- Hero Section with Carousel -->
-    <section class="hero-carousel" style="margin-top:33px;min-height:90vh;display:flex;flex-direction:column;">
+    <section class="hero-carousel" style="min-height:90vh;display:flex;flex-direction:column;">
         <div class="relative flex-1" style="min-height:90vh;">
-            <!-- Slide 1: Metal Jewellery -->
+            <!-- Slide 1: Pendants -->
             <div class="carousel-slide active" id="slide-0">
                 <div class="grid md:grid-cols-2" style="min-height:90vh;">
                     <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
-                        <img src="Mair%20Website%20ABUBAKAR%20copy/Necklaces/IMG_0384.JPG" alt="Metal Jewellery" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
-                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">01 — Metal Jewellery</p></div>
+                        <img src="Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0373.JPG" alt="Pendants" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">01 — Pendants</p></div>
                     </div>
                     <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
                         <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
@@ -192,12 +201,12 @@
                     </div>
                 </div>
             </div>
-            <!-- Slide 2: Clay -->
+            <!-- Slide 2: Rings -->
             <div class="carousel-slide" id="slide-1">
                 <div class="grid md:grid-cols-2" style="min-height:90vh;">
                     <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
-                        <img src="WhatsApp%20Image%202025-12-03%20at%2008.45.54%20%281%29.jpeg" alt="Clay" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
-                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">02 — Clay Pieces</p></div>
+                        <img src="Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0063.JPG" alt="Rings" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">02 — Rings</p></div>
                     </div>
                     <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
                         <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
@@ -208,12 +217,12 @@
                     </div>
                 </div>
             </div>
-            <!-- Slide 3: Apparel -->
+            <!-- Slide 3: Lighter Cases -->
             <div class="carousel-slide" id="slide-2">
                 <div class="grid md:grid-cols-2" style="min-height:90vh;">
                     <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
-                        <img src="WhatsApp%20Image%202025-12-04%20at%2010.24.01.jpeg" alt="Apparel" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
-                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">03 — Apparel</p></div>
+                        <img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png" alt="Lighter Cases" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">03 — Lighter Cases</p></div>
                     </div>
                     <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
                         <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
@@ -224,12 +233,12 @@
                     </div>
                 </div>
             </div>
-            <!-- Slide 4: Lighter Cases -->
+            <!-- Slide 4: Leather Bands -->
             <div class="carousel-slide" id="slide-3">
                 <div class="grid md:grid-cols-2" style="min-height:90vh;">
                     <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
-                        <img src="Mair%20Website%20ABUBAKAR%20copy/Lighter%20case/DSC00034.png" alt="Lighter Cases" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
-                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">04 — Lighter Cases</p></div>
+                        <img src="Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2057%2018%20PM-Photoroom.JPG" alt="Leather Bands" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">04 — Leather Bands</p></div>
                     </div>
                     <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
                         <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
@@ -266,7 +275,7 @@
                 </a>
                 <a href="shop.html" class="group cursor-pointer">
                     <div class="image-placeholder aspect-[3/4] overflow-hidden mb-4 grunge-overlay">
-                        <img src="Mair%20Website%20ABUBAKAR%20copy/Lighter%20case/DSC00027.png" alt="Lighter Cases" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                        <img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png" alt="Lighter Cases" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                     </div>
                     <h3 class="heading-serif text-lg mb-1">Lighter Cases</h3>
                     <p style="color:var(--mauve);font-size:12px;margin-bottom:4px;">Everyday carry, turned into art.</p>
@@ -282,7 +291,7 @@
                 </a>
                 <a href="shop.html" class="group cursor-pointer">
                     <div class="image-placeholder aspect-[3/4] overflow-hidden mb-4 grunge-overlay">
-                        <img src="Mair%20Website%20ABUBAKAR%20copy/Full%20finger%20flame/IMG_0001.JPG" alt="Metal Jewellery" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                        <img src="Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0063.JPG" alt="Metal Jewellery" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                     </div>
                     <h3 class="heading-serif text-lg mb-1">Metal Jewellery</h3>
                     <p style="color:var(--mauve);font-size:12px;margin-bottom:4px;">Alloy pieces with anti-tarnish finish.</p>
@@ -517,6 +526,19 @@
             document.getElementById('email-thanks').style.display = 'block';
             document.getElementById('email-signup').value = '';
         }
+
+        // Header spacing (announcement + fixed nav)
+        function updateHeaderSpacing() {
+            const bar = document.getElementById('announce-bar');
+            const nav = document.getElementById('main-nav');
+            if (!bar || !nav) return;
+            const barH = bar.offsetHeight || 0;
+            nav.style.top = barH + 'px';
+            document.body.style.paddingTop = (barH + nav.offsetHeight) + 'px';
+        }
+        window.addEventListener('resize', updateHeaderSpacing);
+        document.addEventListener('DOMContentLoaded', updateHeaderSpacing);
+        updateHeaderSpacing();
     </script>
 </body>
 
