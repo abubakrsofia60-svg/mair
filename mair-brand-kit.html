@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mair. — Brand Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0A0A0A;
+    --charcoal: #161616;
+    --graphite: #222222;
+    --cream: #F5F0EB;
+    --blush: #D4B5A8;
+    --dusty-rose: #C4938A;
+    --mauve: #9B7B7B;
+    --warm-white: #FAF7F4;
+    --gold: #B8956A;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #F2EDE8; font-family: 'Jost', sans-serif; color: var(--black); font-size: 14px; }
+  .page { width: 1200px; margin: 0 auto; padding: 80px 60px; }
+  .section { margin-bottom: 100px; }
+  .section-label { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 0.35em; text-transform: uppercase; color: var(--mauve); margin-bottom: 8px; }
+  .section-title { font-family: 'Cormorant Garamond', serif; font-size: 13px; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--black); border-bottom: 1px solid rgba(0,0,0,0.12); padding-bottom: 16px; margin-bottom: 48px; }
+  hr.divider { border: none; border-top: 1px solid rgba(0,0,0,0.08); margin: 100px 0; }
+
+  /* COVER */
+  .cover { background: var(--black); min-height: 520px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 28px; margin-bottom: 100px; position: relative; overflow: hidden; }
+  .cover::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 25% 60%, rgba(196,147,138,0.1) 0%, transparent 55%), radial-gradient(ellipse at 75% 30%, rgba(184,149,106,0.07) 0%, transparent 50%); }
+  .brand-logo { font-family: 'Special Elite', cursive; font-size: 100px; color: #FFFFFF; letter-spacing: 0.02em; line-height: 1; position: relative; z-index: 1; }
+  .cover-rule { width: 80px; height: 1px; background: rgba(212,181,168,0.35); position: relative; z-index: 1; }
+  .cover-sub { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 0.45em; text-transform: uppercase; color: var(--blush); position: relative; z-index: 1; }
+  .cover-tagline { font-family: 'Cormorant Garamond', serif; font-size: 17px; font-style: italic; font-weight: 300; color: rgba(245,240,235,0.4); letter-spacing: 0.05em; position: relative; z-index: 1; text-align: center; }
+
+  /* LOGO */
+  .logo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-bottom: 24px; }
+  .logo-box { padding: 70px 40px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; }
+  .logo-white { font-family: 'Special Elite', cursive; font-size: 64px; color: #FFFFFF; line-height: 1; }
+  .logo-blush { font-family: 'Special Elite', cursive; font-size: 64px; color: var(--blush); line-height: 1; }
+  .logo-black { font-family: 'Special Elite', cursive; font-size: 64px; color: #0A0A0A; line-height: 1; }
+  .logo-note { font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.25em; text-transform: uppercase; }
+
+  .logo-rules { background: var(--warm-white); border: 1px solid rgba(0,0,0,0.06); padding: 36px 40px; display: grid; grid-template-columns: repeat(3,1fr); gap: 32px; }
+  .rule-title { font-size: 11px; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 10px; }
+  .rule-text { font-size: 12px; font-weight: 300; color: var(--mauve); line-height: 1.8; }
+
+  .logo-donts { margin-top: 24px; background: var(--black); padding: 36px 40px; }
+  .donts-title { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--dusty-rose); margin-bottom: 24px; }
+  .donts-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; }
+  .dont-box { background: var(--graphite); padding: 32px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; position: relative; }
+  .dont-box::after { content: '✕'; position: absolute; top: 10px; right: 12px; font-size: 10px; color: var(--dusty-rose); }
+  .dont-label { font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(245,240,235,0.3); text-align: center; line-height: 1.6; }
+
+  /* COLOURS */
+  .colors-grid { display: grid; grid-template-columns: repeat(7,1fr); gap: 0; margin-bottom: 24px; }
+  .swatch { aspect-ratio: 1/1.7; display: flex; flex-direction: column; justify-content: flex-end; padding: 14px 12px; }
+  .sw-name { font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 500; margin-bottom: 3px; }
+  .sw-hex { font-family: 'Jost', sans-serif; font-size: 9px; font-weight: 300; opacity: 0.65; margin-bottom: 2px; }
+  .sw-role { font-family: 'Cinzel', serif; font-size: 7px; letter-spacing: 0.15em; text-transform: uppercase; opacity: 0.45; }
+
+  /* TYPOGRAPHY */
+  .type-row { display: grid; grid-template-columns: 200px 1fr; gap: 48px; align-items: start; padding: 52px 0; border-bottom: 1px solid rgba(0,0,0,0.07); }
+  .type-row:last-child { border-bottom: none; }
+  .type-meta-name { font-family: 'Jost', sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 10px; }
+  .type-meta-use { font-size: 11px; font-weight: 300; color: var(--mauve); line-height: 2; }
+  .type-google-tag { display: inline-block; margin-top: 14px; font-size: 8px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(0,0,0,0.3); border: 1px solid rgba(0,0,0,0.12); padding: 4px 10px; font-family: 'Cinzel', serif; }
+  .sample-logo { font-family: 'Special Elite', cursive; font-size: 80px; color: var(--black); line-height: 1; }
+  .sample-display { font-family: 'Cormorant Garamond', serif; font-size: 68px; font-weight: 300; line-height: 0.95; letter-spacing: -0.02em; }
+  .sample-display em { font-style: italic; color: var(--dusty-rose); }
+  .sample-cinzel { font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 0.35em; text-transform: uppercase; color: var(--black); line-height: 2.2; }
+  .sample-body { font-family: 'Jost', sans-serif; font-size: 17px; font-weight: 300; line-height: 1.85; color: var(--charcoal); max-width: 520px; }
+  .type-scale { background: var(--black); padding: 60px; margin-top: 48px; }
+  .scale-row { display: flex; align-items: baseline; gap: 32px; padding: 18px 0; border-bottom: 1px solid rgba(255,255,255,0.04); }
+  .scale-row:last-child { border-bottom: none; }
+  .scale-tag { font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--mauve); width: 88px; flex-shrink: 0; }
+
+  /* AESTHETIC */
+  .aes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .aes-side { padding: 64px 52px; }
+  .aes-label { font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.35em; text-transform: uppercase; margin-bottom: 24px; }
+  .aes-title { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 300; line-height: 1.25; }
+  .aes-desc { font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 300; line-height: 1.9; margin-top: 24px; }
+  .aes-tags { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .aes-tag { font-family: 'Cinzel', serif; font-size: 7px; letter-spacing: 0.2em; text-transform: uppercase; padding: 6px 12px; }
+  .tag-e { border: 1px solid rgba(196,147,138,0.25); color: var(--blush); }
+  .tag-s { border: 1px solid rgba(155,123,123,0.3); color: var(--mauve); }
+
+  /* VOICE */
+  .voice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+  .voice-col { padding: 52px; }
+  .voice-head { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; margin-bottom: 32px; }
+  .voice-item { font-family: 'Jost', sans-serif; font-size: 13px; font-weight: 300; color: rgba(245,240,235,0.6); line-height: 1.8; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; gap: 14px; }
+  .voice-item:last-child { border-bottom: none; }
+
+  /* COMPONENTS */
+  .comp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+  .comp-label { font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--mauve); margin-bottom: 20px; }
+  .btn-p { display: block; width: fit-content; background: var(--black); color: var(--cream); padding: 16px 40px; font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 400; letter-spacing: 0.25em; text-transform: uppercase; border: 2px solid var(--black); margin-bottom: 12px; }
+  .btn-g { display: block; width: fit-content; background: transparent; color: var(--black); padding: 16px 40px; font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 400; letter-spacing: 0.25em; text-transform: uppercase; border: 1px solid rgba(0,0,0,0.22); margin-bottom: 12px; }
+  .btn-r { display: block; width: fit-content; background: var(--dusty-rose); color: var(--warm-white); padding: 16px 40px; font-family: 'Jost', sans-serif; font-size: 10px; font-weight: 400; letter-spacing: 0.25em; text-transform: uppercase; }
+  .badge { display: inline-block; font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.2em; text-transform: uppercase; padding: 5px 12px; margin: 4px; }
+  .b-dark { background: var(--black); color: var(--blush); }
+  .b-rose { background: var(--dusty-rose); color: var(--warm-white); }
+  .b-outline { border: 1px solid rgba(0,0,0,0.18); color: var(--mauve); }
+
+  /* CODE */
+  .code-box { background: var(--black); padding: 60px; }
+  .code-block { margin-bottom: 48px; }
+  .code-block:last-child { margin-bottom: 0; }
+  .code-t { font-family: 'Cinzel', serif; font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--blush); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid rgba(212,181,168,0.12); }
+  .code-s { font-family: 'Courier New', monospace; font-size: 12px; background: rgba(255,255,255,0.04); border-left: 2px solid var(--dusty-rose); padding: 18px 22px; color: rgba(245,240,235,0.7); line-height: 1.9; margin-top: 12px; white-space: pre-wrap; }
+
+  .kit-foot { background: var(--black); padding: 40px 60px; display: flex; justify-content: space-between; align-items: center; margin-top: 100px; }
+  .kit-foot-logo { font-family: 'Special Elite', cursive; font-size: 32px; color: #FFFFFF; }
+  .kit-foot-text { font-family: 'Cinzel', serif; font-size: 8px; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(245,240,235,0.22); }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- COVER -->
+  <div class="cover">
+    <div class="cover-rule"></div>
+    <div class="brand-logo">mair.</div>
+    <div class="cover-sub">Brand Identity Kit · 2026</div>
+    <div class="cover-rule"></div>
+    <div class="cover-tagline">You were never meant to wear what everyone else is wearing.</div>
+  </div>
+
+  <!-- 01 LOGO -->
+  <div class="section">
+    <p class="section-label">01</p>
+    <p class="section-title">Logo & Wordmark</p>
+
+    <div class="logo-grid">
+      <div class="logo-box" style="background:#0A0A0A;">
+        <div class="logo-white">mair.</div>
+        <div class="logo-note" style="color:rgba(255,255,255,0.22);">Primary · White on Black</div>
+      </div>
+      <div class="logo-box" style="background:#1C1C1C;">
+        <div class="logo-blush">mair.</div>
+        <div class="logo-note" style="color:rgba(255,255,255,0.22);">Alternate · Blush on Dark</div>
+      </div>
+      <div class="logo-box" style="background:var(--warm-white);border:1px solid rgba(0,0,0,0.07);">
+        <div class="logo-black">mair.</div>
+        <div class="logo-note" style="color:rgba(0,0,0,0.3);">Reversed · Black on Light</div>
+      </div>
+    </div>
+
+    <div class="logo-rules">
+      <div style="grid-column:1/-1;margin-bottom:8px;"><p style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:var(--mauve);">Logo Rules</p></div>
+      <div><p class="rule-title">Font: Special Elite only</p><p class="rule-text">The logo is always set in Special Elite. No other font is ever used for the wordmark — not even Cormorant Garamond.</p></div>
+      <div><p class="rule-title">Always lowercase. Always a period.</p><p class="rule-text">It is <em style="font-family:'Special Elite',cursive;">mair.</em> — never MAIR, never Mair, never mair without the period. The period is not punctuation. It is part of the logo.</p></div>
+      <div><p class="rule-title">Primary is white on black</p><p class="rule-text">Default logo is always white on black. Only use the black version when no dark background is available. The blush version is for editorial moments only.</p></div>
+    </div>
+
+    <div class="logo-donts">
+      <p class="donts-title">Never Do This</p>
+      <div class="donts-grid">
+        <div class="dont-box">
+          <span style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:rgba(245,240,235,0.25);">mair.</span>
+          <p class="dont-label">Wrong font<br>(Cormorant)</p>
+        </div>
+        <div class="dont-box">
+          <span style="font-family:'Special Elite',cursive;font-size:36px;color:var(--gold);">mair.</span>
+          <p class="dont-label">Wrong colour<br>(not white/black)</p>
+        </div>
+        <div class="dont-box">
+          <span style="font-family:'Special Elite',cursive;font-size:36px;color:#fff;letter-spacing:0.4em;">mair.</span>
+          <p class="dont-label">Over-spaced<br>letters</p>
+        </div>
+        <div class="dont-box">
+          <span style="font-family:'Special Elite',cursive;font-size:36px;color:#fff;">MAIR.</span>
+          <p class="dont-label">Uppercase<br>wordmark</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 02 COLOURS -->
+  <div class="section">
+    <p class="section-label">02</p>
+    <p class="section-title">Colour Palette</p>
+    <div class="colors-grid">
+      <div class="swatch" style="background:#0A0A0A;"><span class="sw-name" style="color:#F5F0EB;">Void</span><span class="sw-hex" style="color:#F5F0EB;">#0A0A0A</span><span class="sw-role" style="color:#F5F0EB;">Primary BG</span></div>
+      <div class="swatch" style="background:#222222;"><span class="sw-name" style="color:#F5F0EB;">Graphite</span><span class="sw-hex" style="color:#F5F0EB;">#222222</span><span class="sw-role" style="color:#F5F0EB;">Cards / UI</span></div>
+      <div class="swatch" style="background:#F5F0EB;border:1px solid rgba(0,0,0,0.06);"><span class="sw-name" style="color:#0A0A0A;">Parchment</span><span class="sw-hex" style="color:#0A0A0A;">#F5F0EB</span><span class="sw-role" style="color:#0A0A0A;">Text on Dark</span></div>
+      <div class="swatch" style="background:#D4B5A8;"><span class="sw-name" style="color:#0A0A0A;">Blush</span><span class="sw-hex" style="color:#0A0A0A;">#D4B5A8</span><span class="sw-role" style="color:#0A0A0A;">Soft Accent</span></div>
+      <div class="swatch" style="background:#C4938A;"><span class="sw-name" style="color:#FAF7F4;">Dusty Rose</span><span class="sw-hex" style="color:#FAF7F4;">#C4938A</span><span class="sw-role" style="color:#FAF7F4;">CTAs / Price</span></div>
+      <div class="swatch" style="background:#9B7B7B;"><span class="sw-name" style="color:#FAF7F4;">Mauve</span><span class="sw-hex" style="color:#FAF7F4;">#9B7B7B</span><span class="sw-role" style="color:#FAF7F4;">Labels / Meta</span></div>
+      <div class="swatch" style="background:#B8956A;"><span class="sw-name" style="color:#FAF7F4;">Antique Gold</span><span class="sw-hex" style="color:#FAF7F4;">#B8956A</span><span class="sw-role" style="color:#FAF7F4;">Jewellery Only</span></div>
+    </div>
+    <div style="background:var(--warm-white);border:1px solid rgba(0,0,0,0.06);padding:36px 40px;display:grid;grid-template-columns:1fr 1fr;gap:32px;">
+      <div><p style="font-size:11px;font-weight:500;margin-bottom:10px;">Why near-black backgrounds</p><p style="font-size:12px;font-weight:300;color:var(--mauve);line-height:1.9;">Black signals exclusivity and rarity. Everything placed on it feels intentional. Your customer is not mainstream — the palette communicates that before they read a word.</p></div>
+      <div><p style="font-size:11px;font-weight:500;margin-bottom:10px;">Why dusty rose and blush</p><p style="font-size:12px;font-weight:300;color:var(--mauve);line-height:1.9;">These bridge your two worlds — gothic lighter cases and Barbie jeans. Same palette, totally different moods. The brand holds both without contradiction.</p></div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 03 TYPOGRAPHY -->
+  <div class="section">
+    <p class="section-label">03</p>
+    <p class="section-title">Typography System</p>
+
+    <div class="type-row">
+      <div><p class="type-meta-name">Special Elite</p><p class="type-meta-use">Logo only<br>Wordmark only<br>Never for body or headings</p><span class="type-google-tag">Google Fonts · Free</span></div>
+      <div>
+        <div class="sample-logo">mair.</div>
+        <p style="font-family:'Jost',sans-serif;font-size:12px;font-weight:300;color:var(--mauve);margin-top:16px;line-height:1.8;">Special Elite gives mair. its typewriter-meets-editorial character. Worn, intentional, human — exactly what handmade should feel like. Reserved strictly for the logo. Using it elsewhere dilutes it completely.</p>
+      </div>
+    </div>
+
+    <div class="type-row">
+      <div><p class="type-meta-name">Cormorant Garamond</p><p class="type-meta-use">Page headlines<br>Hero text<br>Product names<br>Brand statement<br>Pull quotes</p><span class="type-google-tag">Google Fonts · Free</span></div>
+      <div><div class="sample-display">Art you<br>can <em>wear.</em></div></div>
+    </div>
+
+    <div class="type-row">
+      <div><p class="type-meta-name">Cinzel</p><p class="type-meta-use">Section labels<br>Navigation<br>Product badges<br>Category tags<br>All-caps moments</p><span class="type-google-tag">Google Fonts · Free</span></div>
+      <div style="padding-top:10px;">
+        <p class="sample-cinzel">Handmade in Mumbai · Est. 2020</p>
+        <p class="sample-cinzel" style="margin-top:4px;">One of One · Never Repeated</p>
+        <p class="sample-cinzel" style="margin-top:4px;color:var(--dusty-rose);">New Drop · Only 1 Left</p>
+      </div>
+    </div>
+
+    <div class="type-row">
+      <div><p class="type-meta-name">Jost</p><p class="type-meta-use">Body copy<br>Descriptions<br>Prices<br>Policies<br>Button text</p><span class="type-google-tag">Google Fonts · Free</span></div>
+      <div style="padding-top:6px;">
+        <p class="sample-body">No two pieces. No repeats. No compromise. Just art made exactly the way you want it, worn exactly the way you mean it.</p>
+        <p style="font-family:'Jost',sans-serif;font-size:12px;font-weight:300;color:var(--mauve);margin-top:16px;line-height:1.8;">Weight 300 for all body text. Weight 400 for UI. Weight 500 for single words of emphasis only. Never 700 — let size do the work.</p>
+      </div>
+    </div>
+
+    <div class="type-scale">
+      <div class="scale-row"><span class="scale-tag">Logo</span><span style="font-family:'Special Elite',cursive;font-size:64px;color:#fff;line-height:1;">mair.</span></div>
+      <div class="scale-row"><span class="scale-tag">Hero / H1</span><span style="font-family:'Cormorant Garamond',serif;font-size:64px;font-weight:300;color:var(--cream);line-height:1;letter-spacing:-0.02em;">Wear your story.</span></div>
+      <div class="scale-row"><span class="scale-tag">H2</span><span style="font-family:'Cormorant Garamond',serif;font-size:40px;font-weight:300;color:var(--cream);line-height:1.1;">New Collection · Painted Apparel</span></div>
+      <div class="scale-row"><span class="scale-tag">Label</span><span style="font-family:'Cinzel',serif;font-size:10px;letter-spacing:0.32em;text-transform:uppercase;color:var(--blush);">One of One · Handmade in Mumbai</span></div>
+      <div class="scale-row"><span class="scale-tag">Body</span><span style="font-family:'Jost',sans-serif;font-size:16px;font-weight:300;color:rgba(245,240,235,0.55);line-height:1.7;">Each piece made by hand, one at a time. No factory. No repeat. No compromise.</span></div>
+      <div class="scale-row"><span class="scale-tag">Fine Print</span><span style="font-family:'Jost',sans-serif;font-size:11px;font-weight:300;color:rgba(245,240,235,0.3);">₹50 shipping · Ships pan-India · Custom commissions open</span></div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 04 AESTHETIC RANGE -->
+  <div class="section">
+    <p class="section-label">04</p>
+    <p class="section-title">Aesthetic Range — Edgy to Soft</p>
+    <div class="aes-grid">
+      <div class="aes-side" style="background:var(--black);">
+        <p class="aes-label" style="color:var(--dusty-rose);">The Edge</p>
+        <p class="aes-title" style="color:var(--cream);">Dark.<br>Gothic.<br>Untamed.</p>
+        <p class="aes-desc" style="color:rgba(245,240,235,0.45);">For the Demon Slayer jeans, the Mojo Jojo lighter case, the beast pendant. Pieces that command attention without asking for it.</p>
+        <div class="aes-tags">
+          <span class="aes-tag tag-e">Gothic Cases</span><span class="aes-tag tag-e">Metal Jewellery</span><span class="aes-tag tag-e">Anime Denim</span><span class="aes-tag tag-e">Anatomical Art</span>
+        </div>
+      </div>
+      <div class="aes-side" style="background:#EDE4DC;">
+        <p class="aes-label" style="color:var(--mauve);">The Softness</p>
+        <p class="aes-title" style="color:var(--charcoal);">Dreamy.<br>Personal.<br>Delicate.</p>
+        <p class="aes-desc" style="color:rgba(22,22,22,0.5);">For the Barbie jeans, the Ghibli art, the Reputation button-down. Pieces that feel like a world unto themselves.</p>
+        <div class="aes-tags">
+          <span class="aes-tag tag-s">Barbie Collection</span><span class="aes-tag tag-s">Ghibli Art</span><span class="aes-tag tag-s">Album Covers</span><span class="aes-tag tag-s">Clay Jewellery</span>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:2px;padding:36px 40px;background:var(--warm-white);border:1px solid rgba(0,0,0,0.06);">
+      <p style="font-size:14px;font-weight:300;color:var(--charcoal);line-height:1.9;max-width:760px;">The dark base palette works for both ends without contradiction. The <em style="font-family:'Cormorant Garamond',serif;">product</em> carries the mood — the brand stays consistent. Dusty rose and blush bridge both worlds as the shared accent colour.</p>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 05 BRAND VOICE -->
+  <div class="section">
+    <p class="section-label">05</p>
+    <p class="section-title">Brand Voice</p>
+    <div class="voice-grid">
+      <div class="voice-col" style="background:var(--black);">
+        <p class="voice-head" style="color:var(--blush);">✦ &nbsp; Write Like This</p>
+        <div class="voice-item"><span style="color:var(--blush);flex-shrink:0;">→</span><span>Short. Direct. No filler. Every sentence earns its place.</span></div>
+        <div class="voice-item"><span style="color:var(--blush);flex-shrink:0;">→</span><span>Speak to one person, not a crowd. Write like you're handing it to them.</span></div>
+        <div class="voice-item"><span style="color:var(--blush);flex-shrink:0;">→</span><span>"You were never meant to wear what everyone else is wearing."</span></div>
+        <div class="voice-item"><span style="color:var(--blush);flex-shrink:0;">→</span><span>Emotional first, functional second. Lead with feeling, follow with detail.</span></div>
+        <div class="voice-item"><span style="color:var(--blush);flex-shrink:0;">→</span><span>Always lowercase for brand name. The period is a statement, not punctuation.</span></div>
+        <div class="voice-item"><span style="color:var(--blush);flex-shrink:0;">→</span><span>State scarcity quietly. "Only 1 left." Not "Hurry before it's gone!!!"</span></div>
+      </div>
+      <div class="voice-col" style="background:var(--graphite);">
+        <p class="voice-head" style="color:var(--mauve);">✕ &nbsp; Never Write Like This</p>
+        <div class="voice-item"><span style="color:var(--mauve);flex-shrink:0;">→</span><span>"Premium quality handcrafted artisanal pieces." Too many adjectives. Says nothing.</span></div>
+        <div class="voice-item"><span style="color:var(--mauve);flex-shrink:0;">→</span><span>"We at Mair believe in..." — It's one person. Never third person. Never 'we'.</span></div>
+        <div class="voice-item"><span style="color:var(--mauve);flex-shrink:0;">→</span><span>Exclamation marks. They cheapen everything this brand stands for.</span></div>
+        <div class="voice-item"><span style="color:var(--mauve);flex-shrink:0;">→</span><span>"Amazing! Stunning! Incredible!" — Be specific or say nothing.</span></div>
+        <div class="voice-item"><span style="color:var(--mauve);flex-shrink:0;">→</span><span>Overly formal language. This brand whispers. It never announces.</span></div>
+        <div class="voice-item"><span style="color:var(--mauve);flex-shrink:0;">→</span><span>"We offer..." or "Our products feature..." — too corporate, too distant.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 06 COMPONENTS -->
+  <div class="section">
+    <p class="section-label">06</p>
+    <p class="section-title">UI Components</p>
+    <div class="comp-grid">
+      <div>
+        <p class="comp-label">Buttons</p>
+        <div class="btn-p">Explore Designs</div>
+        <div class="btn-g">Start a Commission</div>
+        <div class="btn-r">Add to Cart</div>
+
+        <p class="comp-label" style="margin-top:40px;">Badges & Tags</p>
+        <div style="margin-top:8px;">
+          <span class="badge b-dark">New Drop</span>
+          <span class="badge b-rose">Only 1 Left</span>
+          <span class="badge b-outline">Custom</span>
+          <span class="badge b-dark">One of One</span>
+          <span class="badge b-rose">Sold Out</span>
+        </div>
+
+        <p class="comp-label" style="margin-top:40px;">Spacing Rules</p>
+        <div style="background:var(--warm-white);border:1px solid rgba(0,0,0,0.06);padding:28px;">
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;gap:16px;align-items:center;"><div style="width:36px;height:2px;background:var(--black);flex-shrink:0;"></div><span style="font-size:11px;font-weight:300;color:var(--mauve);">Border radius: 0 — always. No curves anywhere.</span></div>
+            <div style="display:flex;gap:16px;align-items:center;"><div style="width:28px;height:2px;background:var(--graphite);flex-shrink:0;"></div><span style="font-size:11px;font-weight:300;color:var(--mauve);">Grid gap: 2px — tight, editorial, intentional.</span></div>
+            <div style="display:flex;gap:16px;align-items:center;"><div style="width:20px;height:2px;background:var(--mauve);flex-shrink:0;"></div><span style="font-size:11px;font-weight:300;color:var(--mauve);">No box shadows. Depth via background only.</span></div>
+            <div style="display:flex;gap:16px;align-items:center;"><div style="width:14px;height:2px;background:var(--blush);flex-shrink:0;"></div><span style="font-size:11px;font-weight:300;color:var(--mauve);">Images: grayscale(0.15) filter, editorial feel.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="comp-label">Product Card</p>
+        <div style="background:var(--black);padding:32px;border:1px solid rgba(255,255,255,0.05);">
+          <div style="background:#1a1a1a;height:200px;margin-bottom:16px;display:flex;align-items:center;justify-content:center;position:relative;">
+            <span style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:13px;color:rgba(255,255,255,0.1);">product image</span>
+            <span style="position:absolute;top:12px;left:12px;font-family:'Cinzel',serif;font-size:7px;letter-spacing:0.2em;text-transform:uppercase;background:var(--dusty-rose);color:var(--warm-white);padding:5px 10px;">New</span>
+          </div>
+          <p style="font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.22em;color:var(--mauve);text-transform:uppercase;margin-bottom:6px;">Hand-painted · Cotton</p>
+          <p style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;color:var(--cream);margin-bottom:14px;">Custom Design Tee</p>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--dusty-rose);">₹2,200</span>
+            <span style="font-family:'Cinzel',serif;font-size:7px;letter-spacing:0.18em;color:#c0392b;text-transform:uppercase;">Only 1 left</span>
+          </div>
+        </div>
+
+        <p class="comp-label" style="margin-top:32px;">Post-Purchase Insert Card</p>
+        <div style="background:var(--black);padding:32px;border:1px solid rgba(255,255,255,0.05);">
+          <p style="font-family:'Special Elite',cursive;font-size:22px;color:#fff;margin-bottom:16px;">mair.</p>
+          <p style="font-family:'Cormorant Garamond',serif;font-size:16px;font-style:italic;color:var(--blush);margin-bottom:14px;line-height:1.5;">You're not a customer.<br>You're an art collector now.</p>
+          <p style="font-family:'Jost',sans-serif;font-size:11px;font-weight:300;color:rgba(245,240,235,0.35);line-height:1.8;">Print on card. Slip inside every parcel. Costs nothing. Remembered forever.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <!-- 07 CODING DIRECTIONS -->
+  <div class="section">
+    <p class="section-label">07</p>
+    <p class="section-title">Directions for Your Coding AI</p>
+    <div class="code-box">
+
+      <div class="code-block">
+        <p class="code-t">Fonts — paste this exactly into your prompt</p>
+        <div class="code-s">Import these four Google Fonts:
+1. Special Elite (one weight only)
+2. Cormorant Garamond (weights 300, 400, 600 — include italic variants for all)
+3. Cinzel (weights 400, 500)
+4. Jost (weights 200, 300, 400, 500)
+
+Font usage — follow exactly, no exceptions:
+— Logo wordmark only              → Special Elite. Never used anywhere else on the site.
+— All headings, hero, product names, quotes → Cormorant Garamond, weight 300 or 400
+— All labels, tags, nav, badges, buttons    → Cinzel, always uppercase, letter-spacing min 0.25em
+— All body copy, descriptions, prices       → Jost, weight 300
+— NEVER use Inter, Roboto, Arial, or system fonts anywhere
+— NEVER use font-weight 700 or bold anywhere on the site</div>
+      </div>
+
+      <div class="code-block">
+        <p class="code-t">Colours — paste this exactly into your prompt</p>
+        <div class="code-s">Use these exact CSS variables across the entire site:
+
+--black:      #0A0A0A;   /* primary background */
+--charcoal:   #161616;   /* secondary bg, cards */
+--graphite:   #222222;   /* tertiary bg, hover states */
+--cream:      #F5F0EB;   /* primary text on dark */
+--blush:      #D4B5A8;   /* soft accent, secondary text */
+--dusty-rose: #C4938A;   /* CTAs, highlights, prices */
+--mauve:      #9B7B7B;   /* labels, meta text, subdued */
+--gold:       #B8956A;   /* jewellery pages only */
+--warm-white: #FAF7F4;   /* light sections only */</div>
+      </div>
+
+      <div class="code-block">
+        <p class="code-t">Design Rules — paste this exactly into your prompt</p>
+        <div class="code-s">Apply to every element on every page:
+
+— Border radius: ALWAYS 0. No rounded corners anywhere on the site.
+— Grid/card gaps: 2px only. Creates tight editorial feel.
+— Section padding: 120px top and bottom desktop, 80px mobile.
+— Borders: 1px solid rgba(255,255,255,0.08) on dark sections only.
+— No box shadows anywhere. Depth is created by background colour difference only.
+— Primary button: black bg, cream text, 2px solid black border, no radius.
+— Ghost button: transparent bg, 1px border rgba(255,255,255,0.2), no radius.
+— Product images: object-fit cover, filter grayscale(0.15) for editorial feel.
+— Cinzel text: letter-spacing minimum 0.25em always. Never tight.
+— Cormorant Garamond headings: line-height 0.95–1.1. Always tight. Never loose.
+— Section labels above headings: Cinzel, 9–10px, 0.35em spacing, colour: var(--mauve).
+— Card image hover: transform scale(1.03) on image only, transition 0.6s ease.
+— Alternating section backgrounds: --black then --charcoal. Never same twice in a row.</div>
+      </div>
+
+      <div class="code-block">
+        <p class="code-t">Missing pages to create</p>
+        <div class="code-s">Create these three pages matching the existing site style exactly:
+
+/care.html     → "Care Guide" — sections for Apparel / Jewellery / Lighter Cases / Clay
+/shipping.html → "Shipping" — pan-India only, ₹50 flat, Delhivery, 2–4 days
+/returns.html  → "Returns" — no returns/exchanges, damaged items 48hr exception
+
+Then update the footer:
+— Replace all three # hrefs with the real page links above
+— Change copyright year from 2024 to 2026
+— Remove LOGIN from nav or make it functional</div>
+      </div>
+
+      <div class="code-block">
+        <p class="code-t">Contact page — fix these four FAQ answers</p>
+        <div class="code-s">Care guide answer — replace with:
+"Machine wash inside out on a gentle cycle. Mild detergent only.
+Air dry in shade. Iron reverse side only — never directly on the painted area."
+
+Commission timeline — replace with:
+"Custom pieces take 1–2 weeks to complete.
+We take 50% as a deposit before starting work."
+
+Returns answer — replace with:
+"All sales are final. Every piece is handmade and one-of-a-kind.
+Check sizing carefully before ordering. If your order arrives damaged,
+contact us within 48 hours with a photo."
+
+International shipping — replace with:
+"We ship pan-India only. Flat ₹50 on all orders.
+Delivered in 2–4 business days via Delhivery."</div>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<div class="kit-foot">
+  <span class="kit-foot-logo">mair.</span>
+  <span class="kit-foot-text">Brand Kit · Confidential · 2026</span>
+  <span class="kit-foot-text">Handmade in Mumbai · @wear_mair</span>
+</div>
+
+</body>
+</html>

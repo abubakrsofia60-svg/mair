@@ -9,96 +9,92 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&family=Dancing+Script:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400;500&display=swap"
         rel="stylesheet">
     <style>
+        :root {
+            --black: #0A0A0A;
+            --charcoal: #161616;
+            --graphite: #222222;
+            --cream: #F5F0EB;
+            --blush: #D4B5A8;
+            --dusty-rose: #C4938A;
+            --mauve: #9B7B7B;
+            --gold: #B8956A;
+            --warm-white: #FAF7F4;
+        }
+        * { border-radius: 0 !important; }
         body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0a0a0a;
-            color: #f5f5f0;
+            font-family: 'Jost', sans-serif;
+            font-weight: 300;
+            background-color: var(--black);
+            color: var(--cream);
             overflow-x: hidden;
         }
-
+        .font-logo { font-family: 'Special Elite', cursive; }
         .heading-serif {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            line-height: 1.05;
         }
-
-        .handwritten {
-            font-family: 'Dancing Script', cursive;
+        .font-label {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
         }
-
-        .text-beige {
-            color: #f5f5f0;
-        }
-
-        .bg-charcoal {
-            background-color: #1a1a1a;
-        }
-
-        .text-muted-red {
-            color: #8b5a5a;
-        }
-
-        .text-deep-green {
-            color: #5a7a6b;
-        }
-
-        .text-metallic {
-            color: #c0c0c0;
-        }
-
-        .hover-scale {
-            transition: transform 0.3s ease, opacity 0.3s ease;
-        }
-
-        .hover-scale:hover {
-            transform: scale(1.02);
-            opacity: 0.9;
-        }
-
-        .hover-fade {
-            transition: opacity 0.3s ease;
-        }
-
-        .hover-fade:hover {
-            opacity: 0.8;
-        }
-
+        .text-beige { color: var(--cream); }
+        .bg-charcoal { background-color: var(--charcoal); }
+        .text-muted-red { color: var(--dusty-rose); }
+        .text-metallic { color: var(--blush); }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.02); }
+        .hover-fade { transition: opacity 0.3s ease; }
+        .hover-fade:hover { opacity: 0.75; }
         .image-placeholder {
-            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
-            border: 1px solid #333;
+            background: linear-gradient(135deg, var(--graphite) 0%, var(--charcoal) 100%);
+            border: 1px solid rgba(255,255,255,0.06);
         }
-
         .grunge-overlay {
             background-image:
-                radial-gradient(circle at 20% 50%, rgba(139, 90, 90, 0.03) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(90, 122, 107, 0.03) 0%, transparent 50%);
+                radial-gradient(circle at 20% 50%, rgba(196,147,138,0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(184,149,106,0.03) 0%, transparent 50%);
         }
-
         .image-placeholder img {
             object-fit: cover;
             object-position: center;
+            filter: grayscale(0.15);
+            transition: transform 0.6s ease;
         }
-
+        .image-placeholder:hover img { transform: scale(1.03); }
+        nav a {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.25em;
+            font-size: 10px;
+        }
+        nav .font-logo { font-size: 22px; letter-spacing: 0.02em; }
         .mobile-menu {
             transform: translateX(-100%);
             transition: transform 0.3s ease-in-out;
         }
-
-        .mobile-menu.open {
-            transform: translateX(0);
-        }
-
+        .mobile-menu.open { transform: translateX(0); }
         .menu-overlay {
             opacity: 0;
             visibility: hidden;
             transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
         }
-
-        .menu-overlay.open {
-            opacity: 1;
-            visibility: visible;
-        }
+        .menu-overlay.open { opacity: 1; visibility: visible; }
+        /* Carousel */
+        .hero-carousel { position: relative; overflow: hidden; }
+        .carousel-slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; }
+        .carousel-slide.active { opacity: 1; position: relative; pointer-events: auto; }
+        .carousel-dot { width: 20px; height: 2px; background: rgba(245,240,235,0.25); transition: all 0.4s ease; cursor: pointer; }
+        .carousel-dot.active { background: var(--cream); width: 32px; }
+        /* Announcement bar */
+        .announce-bar { font-family: 'Cinzel', serif; letter-spacing: 0.2em; font-size: 9px; }
+        /* Email capture */
+        .email-input { background: transparent; border: 1px solid rgba(245,240,235,0.3); color: var(--cream); font-family: 'Jost', sans-serif; font-weight: 300; outline: none; padding: 14px 20px; width: 100%; }
+        .email-input::placeholder { color: var(--mauve); }
+        .email-input:focus { border-color: var(--cream); }
     </style>
     <script src="products.generated.js"></script>
     <script src="cart.js"></script>
@@ -107,11 +103,15 @@
 </head>
 
 <body class="bg-black text-beige">
+    <!-- Announcement Bar -->
+    <div class="announce-bar w-full text-center py-2 px-4" style="background:var(--graphite);color:var(--blush);">
+        Free shipping on orders above ₹999 &nbsp;·&nbsp; All pieces are one-of-one &nbsp;·&nbsp; Custom commissions open
+    </div>
     <!-- Navbar -->
-    <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
+    <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900" style="top:33px;">
         <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4">
             <div class="flex items-center justify-between">
-                <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">
+                <a href="index.html" class="font-logo text-2xl tracking-tight">
                     mair.
                 </a>
                 <div class="hidden md:flex items-center space-x-8">
@@ -122,7 +122,7 @@
                     <a href="about.html" class="hover-fade text-sm uppercase tracking-wider">About</a>
                     <a href="contact.html" class="hover-fade text-sm uppercase tracking-wider">Contact</a>
                     <a href="https://www.instagram.com/wear_mair/" target="_blank"
-                        class="hover-fade text-sm uppercase tracking-wider">Social</a>
+                        class="hover-fade text-sm uppercase tracking-wider">Instagram</a>
                     <a href="cart.html" class="relative hover-fade text-sm uppercase tracking-wider flex items-center">
                         Cart
                         <span id="cart-count"
@@ -147,7 +147,7 @@
             class="mobile-menu fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto">
             <div class="p-6">
                 <div class="flex items-center justify-between mb-8">
-                    <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">mair.</a>
+                    <a href="index.html" class="font-logo text-2xl tracking-tight">mair.</a>
                 </div>
                 <nav class="space-y-4">
                     <a href="index.html"
@@ -167,36 +167,85 @@
                             class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold rounded-full items-center justify-center"></span>
                     </a>
                     <a href="https://www.instagram.com/wear_mair/" target="_blank"
-                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Social</a>
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Instagram</a>
                 </nav>
             </div>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="pt-20 pb-12 md:pt-32 md:pb-24 px-4 md:px-6">
-        <div class="max-w-7xl mx-auto">
-            <div class="grid md:grid-cols-2 gap-12 items-center">
-                <div
-                    class="image-placeholder aspect-square rounded-sm overflow-hidden shadow-2xl hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-04 at 10.24.01.jpeg" alt="Signature Mair Piece"
-                        class="w-full h-full object-cover">
+    <!-- Hero Section with Carousel -->
+    <section class="hero-carousel" style="margin-top:33px;min-height:90vh;display:flex;flex-direction:column;">
+        <div class="relative flex-1" style="min-height:90vh;">
+            <!-- Slide 1: Metal Jewellery -->
+            <div class="carousel-slide active" id="slide-0">
+                <div class="grid md:grid-cols-2" style="min-height:90vh;">
+                    <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
+                        <img src="Mair%20Website%20ABUBAKAR%20copy/Necklaces/IMG_0384.JPG" alt="Metal Jewellery" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">01 — Metal Jewellery</p></div>
+                    </div>
+                    <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
+                        <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
+                        <h2 class="heading-serif mb-6" style="font-size:clamp(28px,4vw,52px);color:var(--cream);">Handmade wearable art.</h2>
+                        <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:15px;max-width:400px;margin-bottom:8px;">Painted by hand. Made for one. Never repeated.</p>
+                        <p class="font-label mb-10" style="font-size:8px;color:var(--mauve);">100% Handmade &nbsp;·&nbsp; Ships pan-India</p>
+                        <a href="shop.html" class="font-label inline-flex items-center justify-center" style="background:var(--cream);color:var(--black);border:2px solid var(--cream);padding:14px 36px;font-size:10px;letter-spacing:0.3em;align-self:flex-start;">Explore Designs</a>
+                    </div>
                 </div>
-                <div class="space-y-6">
-                    <h1 class="heading-serif text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-beige">
-                        mair.
-                    </h1>
-                    <h2 class="heading-serif text-3xl md:text-5xl lg:text-6xl font-bold leading-tight">
-                        Signature Mair Piece
-                    </h2>
-                    <p class="text-lg md:text-xl lg:text-2xl text-gray-300 leading-relaxed">
-                        Handcrafted. One-of-one. Wear your story.
-                    </p>
-                    <a href="shop.html"
-                        class="inline-block bg-white text-black px-6 py-3 md:px-8 md:py-4 uppercase tracking-wider text-sm font-bold hover-scale hover:bg-gray-100 transition-all duration-300 shadow-lg min-h-[44px] flex items-center justify-center">
-                        Explore Designs
-                    </a>
+            </div>
+            <!-- Slide 2: Clay -->
+            <div class="carousel-slide" id="slide-1">
+                <div class="grid md:grid-cols-2" style="min-height:90vh;">
+                    <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
+                        <img src="WhatsApp%20Image%202025-12-03%20at%2008.45.54%20%281%29.jpeg" alt="Clay" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">02 — Clay Pieces</p></div>
+                    </div>
+                    <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
+                        <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
+                        <h2 class="heading-serif mb-6" style="font-size:clamp(28px,4vw,52px);color:var(--cream);">Handmade wearable art.</h2>
+                        <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:15px;max-width:400px;margin-bottom:8px;">Painted by hand. Made for one. Never repeated.</p>
+                        <p class="font-label mb-10" style="font-size:8px;color:var(--mauve);">100% Handmade &nbsp;·&nbsp; Ships pan-India</p>
+                        <a href="shop.html" class="font-label inline-flex items-center justify-center" style="background:var(--cream);color:var(--black);border:2px solid var(--cream);padding:14px 36px;font-size:10px;letter-spacing:0.3em;align-self:flex-start;">Explore Designs</a>
+                    </div>
                 </div>
+            </div>
+            <!-- Slide 3: Apparel -->
+            <div class="carousel-slide" id="slide-2">
+                <div class="grid md:grid-cols-2" style="min-height:90vh;">
+                    <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
+                        <img src="WhatsApp%20Image%202025-12-04%20at%2010.24.01.jpeg" alt="Apparel" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">03 — Apparel</p></div>
+                    </div>
+                    <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
+                        <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
+                        <h2 class="heading-serif mb-6" style="font-size:clamp(28px,4vw,52px);color:var(--cream);">Handmade wearable art.</h2>
+                        <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:15px;max-width:400px;margin-bottom:8px;">Painted by hand. Made for one. Never repeated.</p>
+                        <p class="font-label mb-10" style="font-size:8px;color:var(--mauve);">100% Handmade &nbsp;·&nbsp; Ships pan-India</p>
+                        <a href="shop.html" class="font-label inline-flex items-center justify-center" style="background:var(--cream);color:var(--black);border:2px solid var(--cream);padding:14px 36px;font-size:10px;letter-spacing:0.3em;align-self:flex-start;">Explore Designs</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Slide 4: Lighter Cases -->
+            <div class="carousel-slide" id="slide-3">
+                <div class="grid md:grid-cols-2" style="min-height:90vh;">
+                    <div class="image-placeholder overflow-hidden grunge-overlay" style="min-height:50vw;max-height:90vh;">
+                        <img src="Mair%20Website%20ABUBAKAR%20copy/Lighter%20case/DSC00034.png" alt="Lighter Cases" class="w-full h-full object-cover" style="filter:grayscale(0.15);">
+                        <div class="absolute bottom-0 left-0 p-8"><p class="font-label" style="font-size:8px;color:var(--blush);">04 — Lighter Cases</p></div>
+                    </div>
+                    <div class="flex flex-col justify-center px-8 md:px-16 py-16" style="background:var(--black);">
+                        <h1 class="font-logo mb-4" style="font-size:clamp(56px,8vw,100px);color:var(--cream);">mair.</h1>
+                        <h2 class="heading-serif mb-6" style="font-size:clamp(28px,4vw,52px);color:var(--cream);">Handmade wearable art.</h2>
+                        <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:15px;max-width:400px;margin-bottom:8px;">Painted by hand. Made for one. Never repeated.</p>
+                        <p class="font-label mb-10" style="font-size:8px;color:var(--mauve);">100% Handmade &nbsp;·&nbsp; Ships pan-India</p>
+                        <a href="shop.html" class="font-label inline-flex items-center justify-center" style="background:var(--cream);color:var(--black);border:2px solid var(--cream);padding:14px 36px;font-size:10px;letter-spacing:0.3em;align-self:flex-start;">Explore Designs</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Carousel Dots -->
+            <div class="absolute bottom-8 left-1/2" style="transform:translateX(-50%);display:flex;gap:8px;z-index:10;">
+                <div class="carousel-dot active" onclick="goToSlide(0)"></div>
+                <div class="carousel-dot" onclick="goToSlide(1)"></div>
+                <div class="carousel-dot" onclick="goToSlide(2)"></div>
+                <div class="carousel-dot" onclick="goToSlide(3)"></div>
             </div>
         </div>
     </section>
@@ -204,62 +253,57 @@
     <!-- Featured Categories -->
     <section class="py-12 md:py-20 px-4 md:px-6 bg-charcoal">
         <div class="max-w-7xl mx-auto">
-            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16">Collections
-            </h2>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-                <!-- Clothing -->
-                <div class="group cursor-pointer">
-                    <div
-                        class="image-placeholder aspect-[4/5] rounded-sm overflow-hidden mb-6 hover-scale grunge-overlay">
-                        <img src="WhatsApp Image 2025-12-03 at 08.45.49.jpeg" alt="Hand-painted Clothing"
-                            class="w-full h-full object-cover">
+            <p class="font-label text-center mb-3" style="font-size:9px;color:var(--mauve);">Our Work</p>
+            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl text-center mb-8 md:mb-16">Collections</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+                <a href="shop.html" class="group cursor-pointer">
+                    <div class="image-placeholder aspect-[3/4] overflow-hidden mb-4 grunge-overlay">
+                        <img src="WhatsApp%20Image%202025-12-03%20at%2008.45.49.jpeg" alt="Clothing" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                     </div>
-                    <h3 class="heading-serif text-2xl font-bold mb-2">Clothing</h3>
-                    <p class="text-gray-400 text-sm">One-of-one hand-painted pieces with Arabic calligraphy, line art,
-                        and anatomical illustrations.</p>
-                </div>
-
-                <!-- Lighter Cases -->
-                <div class="group cursor-pointer">
-                    <div
-                        class="image-placeholder aspect-[4/5] rounded-sm overflow-hidden mb-6 hover-scale grunge-overlay">
-                        <img src="WhatsApp Image 2025-12-03 at 08.45.54.jpeg" alt="Lighter Cases"
-                            class="w-full h-full object-cover">
+                    <h3 class="heading-serif text-lg mb-1">Clothing</h3>
+                    <p style="color:var(--mauve);font-size:12px;margin-bottom:4px;">Hand-painted shirts, pants &amp; denim.</p>
+                    <p class="font-label" style="font-size:8px;color:var(--dusty-rose);">From ₹299</p>
+                </a>
+                <a href="shop.html" class="group cursor-pointer">
+                    <div class="image-placeholder aspect-[3/4] overflow-hidden mb-4 grunge-overlay">
+                        <img src="Mair%20Website%20ABUBAKAR%20copy/Lighter%20case/DSC00027.png" alt="Lighter Cases" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                     </div>
-                    <h3 class="heading-serif text-2xl font-bold mb-2">Lighter Cases</h3>
-                    <p class="text-gray-400 text-sm">Dark textured backgrounds with deep colors. Monster, dragon, and
-                        gothic style artwork.</p>
-                </div>
-
-                <!-- Custom Artwork -->
-                <div class="group cursor-pointer">
-                    <div
-                        class="image-placeholder aspect-[4/5] rounded-sm overflow-hidden mb-6 hover-scale grunge-overlay">
-                        <img src="WhatsApp Image 2025-12-03 at 08.45.55.jpeg" alt="Custom Artwork"
-                            class="w-full h-full object-cover">
+                    <h3 class="heading-serif text-lg mb-1">Lighter Cases</h3>
+                    <p style="color:var(--mauve);font-size:12px;margin-bottom:4px;">Everyday carry, turned into art.</p>
+                    <p class="font-label" style="font-size:8px;color:var(--dusty-rose);">From ₹299</p>
+                </a>
+                <a href="contact.html" class="group cursor-pointer">
+                    <div class="image-placeholder aspect-[3/4] overflow-hidden mb-4 grunge-overlay">
+                        <img src="WhatsApp%20Image%202025-12-03%20at%2008.45.55.jpeg" alt="Custom Artwork" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                     </div>
-                    <h3 class="heading-serif text-2xl font-bold mb-2">Custom Artwork</h3>
-                    <p class="text-gray-400 text-sm">Digital and physical commissions. Bring your vision to life with
-                        handcrafted artistry.</p>
-                </div>
+                    <h3 class="heading-serif text-lg mb-1">Custom Artwork</h3>
+                    <p style="color:var(--mauve);font-size:12px;margin-bottom:4px;">Commissioned from your vision.</p>
+                    <p class="font-label" style="font-size:8px;color:var(--dusty-rose);">From ₹299</p>
+                </a>
+                <a href="shop.html" class="group cursor-pointer">
+                    <div class="image-placeholder aspect-[3/4] overflow-hidden mb-4 grunge-overlay">
+                        <img src="Mair%20Website%20ABUBAKAR%20copy/Full%20finger%20flame/IMG_0001.JPG" alt="Metal Jewellery" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                    </div>
+                    <h3 class="heading-serif text-lg mb-1">Metal Jewellery</h3>
+                    <p style="color:var(--mauve);font-size:12px;margin-bottom:4px;">Alloy pieces with anti-tarnish finish.</p>
+                    <p class="font-label" style="font-size:8px;color:var(--dusty-rose);">From ₹299</p>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- Brand Intro -->
-    <section class="py-12 md:py-20 px-4 md:px-6">
+    <!-- Brand Statement -->
+    <section class="py-16 md:py-28 px-4 md:px-6">
         <div class="max-w-4xl mx-auto text-center">
-            <p class="text-base md:text-lg lg:text-xl leading-relaxed text-gray-300">
-                Mair creates hand-painted, one-of-one wearable artworks. Each piece is crafted individually with
-                artistic intention. Authentic, expressive, and made to stand out.
-            </p>
+            <p class="heading-serif" style="font-size:clamp(24px,4vw,52px);line-height:1.2;color:var(--cream);font-weight:300;">You were never meant to wear what everyone else is wearing.</p>
         </div>
     </section>
 
     <!-- Craft Process -->
     <section class="py-12 md:py-20 px-4 md:px-6 bg-charcoal">
         <div class="max-w-7xl mx-auto">
-            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16">The Process
+            <p class="font-label text-center mb-3" style="font-size:9px;color:var(--mauve);">How It's Made</p>
+            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl text-center mb-8 md:mb-16">The Process
             </h2>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
                 <div class="text-center">
@@ -290,89 +334,112 @@
                         to your style and story.</p>
                 </div>
             </div>
+            <p class="text-center mt-12" style="color:var(--mauve);font-weight:300;font-size:14px;">Custom commissions take 1&ndash;2 weeks. We take 50% upfront and keep you in the loop throughout.</p>
         </div>
     </section>
 
     <!-- Testimonials -->
     <section class="py-12 md:py-20 px-4 md:px-6">
         <div class="max-w-6xl mx-auto">
-            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16">What Clients
-                Say</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
-                <div class="bg-charcoal p-8 rounded-sm border border-gray-800 hover-scale">
-                    <p class="text-gray-300 mb-6 italic leading-relaxed">
-                        "The attention to detail is incredible. My Mair piece feels like a true work of art that I can
-                        wear. It's become a conversation starter everywhere I go."
-                    </p>
-                    <p class="text-metallic text-sm uppercase tracking-wider">— Sarah M.</p>
+            <p class="font-label text-center mb-3" style="font-size:9px;color:var(--mauve);">From Customers</p>
+            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl text-center mb-8 md:mb-16">What Clients Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="p-8 border border-gray-900">
+                    <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:14px;margin-bottom:24px;font-style:italic;">"I ordered a custom shirt as a gift for my partner and I was so nervous about it — you never really know with custom stuff online. It showed up wrapped in brown paper with a jute rope and I genuinely just stood there for a second before opening it. The design was exactly what I asked for, the fit was perfect, and my partner hasn't stopped wearing it. Best thing I've bought this year."</p>
+                    <p class="font-label" style="font-size:8px;color:var(--mauve);">Aanya R., Delhi &nbsp;·&nbsp; Custom Design Shirt (Gift)</p>
                 </div>
-                <div class="bg-charcoal p-8 rounded-sm border border-gray-800 hover-scale">
-                    <p class="text-gray-300 mb-6 italic leading-relaxed">
-                        "I commissioned a custom piece and the process was seamless. The final artwork exceeded my
-                        expectations. Mair truly understands artistic expression."
-                    </p>
-                    <p class="text-metallic text-sm uppercase tracking-wider">— James K.</p>
+                <div class="p-8 border border-gray-900">
+                    <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:14px;margin-bottom:24px;font-style:italic;">"Got the Travis Scott album artwork tee and bro. It's not a t-shirt anymore it's a piece. The material is soft, the paint doesn't feel like it's sitting on top of the fabric, it just looks like it belongs there. Wore it out the same day it arrived. Three people asked me where I got it and I just smiled."</p>
+                    <p class="font-label" style="font-size:8px;color:var(--mauve);">Karan M., Bangalore &nbsp;·&nbsp; Custom Travis Scott Tee</p>
+                </div>
+                <div class="p-8 border border-gray-900">
+                    <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:14px;margin-bottom:24px;font-style:italic;">"The Reputation button down came and I literally screamed. I'd sent a reference and described what I wanted and it came out better than what was in my head. The brown paper packaging felt like receiving something from a different era — like it actually meant something. I'm scared to wash it but apparently I don't need to be."</p>
+                    <p class="font-label" style="font-size:8px;color:var(--mauve);">Rhea S., Mumbai &nbsp;·&nbsp; Reputation Album Art Button Down</p>
+                </div>
+                <div class="p-8 border border-gray-900">
+                    <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:14px;margin-bottom:24px;font-style:italic;">"Got the Demon Slayer jeans and the way it carries the art is insane — like it was always meant to be on denim. Fit is spot on, I gave my measurements and it came exactly right. You just walk differently in something nobody else has."</p>
+                    <p class="font-label" style="font-size:8px;color:var(--mauve);">Farhan A., Hyderabad &nbsp;·&nbsp; Demon Slayer Jeans</p>
+                </div>
+                <div class="p-8 border border-gray-900">
+                    <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:14px;margin-bottom:24px;font-style:italic;">"The Mojo Jojo lighter case is so clean. Fits my lighter perfectly, the artwork is detailed and the paint hasn't chipped at all. Small thing but it makes you happy every single time you pull it out."</p>
+                    <p class="font-label" style="font-size:8px;color:var(--mauve);">Siddharth V., Pune &nbsp;·&nbsp; Mojo Jojo Lighter Case</p>
+                </div>
+                <div class="p-8 border border-gray-900">
+                    <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:14px;margin-bottom:24px;font-style:italic;">"Ordered the Ghibli jeans and I was not prepared for how good they'd feel to wear. It's not just the art — which is gorgeous — it's the confidence you feel. Like you're wearing something that was made specifically for you. Because it was."</p>
+                    <p class="font-label" style="font-size:8px;color:var(--mauve);">Nandita K., Chennai &nbsp;·&nbsp; Ghibli Art Jeans</p>
+                </div>
+                <div class="p-8 border border-gray-900 md:col-span-2">
+                    <p style="color:var(--blush);font-weight:300;line-height:1.9;font-size:14px;margin-bottom:24px;font-style:italic;">"The Barbie jeans arrived and they are a statement. Packaging was so thoughtful — brown paper and jute rope, felt like a proper gift even though I bought it for myself. Which, honestly, is the vibe."</p>
+                    <p class="font-label" style="font-size:8px;color:var(--mauve);">Zara H., Kashmir &nbsp;·&nbsp; Barbie Jeans</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Craft Process Preview -->
+    <!-- Behind the Scenes -->
     <section class="py-12 md:py-20 px-4 md:px-6 bg-charcoal">
         <div class="max-w-7xl mx-auto">
-            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16">Behind the
-                Scenes</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.50 (1).jpeg" alt="Behind the Scenes 1"
-                        class="w-full h-full object-cover">
+            <p class="font-label text-center mb-3" style="font-size:9px;color:var(--mauve);">The Studio</p>
+            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl text-center mb-4">Behind the Scenes</h2>
+            <p class="text-center mb-10" style="color:var(--mauve);font-weight:300;font-size:14px;">Every piece made by hand. One at a time.</p>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-2">
+                <div class="image-placeholder aspect-square overflow-hidden grunge-overlay">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.50 (1).jpeg" alt="Behind the Scenes 1" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                 </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.50 (2).jpeg" alt="Behind the Scenes 2"
-                        class="w-full h-full object-cover">
+                <div class="image-placeholder aspect-square overflow-hidden grunge-overlay">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.50 (2).jpeg" alt="Behind the Scenes 2" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                 </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.50 (3).jpeg" alt="Behind the Scenes 3"
-                        class="w-full h-full object-cover">
+                <div class="image-placeholder aspect-square overflow-hidden grunge-overlay">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.50 (3).jpeg" alt="Behind the Scenes 3" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                 </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.51.jpeg" alt="Behind the Scenes 4"
-                        class="w-full h-full object-cover">
+                <div class="image-placeholder aspect-square overflow-hidden grunge-overlay">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.51.jpeg" alt="Behind the Scenes 4" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Email Capture -->
+    <section class="py-16 md:py-24 px-4 md:px-6" style="background:var(--charcoal);border-top:1px solid rgba(255,255,255,0.04);">
+        <div class="max-w-xl mx-auto text-center">
+            <p class="font-label mb-3" style="font-size:9px;color:var(--mauve);">Stay In The Loop</p>
+            <h2 class="heading-serif text-2xl md:text-3xl mb-4">New drops sell fast.</h2>
+            <p style="color:var(--blush);font-weight:300;font-size:14px;line-height:1.9;margin-bottom:32px;">Get early access before pieces go public.</p>
+            <form onsubmit="handleEmailSignup(event)" class="flex flex-col sm:flex-row gap-0">
+                <input type="email" id="email-signup" class="email-input" placeholder="your@email.com" required style="flex:1;">
+                <button type="submit" class="font-label" style="background:var(--cream);color:var(--black);border:2px solid var(--cream);padding:14px 28px;font-size:9px;letter-spacing:0.25em;white-space:nowrap;">Join the list</button>
+            </form>
+            <p id="email-thanks" style="display:none;color:var(--blush);font-size:13px;margin-top:16px;">You're in. We'll reach out when something new drops.</p>
         </div>
     </section>
 
     <!-- Instagram Feed Preview -->
     <section class="py-12 md:py-20 px-4 md:px-6">
         <div class="max-w-7xl mx-auto">
-            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl font-bold text-center mb-8 md:mb-16">Follow the
-                Journey</h2>
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.53.jpeg" alt="Instagram Post 1"
-                        class="w-full h-full object-cover">
-                </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.53 (1).jpeg" alt="Instagram Post 2"
-                        class="w-full h-full object-cover">
-                </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.53 (2).jpeg" alt="Instagram Post 3"
-                        class="w-full h-full object-cover">
-                </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.54 (1).jpeg" alt="Instagram Post 4"
-                        class="w-full h-full object-cover">
-                </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-03 at 08.45.54 (2).jpeg" alt="Instagram Post 5"
-                        class="w-full h-full object-cover">
-                </div>
-                <div class="image-placeholder aspect-square rounded-sm overflow-hidden hover-scale grunge-overlay">
-                    <img src="WhatsApp Image 2025-12-04 at 10.23.57.jpeg" alt="Instagram Post 6"
-                        class="w-full h-full object-cover">
-                </div>
+            <p class="font-label text-center mb-3" style="font-size:9px;color:var(--mauve);">@wear_mair</p>
+            <h2 class="heading-serif text-3xl md:text-4xl lg:text-5xl text-center mb-8 md:mb-16">Follow the Journey</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-2">
+                <a href="https://www.instagram.com/wear_mair/" target="_blank" class="image-placeholder aspect-square overflow-hidden grunge-overlay block">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.53.jpeg" alt="Instagram Post 1" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                </a>
+                <a href="https://www.instagram.com/wear_mair/" target="_blank" class="image-placeholder aspect-square overflow-hidden grunge-overlay block">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.53 (1).jpeg" alt="Instagram Post 2" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                </a>
+                <a href="https://www.instagram.com/wear_mair/" target="_blank" class="image-placeholder aspect-square overflow-hidden grunge-overlay block">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.53 (2).jpeg" alt="Instagram Post 3" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                </a>
+                <a href="https://www.instagram.com/wear_mair/" target="_blank" class="image-placeholder aspect-square overflow-hidden grunge-overlay block">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.54 (1).jpeg" alt="Instagram Post 4" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                </a>
+                <a href="https://www.instagram.com/wear_mair/" target="_blank" class="image-placeholder aspect-square overflow-hidden grunge-overlay block">
+                    <img src="WhatsApp Image 2025-12-03 at 08.45.54 (2).jpeg" alt="Instagram Post 5" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                </a>
+                <a href="https://www.instagram.com/wear_mair/" target="_blank" class="image-placeholder aspect-square overflow-hidden grunge-overlay block">
+                    <img src="WhatsApp Image 2025-12-04 at 10.23.57.jpeg" alt="Instagram Post 6" class="w-full h-full object-cover" style="filter:grayscale(0.15);transition:transform 0.6s ease;">
+                </a>
+            </div>
+            <div class="text-center mt-8">
+                <a href="https://www.instagram.com/wear_mair/" target="_blank" class="font-label" style="font-size:9px;color:var(--blush);letter-spacing:0.2em;">View on Instagram →</a>
             </div>
         </div>
     </section>
@@ -382,9 +449,8 @@
         <div class="max-w-7xl mx-auto">
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-8 md:mb-12">
                 <div>
-                    <a href="index.html" class="heading-serif text-2xl font-bold mb-4 block">mair.</a>
-                    <p class="text-gray-500 text-sm">Hand-painted wearable art. One-of-one pieces crafted with
-                        intention.</p>
+                    <a href="index.html" class="font-logo text-2xl mb-4 block">mair.</a>
+                    <p class="text-sm" style="color:var(--mauve);font-weight:300;">Hand-painted wearable art. One-of-one pieces crafted with intention.</p>
                 </div>
                 <div>
                     <h4 class="uppercase tracking-wider text-sm mb-4 text-metallic">Shop</h4>
@@ -399,56 +465,58 @@
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="about.html" class="hover-fade">Our Story</a></li>
                         <li><a href="about.html" class="hover-fade">Process</a></li>
-                        <li><a href="#" class="hover-fade">Care Guide</a></li>
+                        <li><a href="care.html" class="hover-fade">Care Guide</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="uppercase tracking-wider text-sm mb-4 text-metallic">Support</h4>
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="contact.html" class="hover-fade">Contact</a></li>
-                        <li><a href="#" class="hover-fade">Shipping</a></li>
-                        <li><a href="#" class="hover-fade">Returns</a></li>
+                        <li><a href="shipping.html" class="hover-fade">Shipping</a></li>
+                        <li><a href="returns.html" class="hover-fade">Returns</a></li>
                     </ul>
                 </div>
             </div>
             <div class="border-t border-gray-900 pt-8 text-center text-sm text-gray-500">
-                <p>&copy; 2024 Mair. All rights reserved.</p>
+                <p style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.2em;">&copy; 2026 mair. All rights reserved.</p>
             </div>
         </div>
     </footer>
     <script>
-        // Mobile menu functionality
+        // Mobile menu
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const menuOverlay = document.getElementById('menu-overlay');
         const menuIcon = document.getElementById('menu-icon');
         const closeIcon = document.getElementById('close-icon');
-        const mobileMenuLinks = mobileMenu.querySelectorAll('a');
-
         function toggleMobileMenu() {
-            mobileMenu.classList.toggle('open');
-            menuOverlay.classList.toggle('open');
-            menuIcon.classList.toggle('hidden');
-            closeIcon.classList.toggle('hidden');
+            mobileMenu.classList.toggle('open'); menuOverlay.classList.toggle('open');
+            menuIcon.classList.toggle('hidden'); closeIcon.classList.toggle('hidden');
             document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
         }
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        if (menuOverlay) menuOverlay.addEventListener('click', toggleMobileMenu);
+        mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', toggleMobileMenu));
 
-        if (mobileMenuBtn) {
-            mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        // Hero Carousel
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+        function goToSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            dots[currentSlide].classList.remove('active');
+            currentSlide = n;
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
         }
-        if (menuOverlay) {
-            menuOverlay.addEventListener('click', toggleMobileMenu);
-        }
+        setInterval(() => goToSlide((currentSlide + 1) % slides.length), 5000);
 
-        // Close menu when link is clicked
-        if (mobileMenuLinks.length > 0) {
-            mobileMenuLinks.forEach(link => {
-                link.addEventListener('click', () => {
-                    toggleMobileMenu();
-                });
-            });
+        // Email signup
+        function handleEmailSignup(e) {
+            e.preventDefault();
+            document.getElementById('email-thanks').style.display = 'block';
+            document.getElementById('email-signup').value = '';
         }
-
     </script>
 </body>
 

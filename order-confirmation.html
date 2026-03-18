@@ -11,37 +11,22 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
 
     <script src="cart.js"></script>
     <script src="firebase.js" defer></script>
     <script src="auth-modal.js" defer></script>
 
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0a0a0a;
-            color: #f5f5f0;
-            overflow-x: hidden;
-        }
-
-        .heading-serif {
-            font-family: 'Playfair Display', serif;
-        }
-
-        .text-muted {
-            color: #888;
-        }
-
-        .border-dim {
-            border-color: #2a2a2a;
-        }
-
-        .bg-charcoal {
-            background-color: #161616;
-        }
+        :root { --black:#0A0A0A;--charcoal:#161616;--cream:#F5F0EB;--blush:#D4B5A8;--dusty-rose:#C4938A;--mauve:#9B7B7B; }
+        * { border-radius:0 !important; }
+        body { font-family:'Jost',sans-serif;font-weight:300;background-color:var(--black);color:var(--cream);overflow-x:hidden; }
+        .font-logo { font-family:'Special Elite',cursive; }
+        .heading-serif { font-family:'Cormorant Garamond',serif;font-weight:300;line-height:1.05; }
+        .font-label { font-family:'Cinzel',serif;letter-spacing:0.3em;text-transform:uppercase; }
+        .text-muted { color:var(--mauve); }
+        .border-dim { border-color:rgba(255,255,255,0.08); }
+        .bg-charcoal { background-color:var(--charcoal); }
 
         @keyframes scale-in {
             0% {
@@ -135,11 +120,9 @@
     <!-- Navbar (minimal) -->
     <nav class="relative z-10 w-full border-b border-gray-900 px-4 md:px-6 py-4">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
-            <a href="index.html" class="heading-serif text-2xl font-bold">mair.</a>
+            <a href="index.html" class="font-logo text-2xl">mair.</a>
             <div class="flex items-center gap-6">
-                <a href="shop.html"
-                    class="text-xs uppercase tracking-widest text-gray-400 hover:text-white transition-colors">Continue
-                    Shopping</a>
+                <a href="shop.html" style="font-family:'Cinzel',serif;letter-spacing:0.2em;font-size:9px;color:var(--mauve);" class="hover:color-cream transition-colors">Continue Shopping</a>
             </div>
         </div>
     </nav>
@@ -160,16 +143,13 @@
             </div>
 
             <div class="fade-up-1">
-                <p class="text-xs uppercase tracking-widest text-green-400 mb-3">Order Confirmed</p>
-                <h1 class="heading-serif text-4xl md:text-6xl font-bold mb-4 leading-tight">Thank you<br>for your order.
-                </h1>
+                <p class="font-label mb-3" style="font-size:9px;color:var(--dusty-rose);">Order Confirmed</p>
+                <h1 class="heading-serif mb-4" style="font-size:clamp(36px,6vw,64px);">Thank you<br>for your order.</h1>
             </div>
 
             <div class="fade-up-2">
-                <p class="text-gray-400 text-sm md:text-base leading-relaxed mb-2">
-                    Your payment was successful and your order is being processed.
-                </p>
-                <p class="text-gray-500 text-sm">We'll reach out to you on the provided contact details.</p>
+                <p style="color:var(--blush);font-size:14px;line-height:1.9;margin-bottom:6px;">Your payment was successful and your order is being processed.</p>
+                <p style="color:var(--mauve);font-size:13px;">We'll reach out to you on the provided contact details.</p>
             </div>
 
             <div class="fade-up-3 border-t border-dim my-8"></div>
@@ -185,23 +165,20 @@
                 </div>
             </div>
 
+            <!-- Post-purchase message -->
+            <div class="fade-up-3" style="padding:32px;background:var(--charcoal);border:1px solid rgba(255,255,255,0.06);margin-bottom:24px;text-align:left;">
+                <p style="color:var(--blush);font-style:italic;font-size:15px;line-height:1.9;margin-bottom:16px;">You're not a customer. You're an art collector now.</p>
+                <p style="color:var(--mauve);font-size:13px;line-height:1.9;margin-bottom:16px;">What you just bought doesn't exist anywhere else in the world. No factory made it. No algorithm picked the design. Someone made it by hand, for you, and only you will ever own it.</p>
+                <p style="color:var(--mauve);font-size:13px;line-height:1.9;margin-bottom:16px;">Wear it like it's yours. Because it completely is.</p>
+                <p class="font-label" style="font-size:8px;color:var(--dusty-rose);">— mair.</p>
+            </div>
             <!-- CTA -->
             <div class="fade-up-4 flex flex-col sm:flex-row gap-3 justify-center">
-                <a href="shop.html"
-                    class="bg-white text-black px-8 py-3.5 text-xs uppercase tracking-widest font-bold hover:bg-gray-100 transition-colors">
-                    Continue Shopping
-                </a>
-                <a href="index.html"
-                    class="border border-gray-700 text-white px-8 py-3.5 text-xs uppercase tracking-widest hover:border-white transition-colors">
-                    Back to Home
-                </a>
+                <a href="shop.html" class="font-label" style="background:var(--cream);color:var(--black);padding:14px 32px;font-size:9px;letter-spacing:0.25em;text-align:center;">Continue Shopping</a>
+                <a href="index.html" class="font-label" style="background:transparent;color:var(--cream);border:1px solid rgba(245,240,235,0.3);padding:14px 32px;font-size:9px;letter-spacing:0.25em;text-align:center;">Back to Home</a>
             </div>
 
-            <p class="fade-up-4 text-gray-600 text-xs mt-6">
-                Questions? Reach us at
-                <a href="mailto:hello@mair.in"
-                    class="text-gray-400 hover:text-white underline underline-offset-2">hello@mair.in</a>
-            </p>
+            <p class="fade-up-4 mt-6" style="color:var(--mauve);font-size:12px;">Questions? Reach us at <a href="mailto:wear.mair@gmail.com" style="color:var(--blush);text-decoration:underline;text-underline-offset:3px;">wear.mair@gmail.com</a></p>
 
         </div>
     </main>

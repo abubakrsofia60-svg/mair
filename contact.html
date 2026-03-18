@@ -9,119 +9,91 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&family=Dancing+Script:wght@400;600&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400;500&display=swap"
         rel="stylesheet">
     <!-- Firebase & Auth -->
     <script src="firebase.js" defer></script>
     <script src="auth-modal.js" defer></script>
     <style>
+        :root {
+            --black: #0A0A0A;
+            --charcoal: #161616;
+            --graphite: #222222;
+            --cream: #F5F0EB;
+            --blush: #D4B5A8;
+            --dusty-rose: #C4938A;
+            --mauve: #9B7B7B;
+            --gold: #B8956A;
+            --warm-white: #FAF7F4;
+        }
+        * { border-radius: 0 !important; }
         body {
-            font-family: 'Inter', sans-serif;
-            background-color: #0a0a0a;
-            color: #f5f5f0;
+            font-family: 'Jost', sans-serif;
+            font-weight: 300;
+            background-color: var(--black);
+            color: var(--cream);
             overflow-x: hidden;
         }
-
+        .font-logo { font-family: 'Special Elite', cursive; }
         .heading-serif {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            line-height: 1.05;
         }
-
-        .handwritten {
-            font-family: 'Dancing Script', cursive;
+        .font-label {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
         }
-
-        .text-beige {
-            color: #f5f5f0;
-        }
-
-        .bg-charcoal {
-            background-color: #1a1a1a;
-        }
-
-        .text-muted-red {
-            color: #8b5a5a;
-        }
-
-        .text-deep-green {
-            color: #5a7a6b;
-        }
-
-        .text-metallic {
-            color: #c0c0c0;
-        }
-
-        .hover-scale {
-            transition: transform 0.3s ease, opacity 0.3s ease;
-        }
-
-        .hover-scale:hover {
-            transform: scale(1.02);
-            opacity: 0.9;
-        }
-
-        .hover-fade {
-            transition: opacity 0.3s ease;
-        }
-
-        .hover-fade:hover {
-            opacity: 0.8;
-        }
-
+        .text-beige { color: var(--cream); }
+        .bg-charcoal { background-color: var(--charcoal); }
+        .text-muted-red { color: var(--dusty-rose); }
+        .text-metallic { color: var(--blush); }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.02); }
+        .hover-fade { transition: opacity 0.3s ease; }
+        .hover-fade:hover { opacity: 0.75; }
         .image-placeholder {
-            background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
-            border: 1px solid #333;
+            background: linear-gradient(135deg, var(--graphite) 0%, var(--charcoal) 100%);
+            border: 1px solid rgba(255,255,255,0.06);
         }
-
-        .grunge-overlay {
-            background-image:
-                radial-gradient(circle at 20% 50%, rgba(139, 90, 90, 0.03) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, rgba(90, 122, 107, 0.03) 0%, transparent 50%);
-        }
-
         .image-placeholder img {
             object-fit: cover;
             object-position: center;
+            filter: grayscale(0.15);
         }
-
-        input,
-        textarea,
-        select {
-            background-color: #1a1a1a;
-            border: 1px solid #333;
-            color: #f5f5f0;
+        input, textarea, select {
+            background-color: var(--charcoal);
+            border: 1px solid rgba(255,255,255,0.12);
+            color: var(--cream);
+            font-family: 'Jost', sans-serif;
+            font-weight: 300;
         }
-
         select option {
-            background-color: #1a1a1a;
-            color: #f5f5f0;
+            background-color: var(--charcoal);
+            color: var(--cream);
         }
-
-        input:focus,
-        textarea:focus,
-        select:focus {
+        input:focus, textarea:focus, select:focus {
             outline: none;
-            border-color: #f5f5f0;
+            border-color: var(--cream);
         }
-
+        nav a {
+            font-family: 'Cinzel', serif;
+            letter-spacing: 0.25em;
+            font-size: 10px;
+        }
+        nav .font-logo { font-size: 22px; letter-spacing: 0.02em; }
         .mobile-menu {
             transform: translateX(-100%);
             transition: transform 0.3s ease-in-out;
         }
-
-        .mobile-menu.open {
-            transform: translateX(0);
-        }
-
+        .mobile-menu.open { transform: translateX(0); }
         .menu-overlay {
             opacity: 0;
             visibility: hidden;
             transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
         }
-
-        .menu-overlay.open {
-            opacity: 1;
-            visibility: visible;
-        }
+        .menu-overlay.open { opacity: 1; visibility: visible; }
     </style>
     <script src="products.generated.js"></script>
     <script src="cart.js"></script>
@@ -134,7 +106,7 @@
     <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
         <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4">
             <div class="flex items-center justify-between">
-                <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">
+                <a href="index.html" class="font-logo text-2xl tracking-tight">
                     mair.
                 </a>
                 <div class="hidden md:flex items-center space-x-8">
@@ -145,7 +117,7 @@
                     <a href="contact.html"
                         class="hover-fade text-sm uppercase tracking-wider border-b border-beige">Contact</a>
                     <a href="https://www.instagram.com/wear_mair/" target="_blank"
-                        class="hover-fade text-sm uppercase tracking-wider">Social</a>
+                        class="hover-fade text-sm uppercase tracking-wider">Instagram</a>
                     <a href="cart.html" class="relative hover-fade text-sm uppercase tracking-wider flex items-center">
                         Cart
                         <span id="cart-count"
@@ -170,7 +142,7 @@
             class="mobile-menu fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto">
             <div class="p-6">
                 <div class="flex items-center justify-between mb-8">
-                    <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">mair.</a>
+                    <a href="index.html" class="font-logo text-2xl tracking-tight">mair.</a>
                 </div>
                 <nav class="space-y-4">
                     <a href="index.html"
@@ -190,7 +162,7 @@
                             class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold rounded-full items-center justify-center"></span>
                     </a>
                     <a href="https://www.instagram.com/wear_mair/" target="_blank"
-                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Social</a>
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800 hover-fade">Instagram</a>
                 </nav>
             </div>
         </div>
@@ -199,7 +171,8 @@
     <!-- Hero Section -->
     <section class="pt-20 md:pt-32 pb-12 md:pb-16 lg:pb-24 px-4 md:px-6">
         <div class="max-w-7xl mx-auto text-center">
-            <h1 class="heading-serif text-3xl md:text-5xl lg:text-7xl font-bold mb-4 md:mb-6">Get in Touch</h1>
+            <p class="font-label text-center mb-3" style="font-size:9px;color:var(--mauve);">Reach Out</p>
+            <h1 class="heading-serif text-3xl md:text-5xl lg:text-7xl mb-4 md:mb-6">Get in Touch</h1>
             <p class="text-base md:text-xl lg:text-2xl text-gray-300 max-w-3xl mx-auto">
                 Have a question? Want to commission a custom piece? We'd love to hear from you.
             </p>
@@ -247,7 +220,8 @@
                                 required></textarea>
                         </div>
                         <button type="submit"
-                            class="w-full bg-white text-black px-6 py-3 md:px-8 md:py-4 uppercase tracking-wider text-sm font-bold hover-scale hover:bg-gray-100 transition-all duration-300 shadow-lg min-h-[44px] flex items-center justify-center">
+                            class="w-full font-label min-h-[44px] flex items-center justify-center"
+                            style="background:var(--black);color:var(--cream);border:2px solid rgba(245,240,235,0.3);font-size:9px;letter-spacing:0.25em;padding:14px;">
                             Send Message
                         </button>
                     </form>
@@ -298,24 +272,20 @@
                 Asked Questions</h2>
             <div class="space-y-8">
                 <div class="border-b border-gray-800 pb-6">
-                    <h3 class="heading-serif text-xl font-bold mb-3">How do I care for my hand-painted piece?</h3>
-                    <p class="text-gray-300">Hand wash in cold water with mild detergent. Do not bleach or tumble dry.
-                        Lay flat to dry. Avoid harsh chemicals or abrasive surfaces.</p>
+                    <h3 class="heading-serif text-xl mb-3">How do I care for my hand-painted piece?</h3>
+                    <p style="color:var(--blush);font-weight:300;line-height:1.8;">Machine wash inside out on a gentle cycle. Mild detergent only. Air dry in shade. Iron reverse side only — never directly on the painted area.</p>
                 </div>
                 <div class="border-b border-gray-800 pb-6">
-                    <h3 class="heading-serif text-xl font-bold mb-3">How long does a custom commission take?</h3>
-                    <p class="text-gray-300">Timelines vary based on complexity, but typically range from 2-6 weeks.
-                        We'll provide an estimated timeline when you place your commission.</p>
+                    <h3 class="heading-serif text-xl mb-3">How long does a custom commission take?</h3>
+                    <p style="color:var(--blush);font-weight:300;line-height:1.8;">Custom pieces take 1–2 weeks to complete. We take 50% as a deposit before starting work.</p>
                 </div>
                 <div class="border-b border-gray-800 pb-6">
-                    <h3 class="heading-serif text-xl font-bold mb-3">Can I return or exchange a piece?</h3>
-                    <p class="text-gray-300">Due to the one-of-one nature of our pieces, all sales are final. However,
-                        we're happy to work with you if there's an issue with your order.</p>
+                    <h3 class="heading-serif text-xl mb-3">Can I return or exchange a piece?</h3>
+                    <p style="color:var(--blush);font-weight:300;line-height:1.8;">All sales are final. Every piece is handmade and one-of-a-kind. Check sizing carefully before ordering. If your order arrives damaged, contact us within 48 hours with a photo.</p>
                 </div>
                 <div class="border-b border-gray-800 pb-6">
-                    <h3 class="heading-serif text-xl font-bold mb-3">Do you ship internationally?</h3>
-                    <p class="text-gray-300">Yes, we ship worldwide. Shipping costs and timelines vary by location.
-                        Contact us for specific shipping information.</p>
+                    <h3 class="heading-serif text-xl mb-3">Do you ship internationally?</h3>
+                    <p style="color:var(--blush);font-weight:300;line-height:1.8;">We ship pan-India only. Flat ₹50 on all orders. Delivered in 2–4 business days via Delhivery.</p>
                 </div>
                 <div>
                     <h3 class="heading-serif text-xl font-bold mb-3">Can I see progress photos of my commission?</h3>
@@ -331,9 +301,8 @@
         <div class="max-w-7xl mx-auto">
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-8 md:mb-12">
                 <div>
-                    <a href="index.html" class="heading-serif text-2xl font-bold mb-4 block">mair.</a>
-                    <p class="text-gray-500 text-sm">Hand-painted wearable art. One-of-one pieces crafted with
-                        intention.</p>
+                    <a href="index.html" class="font-logo text-2xl mb-4 block">mair.</a>
+                    <p class="text-sm" style="color:var(--mauve);font-weight:300;">Hand-painted wearable art. One-of-one pieces crafted with intention.</p>
                 </div>
                 <div>
                     <h4 class="uppercase tracking-wider text-sm mb-4 text-metallic">Shop</h4>
@@ -348,20 +317,20 @@
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="about.html" class="hover-fade">Our Story</a></li>
                         <li><a href="about.html" class="hover-fade">Process</a></li>
-                        <li><a href="#" class="hover-fade">Care Guide</a></li>
+                        <li><a href="care.html" class="hover-fade">Care Guide</a></li>
                     </ul>
                 </div>
                 <div>
                     <h4 class="uppercase tracking-wider text-sm mb-4 text-metallic">Support</h4>
                     <ul class="space-y-2 text-sm text-gray-400">
                         <li><a href="contact.html" class="hover-fade">Contact</a></li>
-                        <li><a href="#" class="hover-fade">Shipping</a></li>
-                        <li><a href="#" class="hover-fade">Returns</a></li>
+                        <li><a href="shipping.html" class="hover-fade">Shipping</a></li>
+                        <li><a href="returns.html" class="hover-fade">Returns</a></li>
                     </ul>
                 </div>
             </div>
             <div class="border-t border-gray-900 pt-8 text-center text-sm text-gray-500">
-                <p>&copy; 2024 Mair. All rights reserved.</p>
+                <p style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.2em;">&copy; 2026 mair. All rights reserved.</p>
             </div>
         </div>
     </footer>

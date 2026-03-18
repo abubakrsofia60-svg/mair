@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipping | mair. | Hand-Painted Wearable Art</title>
+    <meta name="description" content="mair. ships pan-India only. Flat ₹50 on all orders. 2–4 business days via Delhivery.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root { --black:#0A0A0A;--charcoal:#161616;--graphite:#222222;--cream:#F5F0EB;--blush:#D4B5A8;--dusty-rose:#C4938A;--mauve:#9B7B7B;--gold:#B8956A;--warm-white:#FAF7F4; }
+        * { border-radius:0 !important; }
+        body { font-family:'Jost',sans-serif;font-weight:300;background-color:var(--black);color:var(--cream);overflow-x:hidden; }
+        .font-logo { font-family:'Special Elite',cursive; }
+        .heading-serif { font-family:'Cormorant Garamond',serif;font-weight:300;line-height:1.05; }
+        .font-label { font-family:'Cinzel',serif;letter-spacing:0.3em;text-transform:uppercase; }
+        .hover-fade { transition:opacity 0.3s ease; }
+        .hover-fade:hover { opacity:0.75; }
+        nav a { font-family:'Cinzel',serif;letter-spacing:0.25em;font-size:10px; }
+        nav .font-logo { font-size:22px;letter-spacing:0.02em; }
+        .mobile-menu { transform:translateX(-100%);transition:transform 0.3s ease-in-out; }
+        .mobile-menu.open { transform:translateX(0); }
+        .menu-overlay { opacity:0;visibility:hidden;transition:opacity 0.3s ease-in-out,visibility 0.3s ease-in-out; }
+        .menu-overlay.open { opacity:1;visibility:visible; }
+        .info-row { display:flex;gap:48px;align-items:baseline;padding:24px 0;border-bottom:1px solid rgba(255,255,255,0.05); }
+        .info-row:last-child { border-bottom:none; }
+        .info-label { font-family:'Cinzel',serif;font-size:8px;letter-spacing:0.25em;text-transform:uppercase;color:var(--mauve);min-width:160px;flex-shrink:0; }
+        .info-value { font-family:'Jost',sans-serif;font-weight:300;font-size:14px;line-height:1.9;color:var(--blush); }
+    </style>
+    <script src="cart.js"></script>
+    <script src="firebase.js" defer></script>
+    <script src="auth-modal.js" defer></script>
+</head>
+<body>
+    <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="font-logo text-2xl tracking-tight">mair.</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover-fade">Home</a>
+                    <a href="shop.html" class="hover-fade">Shop</a>
+                    <a href="collections.html" class="hover-fade">Collections</a>
+                    <a href="about.html" class="hover-fade">About</a>
+                    <a href="contact.html" class="hover-fade">Contact</a>
+                    <a href="https://www.instagram.com/wear_mair/" target="_blank" class="hover-fade">Instagram</a>
+                    <a href="cart.html" class="relative hover-fade flex items-center">Cart
+                        <span id="cart-count" class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold items-center justify-center"></span>
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Toggle menu">
+                    <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="menu-overlay" class="menu-overlay fixed inset-0 bg-black/80 z-40 md:hidden"></div>
+        <div id="mobile-menu" class="mobile-menu fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto">
+            <div class="p-6">
+                <a href="index.html" class="font-logo text-2xl tracking-tight block mb-8">mair.</a>
+                <nav class="space-y-4">
+                    <a href="index.html" class="block py-3 border-b border-gray-800 hover-fade">Home</a>
+                    <a href="shop.html" class="block py-3 border-b border-gray-800 hover-fade">Shop</a>
+                    <a href="about.html" class="block py-3 border-b border-gray-800 hover-fade">About</a>
+                    <a href="contact.html" class="block py-3 border-b border-gray-800 hover-fade">Contact</a>
+                    <a href="cart.html" class="block py-3 border-b border-gray-800 hover-fade">Cart</a>
+                </nav>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-24 md:pt-36 pb-10 px-4 md:px-6">
+        <div class="max-w-4xl mx-auto">
+            <p class="font-label mb-3" style="font-size:9px;color:var(--mauve);">Delivery</p>
+            <h1 class="heading-serif text-4xl md:text-6xl mb-6">Shipping</h1>
+            <p style="color:var(--blush);line-height:1.9;max-width:480px;">Simple. Flat rate. No surprises.</p>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-20 px-4 md:px-6">
+        <div class="max-w-4xl mx-auto">
+            <div style="border-top:1px solid rgba(255,255,255,0.06);">
+                <div class="info-row">
+                    <span class="info-label">Where We Ship</span>
+                    <span class="info-value">mair. ships pan-India only at this time. We do not currently ship internationally.</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Shipping Charges</span>
+                    <span class="info-value">A flat shipping fee of ₹50 is charged on all orders, regardless of order size or location.</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Processing Time</span>
+                    <span class="info-value">Orders are processed and handed to our courier partner within 1–3 business days of payment being confirmed. Custom commission pieces follow a separate timeline.</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Delivery Time</span>
+                    <span class="info-value">Once shipped, standard delivery takes 2–4 business days depending on your location. You will receive a tracking number via email or WhatsApp once your order is dispatched.</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Courier Partner</span>
+                    <span class="info-value">We ship through Delhivery. Tracking updates will be available on the Delhivery website using your tracking number.</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Custom Commissions</span>
+                    <span class="info-value">Custom pieces are handmade to order and take 1–2 weeks to complete before dispatch. Delivery time applies after dispatch.</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Note</span>
+                    <span class="info-value">Delivery timelines are estimates and can occasionally vary due to courier delays, public holidays, or remote pin codes. If your order is significantly delayed, please reach out to us and we will follow up with the courier on your behalf.</span>
+                </div>
+            </div>
+
+            <div style="margin-top:64px;padding:40px;background:var(--charcoal);border:1px solid rgba(255,255,255,0.06);">
+                <p class="font-label mb-4" style="font-size:8px;color:var(--dusty-rose);">Questions</p>
+                <p class="heading-serif text-2xl mb-4">Need help with your order?</p>
+                <p style="color:var(--blush);line-height:1.9;margin-bottom:24px;">Message on Instagram or WhatsApp. We respond same day.</p>
+                <a href="contact.html" class="font-label inline-block" style="background:transparent;color:var(--cream);border:1px solid rgba(245,240,235,0.3);padding:12px 28px;font-size:9px;letter-spacing:0.25em;">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 md:py-16 px-4 md:px-6 bg-black border-t border-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-8 md:mb-12">
+                <div><a href="index.html" class="font-logo text-2xl mb-4 block">mair.</a><p class="text-sm" style="color:var(--mauve);font-weight:300;">Hand-painted wearable art. One-of-one pieces crafted with intention.</p></div>
+                <div><h4 class="font-label mb-4" style="font-size:9px;color:var(--blush);">Shop</h4><ul class="space-y-2 text-sm" style="color:var(--mauve);"><li><a href="shop.html" class="hover-fade">All Products</a></li><li><a href="contact.html" class="hover-fade">Custom Commissions</a></li></ul></div>
+                <div><h4 class="font-label mb-4" style="font-size:9px;color:var(--blush);">About</h4><ul class="space-y-2 text-sm" style="color:var(--mauve);"><li><a href="about.html" class="hover-fade">Our Story</a></li><li><a href="care.html" class="hover-fade">Care Guide</a></li></ul></div>
+                <div><h4 class="font-label mb-4" style="font-size:9px;color:var(--blush);">Support</h4><ul class="space-y-2 text-sm" style="color:var(--mauve);"><li><a href="contact.html" class="hover-fade">Contact</a></li><li><a href="shipping.html" class="hover-fade">Shipping</a></li><li><a href="returns.html" class="hover-fade">Returns</a></li></ul></div>
+            </div>
+            <div class="border-t border-gray-900 pt-8 text-center"><p style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.2em;">&copy; 2026 mair. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script>
+        const btn=document.getElementById('mobile-menu-btn'),menu=document.getElementById('mobile-menu'),overlay=document.getElementById('menu-overlay'),mi=document.getElementById('menu-icon'),ci=document.getElementById('close-icon');
+        function toggle(){menu.classList.toggle('open');overlay.classList.toggle('open');mi.classList.toggle('hidden');ci.classList.toggle('hidden');document.body.style.overflow=menu.classList.contains('open')?'hidden':'';}
+        btn&&btn.addEventListener('click',toggle);overlay&&overlay.addEventListener('click',toggle);
+        menu&&menu.querySelectorAll('a').forEach(l=>l.addEventListener('click',toggle));
+    </script>
+</body>
+</html>

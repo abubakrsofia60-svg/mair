@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Guide | mair. | Hand-Painted Wearable Art</title>
+    <meta name="description" content="How to care for your mair. pieces — apparel, metal jewellery, lighter cases, and clay.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root { --black:#0A0A0A;--charcoal:#161616;--graphite:#222222;--cream:#F5F0EB;--blush:#D4B5A8;--dusty-rose:#C4938A;--mauve:#9B7B7B;--gold:#B8956A;--warm-white:#FAF7F4; }
+        * { border-radius:0 !important; }
+        body { font-family:'Jost',sans-serif;font-weight:300;background-color:var(--black);color:var(--cream);overflow-x:hidden; }
+        .font-logo { font-family:'Special Elite',cursive; }
+        .heading-serif { font-family:'Cormorant Garamond',serif;font-weight:300;line-height:1.05; }
+        .font-label { font-family:'Cinzel',serif;letter-spacing:0.3em;text-transform:uppercase; }
+        .hover-fade { transition:opacity 0.3s ease; }
+        .hover-fade:hover { opacity:0.75; }
+        nav a { font-family:'Cinzel',serif;letter-spacing:0.25em;font-size:10px; }
+        nav .font-logo { font-size:22px;letter-spacing:0.02em; }
+        .mobile-menu { transform:translateX(-100%);transition:transform 0.3s ease-in-out; }
+        .mobile-menu.open { transform:translateX(0); }
+        .menu-overlay { opacity:0;visibility:hidden;transition:opacity 0.3s ease-in-out,visibility 0.3s ease-in-out; }
+        .menu-overlay.open { opacity:1;visibility:visible; }
+        .care-category { border-left:1px solid rgba(212,181,168,0.15);padding-left:28px;margin-bottom:56px; }
+        .care-row { padding:20px 0;border-bottom:1px solid rgba(255,255,255,0.04); }
+        .care-row:last-child { border-bottom:none; }
+        ul.care-list { list-style:none;padding:0;margin:0; }
+        ul.care-list li { color:var(--blush);line-height:1.9;padding-left:16px;position:relative;margin-bottom:6px; }
+        ul.care-list li:before { content:'·';position:absolute;left:0;color:var(--mauve); }
+    </style>
+    <script src="cart.js"></script>
+    <script src="firebase.js" defer></script>
+    <script src="auth-modal.js" defer></script>
+</head>
+<body>
+    <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="font-logo text-2xl tracking-tight">mair.</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover-fade">Home</a>
+                    <a href="shop.html" class="hover-fade">Shop</a>
+                    <a href="collections.html" class="hover-fade">Collections</a>
+                    <a href="about.html" class="hover-fade">About</a>
+                    <a href="contact.html" class="hover-fade">Contact</a>
+                    <a href="https://www.instagram.com/wear_mair/" target="_blank" class="hover-fade">Instagram</a>
+                    <a href="cart.html" class="relative hover-fade flex items-center">Cart
+                        <span id="cart-count" class="ml-2 hidden w-6 h-6 bg-white text-black border border-black text-xs font-bold items-center justify-center"></span>
+                    </a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2" aria-label="Toggle menu">
+                    <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="menu-overlay" class="menu-overlay fixed inset-0 bg-black/80 z-40 md:hidden"></div>
+        <div id="mobile-menu" class="mobile-menu fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto">
+            <div class="p-6">
+                <a href="index.html" class="font-logo text-2xl tracking-tight block mb-8">mair.</a>
+                <nav class="space-y-4">
+                    <a href="index.html" class="block py-3 border-b border-gray-800 hover-fade">Home</a>
+                    <a href="shop.html" class="block py-3 border-b border-gray-800 hover-fade">Shop</a>
+                    <a href="about.html" class="block py-3 border-b border-gray-800 hover-fade">About</a>
+                    <a href="contact.html" class="block py-3 border-b border-gray-800 hover-fade">Contact</a>
+                    <a href="cart.html" class="block py-3 border-b border-gray-800 hover-fade">Cart</a>
+                </nav>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-24 md:pt-36 pb-10 px-4 md:px-6">
+        <div class="max-w-4xl mx-auto">
+            <p class="font-label mb-3" style="font-size:9px;color:var(--mauve);">Instructions</p>
+            <h1 class="heading-serif text-4xl md:text-6xl mb-6">Care Guide</h1>
+            <p style="color:var(--blush);line-height:1.9;max-width:520px;">Every piece is made by hand. How you care for it determines how long it stays that way.</p>
+        </div>
+    </section>
+
+    <section class="py-12 md:py-20 px-4 md:px-6">
+        <div class="max-w-4xl mx-auto">
+
+            <!-- Apparel -->
+            <div class="care-category">
+                <p class="font-label mb-2" style="font-size:8px;color:var(--dusty-rose);">01</p>
+                <h2 class="heading-serif text-3xl md:text-4xl mb-8">Hand-Painted Apparel</h2>
+                <p style="color:var(--blush);line-height:1.9;margin-bottom:24px;">Your mair. piece has been painted by hand using high-quality paints that bond directly to the fabric. With the right care, your piece will last through years of wear and washing without fading or cracking.</p>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Washing</p>
+                    <ul class="care-list">
+                        <li>Machine wash is fine — turn your garment inside out before putting it in</li>
+                        <li>Use a gentle/delicate cycle with cold or lukewarm water</li>
+                        <li>Use a mild detergent — avoid harsh detergents, bleach, or fabric softeners</li>
+                        <li>Hand wash is always preferred if you want to be extra careful</li>
+                    </ul>
+                </div>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Drying</p>
+                    <ul class="care-list">
+                        <li>Air dry in the shade — avoid direct sunlight for extended periods</li>
+                        <li>Do not tumble dry on high heat</li>
+                        <li>Do not wring or twist the garment</li>
+                    </ul>
+                </div>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Ironing</p>
+                    <ul class="care-list">
+                        <li>If ironing is needed, iron on the reverse side only</li>
+                        <li>Never iron directly over the painted area</li>
+                    </ul>
+                </div>
+                <p style="color:var(--mauve);font-size:13px;font-style:italic;margin-top:20px;">P.s. The more gently you treat it, the longer it lives — but it is built to be worn, not kept in a cupboard.</p>
+            </div>
+
+            <!-- Metal Jewellery -->
+            <div class="care-category">
+                <p class="font-label mb-2" style="font-size:8px;color:var(--dusty-rose);">02</p>
+                <h2 class="heading-serif text-3xl md:text-4xl mb-8">Metal Jewellery</h2>
+                <p style="color:var(--blush);line-height:1.9;margin-bottom:24px;">All mair. metal pieces are made from alloy with an anti-tarnish finish applied.</p>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Wearing</p>
+                    <ul class="care-list">
+                        <li>Remove before swimming, bathing, or washing hands</li>
+                        <li>Avoid contact with perfume, lotions, and oils — put jewellery on after applying any products</li>
+                    </ul>
+                </div>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Cleaning</p>
+                    <ul class="care-list">
+                        <li>Wipe your piece clean with a soft dry cloth before and after each use</li>
+                        <li>Do not soak in water or use liquid cleaners</li>
+                        <li>For stubborn marks, a very lightly dampened cloth can be used — dry immediately after</li>
+                    </ul>
+                </div>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Storing</p>
+                    <ul class="care-list">
+                        <li>Store in a pouch or box away from direct sunlight and humidity</li>
+                        <li>Keep pieces separate to avoid scratching</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Lighter Cases -->
+            <div class="care-category">
+                <p class="font-label mb-2" style="font-size:8px;color:var(--dusty-rose);">03</p>
+                <h2 class="heading-serif text-3xl md:text-4xl mb-8">Lighter Cases</h2>
+                <p style="color:var(--blush);line-height:1.9;margin-bottom:24px;">mair. lighter cases are hand-painted and built to be used daily.</p>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Water Resistance</p>
+                    <ul class="care-list">
+                        <li>The painted exterior is waterproof and weather resistant</li>
+                        <li>However, do not submerge the case — and obviously, keep water away from the lighter itself inside</li>
+                    </ul>
+                </div>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Fit</p>
+                    <ul class="care-list">
+                        <li>Each lighter case is made for a specific lighter size</li>
+                        <li>Only use the lighter model the case was made for. Forcing a different size lighter in can damage the case or the lighter</li>
+                    </ul>
+                </div>
+                <div class="care-row">
+                    <p class="font-label mb-3" style="font-size:8px;color:var(--mauve);">Cleaning</p>
+                    <ul class="care-list">
+                        <li>Wipe the outside with a soft dry cloth</li>
+                        <li>Avoid abrasive materials that could scratch the surface</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Clay -->
+            <div class="care-category">
+                <p class="font-label mb-2" style="font-size:8px;color:var(--dusty-rose);">04</p>
+                <h2 class="heading-serif text-3xl md:text-4xl mb-8">Clay Pieces</h2>
+                <div class="care-row">
+                    <ul class="care-list">
+                        <li>Handle with reasonable care — clay is durable but not indestructible</li>
+                        <li>Wipe clean with a dry or very slightly damp cloth</li>
+                        <li>Do not soak in water</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="py-12 md:py-16 px-4 md:px-6 bg-black border-t border-gray-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 mb-8 md:mb-12">
+                <div><a href="index.html" class="font-logo text-2xl mb-4 block">mair.</a><p class="text-sm" style="color:var(--mauve);font-weight:300;">Hand-painted wearable art. One-of-one pieces crafted with intention.</p></div>
+                <div><h4 class="font-label mb-4" style="font-size:9px;color:var(--blush);">Shop</h4><ul class="space-y-2 text-sm" style="color:var(--mauve);"><li><a href="shop.html" class="hover-fade">All Products</a></li><li><a href="contact.html" class="hover-fade">Custom Commissions</a></li></ul></div>
+                <div><h4 class="font-label mb-4" style="font-size:9px;color:var(--blush);">About</h4><ul class="space-y-2 text-sm" style="color:var(--mauve);"><li><a href="about.html" class="hover-fade">Our Story</a></li><li><a href="care.html" class="hover-fade">Care Guide</a></li></ul></div>
+                <div><h4 class="font-label mb-4" style="font-size:9px;color:var(--blush);">Support</h4><ul class="space-y-2 text-sm" style="color:var(--mauve);"><li><a href="contact.html" class="hover-fade">Contact</a></li><li><a href="shipping.html" class="hover-fade">Shipping</a></li><li><a href="returns.html" class="hover-fade">Returns</a></li></ul></div>
+            </div>
+            <div class="border-t border-gray-900 pt-8 text-center"><p style="font-family:'Cinzel',serif;font-size:9px;letter-spacing:0.2em;">&copy; 2026 mair. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script>
+        const btn=document.getElementById('mobile-menu-btn'),menu=document.getElementById('mobile-menu'),overlay=document.getElementById('menu-overlay'),mi=document.getElementById('menu-icon'),ci=document.getElementById('close-icon');
+        function toggle(){menu.classList.toggle('open');overlay.classList.toggle('open');mi.classList.toggle('hidden');ci.classList.toggle('hidden');document.body.style.overflow=menu.classList.contains('open')?'hidden':'';}
+        btn&&btn.addEventListener('click',toggle);overlay&&overlay.addEventListener('click',toggle);
+        menu&&menu.querySelectorAll('a').forEach(l=>l.addEventListener('click',toggle));
+    </script>
+</body>
+</html>
