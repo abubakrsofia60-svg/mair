@@ -200,6 +200,11 @@
                             style="background:transparent;color:var(--cream);border:1px solid rgba(245,240,235,0.2);font-size:9px;letter-spacing:0.25em;padding:14px;">
                             Message on Instagram
                         </button>
+                        <!-- Size Chart button — shown only for ring categories -->
+                        <button id="size-chart-btn" onclick="openSizeChart()" class="hidden w-full font-label min-h-[44px] flex items-center justify-center"
+                            style="background:transparent;color:var(--blush);border:1px solid rgba(212,181,168,0.3);font-size:9px;letter-spacing:0.25em;padding:14px;">
+                            View Size Chart
+                        </button>
                     </div>
                     <div class="border-t border-gray-800 pt-6">
                         <h3 class="heading-serif text-xl font-bold mb-4">Product Details</h3>
@@ -253,6 +258,18 @@
             </div>
         </div>
     </footer>
+
+    <!-- Size Chart Modal -->
+    <div id="size-chart-modal" class="contact-modal fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
+        <div class="bg-charcoal border border-gray-800 rounded-sm p-6 md:p-8 max-w-lg w-full max-h-[90vh] overflow-y-auto">
+            <div class="flex justify-between items-start mb-6">
+                <h3 class="heading-serif text-2xl font-bold">Ring Size Chart</h3>
+                <button onclick="closeSizeChart()" class="text-gray-400 hover-fade text-2xl">&times;</button>
+            </div>
+            <img src="Mair%20Website%20ABUBAKAR/Size%20chart/ring-size-chart.jpg" alt="Ring Size Chart" class="w-full mb-4" onerror="this.src='Mair%20Website%20ABUBAKAR/Size%20chart/size-chart.jpg'">
+            <p class="text-gray-400 text-sm" style="line-height:1.8;">Measure your finger circumference in cm. Full Finger Flame &amp; Med rings fit 6–8 cm. Full Finger Small rings fit 4–6 cm. For the best fit, measure at the end of the day when fingers are slightly larger.</p>
+        </div>
+    </div>
 
     <!-- Contact Modal -->
     <div id="contact-modal" class="contact-modal fixed inset-0 z-50 bg-black/80 flex items-center justify-center p-4">
@@ -309,7 +326,20 @@
 
         if (currentProduct) {
             document.getElementById('product-name').textContent = currentProduct.title;
-            document.getElementById('product-description').textContent = currentProduct.description;
+
+            // Append care guide for jewellery categories
+            const JEWELLERY_CARE = '\n\n— Care: Store dry, away from moisture and perfume. Wipe clean with a soft dry cloth. Anti-tarnish alloy — built to last.';
+            const LEATHER_CARE = '\n\n— Care: Wipe with a dry cloth. Avoid prolonged water exposure. Condition with leather balm occasionally to maintain suppleness.';
+            const JEWELLERY_CATS = new Set(['full-finger-flame', 'full-finger-med', 'full-finger-small', 'other-rings', 'necklaces', 'metal-earrings']);
+            const descEl = document.getElementById('product-description');
+            if (JEWELLERY_CATS.has(currentProduct.category)) {
+                descEl.textContent = currentProduct.description + JEWELLERY_CARE;
+            } else if (currentProduct.category === 'leather-bands') {
+                descEl.textContent = currentProduct.description + LEATHER_CARE;
+            } else {
+                descEl.textContent = currentProduct.description;
+            }
+
             document.getElementById('product-image').src = currentProduct.image;
             document.getElementById('product-image').alt = currentProduct.title;
             document.title = `${currentProduct.title} | Mair.`;
@@ -327,6 +357,12 @@
             }
             if ((!isNaN(priceNum) && priceNum > 0) || currentProduct.size) {
                 priceSizeEl.classList.remove('hidden');
+            }
+
+            // Show size chart button for ring categories
+            const RING_CATEGORIES = new Set(['full-finger-flame', 'full-finger-med', 'full-finger-small', 'other-rings']);
+            if (RING_CATEGORIES.has(currentProduct.category)) {
+                document.getElementById('size-chart-btn').classList.remove('hidden');
             }
 
             // Build gallery thumbnails if there are multiple images
@@ -482,6 +518,19 @@
             modal.classList.remove('open');
             document.body.style.overflow = '';
         }
+
+        // Size chart modal
+        function openSizeChart() {
+            document.getElementById('size-chart-modal').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeSizeChart() {
+            document.getElementById('size-chart-modal').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+        document.getElementById('size-chart-modal').addEventListener('click', function(e) {
+            if (e.target === this) closeSizeChart();
+        });
 
         // Copy product message to clipboard
         function copyProductMessage() {

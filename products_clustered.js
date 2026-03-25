@@ -69,13 +69,13 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9939.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9939.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_1347.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_1661.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9941.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9948.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9950.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9954.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9957.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9957.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_1347.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_1661.JPG"
     ]
   },
   {
@@ -147,12 +147,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9958.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9958.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_1348.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_1662.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9965.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9970.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9973.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9976.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9976.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_1348.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_1662.JPG"
     ]
   },
   {
@@ -183,12 +183,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9919.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9919.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_1346.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_1664.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9920.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9922.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9926.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9936.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9936.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_1346.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_1664.JPG"
     ]
   },
   {
@@ -210,7 +210,7 @@ const PRODUCTS = [
   },
   {
     "id": "full-finger-flame-skeletal-ribcage",
-    "title": "skeletal ribcage",
+    "title": "Skeletal Ribcage",
     "category": "full-finger-flame",
     "description": "Wear your bones on the outside. This full-finger ring wraps your finger in a hyper-detailed skeletal ribcage design — eerily realistic, undeniably cool. A must for anatomy fans, dark-aesthetic lovers, and metalheads.",
     "price": "1899",
@@ -218,12 +218,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9986.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9986.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_1349.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_1665.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9990.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9992.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9993.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9996.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9996.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_1349.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_1665.JPG"
     ]
   },
   {
@@ -236,12 +236,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9778.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9778.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_1338.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_1638.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9782.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9785.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9789.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9792.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9792.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_1338.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_1638.JPG"
     ]
   },
   {
@@ -254,12 +254,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9766.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9766.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_1337.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_1640.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9770.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9771.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9774.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9777.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9777.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_1337.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_1640.JPG"
     ]
   },
   {
@@ -272,16 +272,16 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9756.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9756.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_1336.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_1639.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9760.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9762.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9764.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9764.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_1336.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_1639.JPG"
     ]
   },
   {
     "id": "full-finger-small-bullet-skull",
-    "title": "Bullet skull",
+    "title": "Bullet Skull",
     "category": "full-finger-small",
     "description": "Small but lethal. A snug full-finger ring combining a bullet tip claw design with a bold skull face. Compact size makes it ideal for smaller fingers. Perfect for stacking or wearing solo as a statement.",
     "price": "1499",
@@ -289,11 +289,11 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9856.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9856.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_1341.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_1646.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9857.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9858.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9859.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9859.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_1341.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_1646.JPG"
     ]
   },
   {
@@ -306,13 +306,13 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9900.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9900.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_1345.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_1643.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9903.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9906.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9910.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9914.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9917.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9917.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_1345.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_1643.JPG"
     ]
   },
   {
@@ -325,12 +325,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9883.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9883.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_1344.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_1644.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9887.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9890.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9894.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9895.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9895.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_1344.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_1644.JPG"
     ]
   },
   {
@@ -343,12 +343,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9862.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9862.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_1343.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_1645.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9866.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9870.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9874.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9877.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9877.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_1343.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_1645.JPG"
     ]
   },
   {
@@ -361,12 +361,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9794.jpg",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9794.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_1339.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_1682.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9797.jpg",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9803.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9804.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9811.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9811.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_1339.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_1682.JPG"
     ]
   },
   {
@@ -379,20 +379,20 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9813.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9813.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_1340.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_1641.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9814.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9816.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9820.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9826.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9828.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9828.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_1340.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_1641.JPG"
     ]
   },
   {
     "id": "full-finger-small-new-folder-with-items",
-    "title": "New Folder With Items",
+    "title": "Claw Armour Ring",
     "category": "full-finger-small",
-    "description": "An exclusive one-of-a-kind piece. Limited stock, distinctive design — a rare find for collectors and enthusiasts alike.",
+    "description": "A compact full-finger armour ring with sharp claw detailing and a sculpted band — small in size, bold in presence.",
     "price": "1499",
     "size": "4-6cm",
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/New%20Folder%20With%20Items/DSC00340.png",
@@ -414,12 +414,12 @@ const PRODUCTS = [
     "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9831.JPG",
     "gallery": [
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9831.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_1342.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_1642.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9840.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9841.JPG",
       "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9844.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9847.JPG"
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9847.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_1342.JPG",
+      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_1642.JPG"
     ]
   },
   {
@@ -602,9 +602,9 @@ const PRODUCTS = [
   },
   {
     "id": "lighter-case-eyes-all-around",
-    "title": "Eyes all around",
+    "title": "Eyes All Around",
     "category": "lighter-case",
-    "description": "Handcrafted Eyes all around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Eyes All Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00088.png",
@@ -673,9 +673,9 @@ const PRODUCTS = [
   },
   {
     "id": "lighter-case-half-a-heart",
-    "title": "Half a heart",
+    "title": "Half a Heart",
     "category": "lighter-case",
-    "description": "Handcrafted Half a heart by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Half a Heart by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00112.jpg",
@@ -690,9 +690,9 @@ const PRODUCTS = [
   },
   {
     "id": "lighter-case-hand-smoky",
-    "title": "Hand smoky",
+    "title": "Hand Smoky",
     "category": "lighter-case",
-    "description": "Handcrafted Hand smoky by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Hand Smoky by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "3200",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02247.jpg",
@@ -707,9 +707,9 @@ const PRODUCTS = [
   },
   {
     "id": "lighter-case-hum-do-humare-do",
-    "title": "Hum do humare do",
+    "title": "Hum Do Humare Do",
     "category": "lighter-case",
-    "description": "Handcrafted Hum do humare do by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Hum Do Humare Do by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "3899",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00160.jpg",
@@ -917,9 +917,9 @@ const PRODUCTS = [
   },
   {
     "id": "lighter-case-pink-hearts-all-around",
-    "title": "Pink hearts all around",
+    "title": "Pink Hearts All Around",
     "category": "lighter-case",
-    "description": "Handcrafted Pink hearts all around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Pink Hearts All Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00134.jpg",
@@ -936,9 +936,9 @@ const PRODUCTS = [
   },
   {
     "id": "lighter-case-purple-heart-all-over",
-    "title": "Purple heart all over",
+    "title": "Purple Heart All Over",
     "category": "lighter-case",
-    "description": "Handcrafted Purple heart all over by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Purple Heart All Over by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00083.png",
@@ -1092,9 +1092,9 @@ const PRODUCTS = [
   },
   {
     "id": "lighter-case-trippy-rounds-green",
-    "title": "Trippy rounds Green",
+    "title": "Trippy Rounds Green",
     "category": "lighter-case",
-    "description": "Handcrafted Trippy rounds Green by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Trippy Rounds Green by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/DSC00079.png",
@@ -1197,7 +1197,7 @@ const PRODUCTS = [
   },
   {
     "id": "metal-earrings-blade-witth-chain",
-    "title": "Blade Witth Chain",
+    "title": "Blade With Chain",
     "category": "metal-earrings",
     "description": "Handcrafted Blade Witth Chain by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "499",
@@ -1293,9 +1293,9 @@ const PRODUCTS = [
   },
   {
     "id": "metal-earrings-wisdom-tree",
-    "title": "wisdom tree",
+    "title": "Wisdom Tree",
     "category": "metal-earrings",
-    "description": "Handcrafted wisdom tree by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Wisdom Tree by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "599",
     "size": "",
     "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/wisdom%20tree/IMG_0615%202.JPG",
