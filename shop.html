@@ -242,63 +242,6 @@
         </div>
     </section>
 
-    <!-- Hum Do Aur Hamare Do Banner (lighter cases only) -->
-    <div id="hum-do-banner" style="display:none;">
-      <style>
-        .hd-banner,.hd-banner *{box-sizing:border-box;margin:0;padding:0}
-        .hd-banner{width:100%;background-color:#1a1008;padding:68px 24px 56px;font-family:'DM Sans',sans-serif;text-align:center;overflow:hidden;position:relative}
-        .hd-banner::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");opacity:0.035;pointer-events:none;z-index:0}
-        .hd-inner{position:relative;z-index:1}
-        .hd-label{display:block;font-size:10px;font-weight:500;letter-spacing:0.24em;color:#c9935a;text-transform:uppercase;margin-bottom:16px}
-        .hd-rule{width:28px;height:1px;background:#4a3318;margin:0 auto 22px}
-        .hd-title{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(30px,5vw,52px);color:#f5e6cc;line-height:1.1;margin-bottom:10px}
-        .hd-roman{font-size:11px;font-weight:300;letter-spacing:0.24em;color:#5a4535;text-transform:lowercase;margin-bottom:26px}
-        .hd-desc{font-size:clamp(13px,1.6vw,15px);font-weight:300;color:#b0a090;max-width:400px;margin:0 auto 44px;line-height:1.85}
-        .hd-desc em{font-style:normal;color:#d4bfa0;font-weight:400}
-        .hd-carousel-wrap{overflow:hidden;margin:0 -24px 48px;-webkit-mask-image:linear-gradient(to right,transparent 0%,black 7%,black 93%,transparent 100%);mask-image:linear-gradient(to right,transparent 0%,black 7%,black 93%,transparent 100%)}
-        .hd-track{display:flex;gap:20px;padding:6px 24px;width:max-content;animation:hd-scroll 24s linear infinite;will-change:transform}
-        .hd-track:hover{animation-play-state:paused}
-        @keyframes hd-scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-        .hd-card{width:148px;flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:12px}
-        .hd-card-img{width:148px;height:188px;border-radius:12px;overflow:hidden;background:#231508;border:0.5px solid #4a3318;position:relative;transition:border-color 0.3s ease}
-        .hd-card:hover .hd-card-img{border-color:#c9935a}
-        .hd-card-img img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;transition:transform 0.55s ease}
-        .hd-card:hover .hd-card-img img{transform:scale(1.06)}
-        .hd-badge{position:absolute;top:8px;left:8px;background:rgba(26,16,8,0.78);border:0.5px solid #4a3318;border-radius:100px;font-size:9px;font-weight:500;color:#c9935a;letter-spacing:0.1em;padding:3px 9px}
-        .hd-card-name{font-size:11px;font-weight:400;color:#7a6a55;letter-spacing:0.04em;text-align:center;line-height:1.45}
-        .hd-card-name strong{display:block;font-size:12px;font-weight:500;color:#a08060;letter-spacing:0.06em;margin-bottom:2px}
-        .hd-cta-wrap{display:flex;flex-direction:column;align-items:center;gap:16px}
-        .hd-cta{display:inline-block;background:#c9935a;color:#1a1008;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:500;letter-spacing:0.08em;padding:15px 36px;border-radius:100px;text-decoration:none;border:none;cursor:pointer;transition:background 0.25s ease,transform 0.15s ease,box-shadow 0.25s ease}
-        .hd-cta:hover{background:#dba870;transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,147,90,0.22)}
-        .hd-fine{font-size:10px;font-weight:300;color:#3a2e22;letter-spacing:0.07em}
-        .hd-fine span{margin:0 7px;color:#4a3318}
-        @media(max-width:600px){.hd-banner{padding:48px 16px 40px}.hd-carousel-wrap{margin:0 -16px 36px}.hd-track{gap:14px;padding:6px 16px;animation-duration:18s}.hd-card{width:124px}.hd-card-img{width:124px;height:158px}}
-      </style>
-      <section class="hd-banner" aria-label="Hum Do Aur Hamare Do — paired lighter cases">
-        <div class="hd-inner">
-          <span class="hd-label">new drop &nbsp;·&nbsp; lighter cases</span>
-          <div class="hd-rule"></div>
-          <h2 class="hd-title">हम दो और हमारे दो</h2>
-          <p class="hd-roman">hum do aur hamare do</p>
-          <p class="hd-desc">hand-painted lighter cases made for two.<br><em>one for you. one for your person.</em><br>best friends, lovers, partners in crime — every pair is a one-of-one. yours and only yours.</p>
-          <div class="hd-carousel-wrap">
-            <div class="hd-track">
-              <div class="hd-card"><div class="hd-card-img"><img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/IMG_6499.JPG" alt="Pink and purple heart lighter cases" loading="lazy"><span class="hd-badge">pair 01</span></div><p class="hd-card-name"><strong>dil se dil tak</strong>pink hearts &amp; purple hearts</p></div>
-              <div class="hd-card"><div class="hd-card-img"><img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%20PM.jpg" alt="Orange and grey half heart lighter cases" loading="lazy"><span class="hd-badge">pair 02</span></div><p class="hd-card-name"><strong>aadha aadha</strong>half &amp; half — one heart, two halves</p></div>
-              <div class="hd-card"><div class="hd-card-img"><img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00163.jpg" alt="Sculptural face lighter cases" loading="lazy"><span class="hd-badge">pair 03</span></div><p class="hd-card-name"><strong>cool chacha &amp; hot chachi</strong>septum piercing &amp; red lips</p></div>
-              <div class="hd-card" aria-hidden="true"><div class="hd-card-img"><img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/IMG_6499.JPG" alt="" loading="lazy"><span class="hd-badge">pair 01</span></div><p class="hd-card-name"><strong>dil se dil tak</strong>pink hearts &amp; purple hearts</p></div>
-              <div class="hd-card" aria-hidden="true"><div class="hd-card-img"><img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%20PM.jpg" alt="" loading="lazy"><span class="hd-badge">pair 02</span></div><p class="hd-card-name"><strong>aadha aadha</strong>half &amp; half — one heart, two halves</p></div>
-              <div class="hd-card" aria-hidden="true"><div class="hd-card-img"><img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00163.jpg" alt="" loading="lazy"><span class="hd-badge">pair 03</span></div><p class="hd-card-name"><strong>cool chacha &amp; hot chachi</strong>septum piercing &amp; red lips</p></div>
-            </div>
-          </div>
-          <div class="hd-cta-wrap">
-            <a href="contact.html" class="hd-cta">get yours customised &nbsp;&rarr;</a>
-            <p class="hd-fine">each set is hand-painted <span>·</span> sold as a pair <span>·</span> open for custom commissions</p>
-          </div>
-        </div>
-      </section>
-    </div>
-
     <!-- Product Grid -->
     <section class="py-12 md:py-20 px-4 md:px-6">
         <div class="max-w-7xl mx-auto">
@@ -411,10 +354,7 @@
 
         function renderProducts(filter) {
             currentFilter = filter;
-            // Show/hide Hum Do banner
-            const humDoBanner = document.getElementById('hum-do-banner');
-            if (humDoBanner) humDoBanner.style.display = filter === 'lighter-case' ? 'block' : 'none';
-            const grid = document.getElementById('product-grid');
+const grid = document.getElementById('product-grid');
             const noProducts = document.getElementById('no-products');
             const countEl = document.getElementById('product-count');
 
