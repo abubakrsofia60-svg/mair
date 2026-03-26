@@ -229,7 +229,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
   <span class="logo">mair.</span>
   <h2>Admin Portal</h2>
   <p>Restricted — store owner only</p>
-  <div class="fld"><label>Email</label><input type="email" id="le" placeholder="wear.mair@gmail.com" autocomplete="email"/></div>
+  <div class="fld"><label>Email</label><input type="email" id="le" placeholder="Email address" autocomplete="username"/></div>
   <div class="fld"><label>Password</label><input type="password" id="lp" placeholder="••••••••" autocomplete="current-password"/></div>
   <button class="btn-main" id="lbtn" onclick="doLogin()">Sign In</button>
   <p id="login-err"></p>
@@ -470,8 +470,10 @@ function editProd(id, isStatic){
   const p=isStatic ? staticProds.find(x=>x.id===id) : adminProds.find(x=>x.id===id);
   if(!p)return;
   editId=id; editIsStatic=!!isStatic;
-  // Collect images: prefer images[] array, fallback to single image/cover
-  const imgs = p.images && p.images.length ? [...p.images] : (p.image||p.cover ? [p.image||p.cover] : []);
+  // Collect images: prefer images[], then gallery[] (static catalog), then single image/cover
+  const imgs = (p.images && p.images.length) ? [...p.images]
+              : (p.gallery && p.gallery.length) ? [...p.gallery]
+              : (p.image||p.cover) ? [p.image||p.cover] : [];
   modalImages = imgs.filter(Boolean);
   document.getElementById('pm-title').textContent= isStatic ? 'Edit Static Listing' : 'Edit Listing';
   document.getElementById('pm-name').value=p.title||p.name||'';
