@@ -89,6 +89,16 @@
     <script src="cart.js"></script>
     <script src="firebase.js" defer></script>
     <script src="auth-modal.js" defer></script>
+    <!-- Firebase for loading admin products -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+    <script>
+      (function(){
+        const cfg={apiKey:"AIzaSyAfip-f44oUeJqPYKN0lwv-RCTAxImjgWg",authDomain:"mair-website.firebaseapp.com",projectId:"mair-website",storageBucket:"mair-website.firebasestorage.app",messagingSenderId:"281825471767",appId:"1:281825471767:web:3650721418f9e33af5db52"};
+        try{if(!firebase.apps.find(a=>a.name==='pd'))firebase.initializeApp(cfg,'pd');}catch(e){}
+        window._pdDb=firebase.app('pd').firestore();
+      })();
+    </script>
 </head>
 
 <body class="bg-black text-beige">
@@ -319,15 +329,31 @@
         const productId = urlParams.get('id');
         let currentProduct = null;
 
-        // Load product data from PRODUCTS array
-        if (productId && typeof PRODUCTS !== 'undefined') {
-            currentProduct = PRODUCTS.find(p => p.id === productId) || null;
-        }
+        // Load product — static catalog first, Firestore adminProducts fallback
+        async function loadProduct() {
+            if (!productId) { window.location.href = 'shop.html'; return; }
 
-        if (currentProduct) {
+            // Try static catalog first
+            if (typeof PRODUCTS !== 'undefined') {
+                currentProduct = PRODUCTS.find(p => p.id === productId) || null;
+            }
+
+            // Fallback: load from Firestore adminProducts
+            if (!currentProduct && window._pdDb) {
+                try {
+                    const doc = await window._pdDb.collection('adminProducts').doc(productId).get();
+                    if (doc.exists) {
+                        const d = doc.data();
+                        currentProduct = { id: doc.id, title: d.name, name: d.name, price: String(d.price||''), image: d.image||'', images: d.images||[], category: d.category||'', description: d.description||'', shoppable: d.shoppable };
+                    }
+                } catch(e) { console.warn('Firestore lookup failed:', e); }
+            }
+
+            if (!currentProduct) { window.location.href = 'shop.html'; return; }
+
             document.getElementById('product-name').textContent = currentProduct.title;
 
-            // Append care guide for jewellery categories
+            // Care guide
             const JEWELLERY_CARE = '\n\n— Care: Store dry, away from moisture and perfume. Wipe clean with a soft dry cloth. Anti-tarnish alloy — built to last.';
             const LEATHER_CARE = '\n\n— Care: Wipe with a dry cloth. Avoid prolonged water exposure. Condition with leather balm occasionally to maintain suppleness.';
             const JEWELLERY_CATS = new Set(['full-finger-flame', 'full-finger-med', 'full-finger-small', 'other-rings', 'necklaces', 'metal-earrings']);
@@ -340,7 +366,7 @@
                 descEl.textContent = currentProduct.description;
             }
 
-            document.getElementById('product-image').src = currentProduct.image;
+            document.getElementById('product-image').src = currentProduct.image || currentProduct.cover || '';
             document.getElementById('product-image').alt = currentProduct.title;
             document.title = `${currentProduct.title} | Mair.`;
 
@@ -359,29 +385,33 @@
                 priceSizeEl.classList.remove('hidden');
             }
 
-            // Show size chart button for ring categories
+            // Ring size chart
             const RING_CATEGORIES = new Set(['full-finger-flame', 'full-finger-med', 'full-finger-small', 'other-rings']);
             if (RING_CATEGORIES.has(currentProduct.category)) {
                 document.getElementById('size-chart-btn').classList.remove('hidden');
             }
 
-            // Build gallery thumbnails if there are multiple images
-            const gallery = currentProduct.gallery || [];
-            if (gallery.length > 1) {
+            // Gallery — prefer images[] (admin), fallback to gallery[] (legacy)
+            const allImgs = (currentProduct.images && currentProduct.images.length > 0)
+                ? currentProduct.images
+                : (currentProduct.gallery || []);
+
+            if (allImgs.length > 1) {
                 const galleryEl = document.getElementById('product-gallery');
                 galleryEl.classList.remove('hidden');
-                galleryEl.innerHTML = gallery.map((src, i) => `
-                    <div class="image-placeholder aspect-square rounded-sm overflow-hidden cursor-pointer hover-scale ${i === 0 ? 'ring-2 ring-white' : ''
+                galleryEl.style.display = 'grid';
+                galleryEl.innerHTML = allImgs.map((src, i) => `
+                    <div class="image-placeholder aspect-square overflow-hidden cursor-pointer hover-scale ${i === 0 ? 'ring-2 ring-white' : ''
                     }" onclick="switchImage(this, '${src}')">
                         <img src="${src}" alt="View ${i + 1}" class="w-full h-full object-cover" loading="lazy"
                              onerror="this.parentElement.style.display='none'">
                     </div>
                 `).join('');
             }
-        } else {
-            // Redirect to shop if product not found
-            window.location.href = 'shop.html';
         }
+
+        loadProduct();
+
 
         // Switch main image on thumbnail click
         function switchImage(thumbEl, src) {

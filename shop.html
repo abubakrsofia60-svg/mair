@@ -112,6 +112,29 @@
     <script src="cart.js"></script>
     <script src="firebase.js" defer></script>
     <script src="auth-modal.js" defer></script>
+    <!-- Firebase SDK for loading admin-created products -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
+    <script>
+      // Initialise a separate Firebase app instance for reading adminProducts
+      // (the main firebase.js also initialises Firebase, so we use a named app)
+      (function() {
+        const FB_CONFIG = {
+          apiKey: "AIzaSyAfip-f44oUeJqPYKN0lwv-RCTAxImjgWg",
+          authDomain: "mair-website.firebaseapp.com",
+          projectId: "mair-website",
+          storageBucket: "mair-website.firebasestorage.app",
+          messagingSenderId: "281825471767",
+          appId: "1:281825471767:web:3650721418f9e33af5db52"
+        };
+        try {
+          if (!firebase.apps.find(a => a.name === 'shop')) {
+            firebase.initializeApp(FB_CONFIG, 'shop');
+          }
+        } catch(e) { /* already initialised */ }
+        window._shopDb = firebase.app('shop').firestore();
+      })();
+    </script>
 </head>
 
 <body class="bg-black text-beige">
@@ -419,8 +442,44 @@
         });
 
         // ─── Init ─────────────────────────────────────────────────────────────────
-        document.addEventListener('DOMContentLoaded', () => {
-            // Check for category param in URL
+        document.addEventListener('DOMContentLoaded', async () => {
+            // Load admin-created products from Firestore and prepend to static list
+            try {
+                const snap = await window._shopDb.collection('adminProducts')
+                    .where('shoppable', '==', true)
+                    .get();
+                const adminItems = snap.docs.map(d => {
+                    const p = d.data();
+                    return {
+                        id:          d.id,
+                        title:       p.name || 'Mair Piece',
+                        name:        p.name || 'Mair Piece',
+                        price:       String(p.price || ''),
+                        image:       p.image || '',
+                        category:    p.category || 'other',
+                        description: p.description || '',
+                        shoppable:   true,
+                        _source:     'admin'
+                    };
+                });
+                if (adminItems.length) {
+                    // Build a set of IDs that admin has overridden
+                    const overriddenIds = new Set(adminItems.map(p => p.id));
+                    // Remove static products whose ID has an admin override
+                    if (typeof PRODUCTS !== 'undefined') {
+                        for (let i = PRODUCTS.length - 1; i >= 0; i--) {
+                            if (overriddenIds.has(PRODUCTS[i].id)) PRODUCTS.splice(i, 1);
+                        }
+                        // Prepend admin products (overrides first, then remaining static)
+                        PRODUCTS.unshift(...adminItems);
+                    }
+                }
+            } catch(e) {
+                // Firestore unavailable or rules block — degrade gracefully
+                console.warn('[shop] Could not load admin products:', e.message);
+            }
+
+            // Check for category param in URL then render
             const params = new URLSearchParams(window.location.search);
             const cat = params.get('category') || 'all';
             filterProducts(cat);
