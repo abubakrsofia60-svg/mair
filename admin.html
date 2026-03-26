@@ -128,6 +128,9 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
 .cc-email{font-size:11px;color:var(--rose);margin-bottom:6px;}
 .cc-subj{font-size:9px;color:var(--mauve);letter-spacing:.25em;font-family:'Cinzel',serif;text-transform:uppercase;margin-bottom:8px;}
 .cc-msg{font-size:13px;color:var(--blush);line-height:1.65;font-weight:300;}
+.cc-actions{display:flex;gap:6px;margin-top:12px;padding-top:10px;border-top:1px solid var(--border2);}
+.cc-unread-dot{width:8px;height:8px;background:var(--rose);border-radius:50%;flex-shrink:0;margin-top:6px;}
+.cc.unread{border-color:rgba(196,147,138,.3);background:rgba(196,147,138,.04);}
 
 /* MODAL */
 .overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:100;align-items:center;justify-content:center;backdrop-filter:blur(3px);}
@@ -666,13 +669,40 @@ async function loadContacts(){
 function renderContacts(){
   const body=document.getElementById('contacts-body');
   if(!allContacts.length){body.innerHTML=emp('No messages yet');return;}
-  body.innerHTML=allContacts.map(c=>`
-    <div class="cc">
-      <div class="cc-meta"><div class="cc-name">${esc(c.name||'Unknown')}</div><div class="cc-date">${fmtDate(c.createdAt)}</div></div>
+  body.innerHTML=allContacts.map(c=>{
+    const unread=!c.read;
+    return `<div class="cc${unread?' unread':''}" id="cc-${c.id}">
+      <div class="cc-meta">
+        <div style="display:flex;align-items:center;gap:8px">
+          ${unread?'<div class="cc-unread-dot"></div>':''}
+          <div class="cc-name">${esc(c.name||'Unknown')}</div>
+        </div>
+        <div class="cc-date">${fmtDate(c.createdAt)}</div>
+      </div>
       <div class="cc-email">${esc(c.email||'')}</div>
       <div class="cc-subj">${esc(c.subject||'General Inquiry')}</div>
       <div class="cc-msg">${esc(c.message||'')}</div>
-    </div>`).join('');
+      <div class="cc-actions">
+        ${unread?`<button class="btn-g" onclick="markRead('${c.id}')">Mark Read</button>`:''}
+        <button class="btn-g" style="border-color:var(--rose);color:var(--rose)" onclick="deleteContact('${c.id}')">Delete</button>
+      </div>
+    </div>`;
+  }).join('');
+}
+async function markRead(id){
+  try{
+    await db.collection('contactSubmissions').doc(id).update({read:true});
+    const c=allContacts.find(x=>x.id===id); if(c)c.read=true;
+    renderContacts(); upBadges(); toast('Marked as read','ok');
+  }catch(e){toast('Failed: '+e.message,'err');}
+}
+async function deleteContact(id){
+  if(!confirm('Delete this message?'))return;
+  try{
+    await db.collection('contactSubmissions').doc(id).delete();
+    allContacts=allContacts.filter(x=>x.id!==id);
+    renderContacts(); upBadges(); toast('Message deleted','ok');
+  }catch(e){toast('Delete failed: '+e.message,'err');}
 }
 
 // DASHBOARD
@@ -695,8 +725,8 @@ function renderDash(){
 function upBadges(){
   const p=allOrders.filter(o=>o.status==='pending').length,pb=document.getElementById('pb');
   pb.textContent=p;pb.style.display=p?'inline-flex':'none';
-  const c=allContacts.length,cb=document.getElementById('cb');
-  cb.textContent=c;cb.style.display=c?'inline-flex':'none';
+  const unread=allContacts.filter(c=>!c.read).length,cb=document.getElementById('cb');
+  cb.textContent=unread;cb.style.display=unread?'inline-flex':'none';
 }
 
 // NAV
