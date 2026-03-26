@@ -280,6 +280,20 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
     <button class="stab" onclick="switchLTab('admin',this)">Admin Created</button>
     <button class="stab" onclick="switchLTab('catalog',this)">Static Catalog</button>
   </div>
+  <div class="fbar" id="cat-fbar">
+    <button class="chip active" onclick="filterByCategory('all',this)">All</button>
+    <button class="chip" onclick="filterByCategory('full-finger-flame',this)">FF Flame</button>
+    <button class="chip" onclick="filterByCategory('full-finger-med',this)">FF Med</button>
+    <button class="chip" onclick="filterByCategory('full-finger-small',this)">FF Small</button>
+    <button class="chip" onclick="filterByCategory('other-rings',this)">Other Rings</button>
+    <button class="chip" onclick="filterByCategory('necklaces',this)">Necklaces</button>
+    <button class="chip" onclick="filterByCategory('metal-earrings',this)">Earrings</button>
+    <button class="chip" onclick="filterByCategory('leather-bands',this)">Leather Bands</button>
+    <button class="chip" onclick="filterByCategory('lighter-case',this)">Lighter Cases</button>
+    <button class="chip" onclick="filterByCategory('clay',this)">Clay</button>
+    <button class="chip" onclick="filterByCategory('apparel',this)">Apparel</button>
+    <button class="chip" onclick="filterByCategory('other',this)">Other</button>
+  </div>
   <div id="prod-body"></div>
 </div>
 
@@ -440,6 +454,7 @@ function renderProds(){
   if(listingTab==='admin') data=adminProds;
   else if(listingTab==='catalog') data=staticProds;
   else data=[...adminProds,...staticProds];
+  if(categoryFilter&&categoryFilter!=='all') data=data.filter(p=>p.category===categoryFilter);
   if(!data.length){body.innerHTML=`<div class="empty"><p>No listings found.</p></div>`;return;}
   body.innerHTML=`<div class="pg">${data.map(p=>{
     const isAdmin=p._src==='admin';
@@ -462,10 +477,19 @@ function renderProds(){
   }).join('')}</div>`;
 }
 
+let categoryFilter='all';
+function filterByCategory(c,btn){
+  categoryFilter=c;
+  document.querySelectorAll('#cat-fbar .chip').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProds();
+}
 function switchLTab(t,btn){
   listingTab=t;
+  categoryFilter='all';
   document.querySelectorAll('.stab').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
+  document.querySelectorAll('#cat-fbar .chip').forEach((b,i)=>{b.classList.toggle('active',i===0);});
   renderProds();
 }
 
