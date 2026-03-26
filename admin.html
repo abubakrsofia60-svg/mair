@@ -302,6 +302,11 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
 <!-- CONTACTS -->
 <div class="page" id="page-contacts">
   <div class="ph"><div><div class="ph-sub">Inbox</div><h2>Messages</h2></div><button class="btn-ic" onclick="loadContacts()">↻ Refresh</button></div>
+  <div class="fbar">
+    <button class="chip active" onclick="filterContacts('all',this)">All</button>
+    <button class="chip" onclick="filterContacts('unread',this)">Unread</button>
+    <button class="chip" onclick="filterContacts('read',this)">Read</button>
+  </div>
   <div class="cg" id="contacts-body"></div>
 </div>
 
@@ -657,6 +662,13 @@ function viewOrder(id){
 function closeOM(e){if(!e||e.target===document.getElementById('ord-modal'))document.getElementById('ord-modal').classList.remove('open');}
 
 // CONTACTS
+let contactFilter='all';
+function filterContacts(f,btn){
+  contactFilter=f;
+  document.querySelectorAll('#page-contacts .chip').forEach(c=>c.classList.remove('active'));
+  btn.classList.add('active');
+  renderContacts();
+}
 async function loadContacts(){
   document.getElementById('contacts-body').innerHTML=ldr();
   try{const snap=await db.collection('contactSubmissions').orderBy('createdAt','desc').get();allContacts=snap.docs.map(d=>({id:d.id,...d.data()}));renderContacts();upBadges();}
@@ -668,8 +680,11 @@ async function loadContacts(){
 }
 function renderContacts(){
   const body=document.getElementById('contacts-body');
-  if(!allContacts.length){body.innerHTML=emp('No messages yet');return;}
-  body.innerHTML=allContacts.map(c=>{
+  let data=allContacts;
+  if(contactFilter==='unread') data=allContacts.filter(c=>!c.read);
+  else if(contactFilter==='read') data=allContacts.filter(c=>c.read);
+  if(!data.length){body.innerHTML=emp(contactFilter==='unread'?'No unread messages':contactFilter==='read'?'No read messages yet':'No messages yet');return;}
+  body.innerHTML=data.map(c=>{
     const unread=!c.read;
     return `<div class="cc${unread?' unread':''}" id="cc-${c.id}">
       <div class="cc-meta">
