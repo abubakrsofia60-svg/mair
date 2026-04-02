@@ -495,500 +495,6 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "lighter-case-batman",
-    "title": "Batman",
-    "category": "lighter-case",
-    "description": "Holy lighter, Batman! This sculpted Clipper lighter case turns your everyday lighter into a collector's item — with the Dark Knight's logo in bold relief. A dhamakedaar gift for Batman fans.",
-    "price": "2800",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00075.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00305.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00307.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-binduji",
-    "title": "Binduji",
-    "category": "lighter-case",
-    "description": "Handcrafted Binduji by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00155.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00155.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00156.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00158.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00221.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00222.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/IMG_1366.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-boom",
-    "title": "Boom!",
-    "category": "lighter-case",
-    "description": "Handcrafted Boom! by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2400",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02268.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02268.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02274.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02276.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02278.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02280.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-chaarsobees-420",
-    "title": "ChaarsoBees 420",
-    "category": "lighter-case",
-    "description": "Handcrafted ChaarsoBees 420 by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2420",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02240.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02240.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02242.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02243.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-clenched-teeth",
-    "title": "Clenched Teeth",
-    "category": "lighter-case",
-    "description": "Handcrafted Clenched Teeth by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2400",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00309.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00309.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/Clenched%20Teeth.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00310.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00313.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-dragon-scales",
-    "title": "Dragon Scales",
-    "category": "lighter-case",
-    "description": "Your lighter just got a dragon upgrade. This sculpted lighter case mimics reptilian dragon scales in fine detail — glossy or matte finish, instant collector's item.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00144.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00144.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00146.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00148.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00246.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00248.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-dual-eyed",
-    "title": "Dual eyed",
-    "category": "lighter-case",
-    "description": "Handcrafted Dual eyed by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6528.JPG",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6528.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6531.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6533.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6535.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6537.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-energy-shroom",
-    "title": "Energy Shroom",
-    "category": "lighter-case",
-    "description": "Handcrafted Energy Shroom by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2800",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5006.PNG",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5006.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5008.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6446.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6449.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6451.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6452.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-eyes-all-around",
-    "title": "Eyes all around",
-    "category": "lighter-case",
-    "description": "Handcrafted Eyes all around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2400",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00088.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00088.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00091.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00298.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00300.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-fck",
-    "title": "F#CK",
-    "category": "lighter-case",
-    "description": "Say it in style. A premium sculpted lighter case with bold 3D F#CK lettering — for those who wear their attitude on their sleeve. Unapologetic, raw, statement-making.",
-    "price": "2400",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02176.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02176.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02180.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-fck",
-    "title": "FCK",
-    "category": "lighter-case",
-    "description": "Handcrafted FCK by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6651.JPG",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6651.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6653.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6656.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-ghost-cig",
-    "title": "Ghost Cig",
-    "category": "lighter-case",
-    "description": "Handcrafted Ghost Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1799",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00165.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00165.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00167.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00204.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00205.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-grippy-ballz",
-    "title": "Grippy Ballz",
-    "category": "lighter-case",
-    "description": "Handcrafted Grippy Ballz by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6426.JPG",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6426.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6427.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6428.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6430.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6431.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-hgh-cig",
-    "title": "H!gh Cig",
-    "category": "lighter-case",
-    "description": "Handcrafted H!gh Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5009.PNG",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5009.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5010.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6659.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6661.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6662.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6666.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6667.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6673.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-hgh-lipshtickk",
-    "title": "H!gh Lipshtickk",
-    "category": "lighter-case",
-    "description": "Handcrafted H!gh Lipshtickk by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1799",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00180.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00180.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00181.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00196.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00198.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-half-a-heart",
-    "title": "Half a heart",
-    "category": "lighter-case",
-    "description": "Handcrafted Half a heart by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00112.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00112.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00113.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00119.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00122.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00243.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00244.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-hand-smoky",
-    "title": "Hand smoky",
-    "category": "lighter-case",
-    "description": "Handcrafted Hand smoky by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "3200",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02247.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02247.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02248.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02249.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02251.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02252.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02253.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-hum-do-humare-do",
-    "title": "Hum do humare do",
-    "category": "lighter-case",
-    "description": "Handcrafted Hum do humare do by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "3899",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%E2%80%AFPM.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%E2%80%AFPM.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00160.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00163.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/IMG_6499.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-im-just-a-girl",
-    "title": "I'm Just A Girl",
-    "category": "lighter-case",
-    "description": "Handcrafted I'm Just A Girl by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00128.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00128.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00130.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00131.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00225.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00227.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00228.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-itll-pass",
-    "title": "It'll Pass",
-    "category": "lighter-case",
-    "description": "Handcrafted It'll Pass by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00100.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00100.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00102.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00263.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00264.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/IMG_1365.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-judgy-cig",
-    "title": "Judgy Cig",
-    "category": "lighter-case",
-    "description": "Handcrafted Judgy Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00177.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00177.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00179.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00193.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00195.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-khoonkhaar",
-    "title": "KhoonKhaar",
-    "category": "lighter-case",
-    "description": "Handcrafted KhoonKhaar by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2800",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00067.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00067.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00068.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00250.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00252.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/IMG_1362.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-lippy-peircing",
-    "title": "Lippy Peircing",
-    "category": "lighter-case",
-    "description": "Handcrafted Lippy Peircing by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2400",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00168.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00168.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00171.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00206.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00207.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02138.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02144.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02152.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-makeup-lips",
-    "title": "Makeup Lips",
-    "category": "lighter-case",
-    "description": "Handcrafted Makeup Lips by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2400",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00172.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00172.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00175.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00187.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00188.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00189.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00190.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-mojojojo",
-    "title": "Mojojojo",
-    "category": "lighter-case",
-    "description": "Handcrafted Mojojojo by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2899",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00027.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00027.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00030.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00032.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00034.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00035.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00036.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00257.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00259.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00261.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-nice-tie-hgh-boy",
-    "title": "Nice Tie H!!gh Boy",
-    "category": "lighter-case",
-    "description": "Handcrafted Nice Tie H!!gh Boy by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00182.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00182.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00184.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00209.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00212.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-nosy-aunty",
-    "title": "Nosy Aunty",
-    "category": "lighter-case",
-    "description": "Handcrafted Nosy Aunty by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00070.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00070.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00072.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00200.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00202.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-not-for-drgs",
-    "title": "Not For Dr#gs",
-    "category": "lighter-case",
-    "description": "A little irony never hurt. Sculpted lighter case with bold artistic lettering — the perfect conversation piece for those with a dark sense of humour. Handcrafted in resin.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00108.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00108.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00110.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00272.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00273.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00274.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00276.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-pff-pff-pass",
-    "title": "P!ff P!ff Pass",
-    "category": "lighter-case",
-    "description": "Handcrafted P!ff P!ff Pass by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00038.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00038.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00039.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00041.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00277.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00279.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00282.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00283.jpg"
-    ]
-  },
-  {
-    "id": "lighter-case-paper-tongue",
-    "title": "Paper Tongue",
-    "category": "lighter-case",
-    "description": "Handcrafted Paper Tongue by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6487.JPG",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6487.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6489.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6492.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6494.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-pikachu",
-    "title": "Pikachu",
-    "category": "lighter-case",
-    "description": "Handcrafted Pikachu by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1799",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00059.png",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00059.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00062.png"
-    ]
-  },
-  {
     "id": "lighter-case-pink-hearts-all-around",
     "title": "Pink hearts all around",
     "category": "lighter-case",
@@ -1011,21 +517,32 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "lighter-case-psy-shroom",
-    "title": "Psy Shroom",
+    "id": "lighter-case-red-hearts-all-around",
+    "title": "Red Hearts All Around",
     "category": "lighter-case",
-    "description": "Handcrafted Psy Shroom by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted Red Hearts All Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1799",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00104.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00104.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00106.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00253.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00256.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/IMG_6543.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/IMG_6556.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-shades-of-pink",
+    "title": "Shades of pink",
+    "category": "lighter-case",
+    "description": "Handcrafted Shades of pink by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6434.JPG",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Shades%20of%20pink/Just%20Pink.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6434.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6435.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6436.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6439.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6440.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6441.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6445.JPG"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shades%20of%20pink/Just%20Pink.jpg"
     ]
   },
   {
@@ -1050,64 +567,299 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "lighter-case-red-hearts-all-around",
-    "title": "Red Hearts All Around",
+    "id": "lighter-case-half-a-heart",
+    "title": "Half a heart",
     "category": "lighter-case",
-    "description": "Handcrafted Red Hearts All Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1799",
+    "description": "Handcrafted Half a heart by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00104.jpg",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00112.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00104.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00106.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00253.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00256.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/IMG_6543.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/IMG_6556.JPG"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00112.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00113.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00119.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00122.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00243.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00244.jpg"
     ]
   },
   {
-    "id": "lighter-case-red-snake-around",
-    "title": "Red Snake Around",
+    "id": "lighter-case-the-other-half",
+    "title": "The Other Half",
     "category": "lighter-case",
-    "description": "Handcrafted Red Snake Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted The Other Half by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00116.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00116.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00118.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00120.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00121.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00239.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00240.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-im-just-a-girl",
+    "title": "I'm Just A Girl",
+    "category": "lighter-case",
+    "description": "Handcrafted I'm Just A Girl by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00128.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00128.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00130.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00131.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00225.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00227.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00228.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-makeup-lips",
+    "title": "Makeup Lips",
+    "category": "lighter-case",
+    "description": "Handcrafted Makeup Lips by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00047.png",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00172.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00047.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00049.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00050.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00320.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00322.jpg"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00172.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00175.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00187.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00188.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00189.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00190.jpg"
     ]
   },
   {
-    "id": "lighter-case-shades-of-pink",
-    "title": "Shades of pink",
+    "id": "lighter-case-hgh-lipshtickk",
+    "title": "H!gh Lipshtickk",
     "category": "lighter-case",
-    "description": "Handcrafted Shades of pink by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted H!gh Lipshtickk by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1799",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00180.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00180.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00181.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00196.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00198.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-lippy-peircing",
+    "title": "Lippy Peircing",
+    "category": "lighter-case",
+    "description": "Handcrafted Lippy Peircing by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2400",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00168.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00168.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00171.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00206.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00207.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02138.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02144.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02152.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-smoke",
+    "title": "Smoke",
+    "category": "lighter-case",
+    "description": "Handcrafted Smoke by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2400",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5015.PNG",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5015.PNG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5016.PNG"
+    ]
+  },
+  {
+    "id": "lighter-case-ghost-cig",
+    "title": "Ghost Cig",
+    "category": "lighter-case",
+    "description": "Handcrafted Ghost Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1799",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00165.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00165.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00167.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00204.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00205.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-judgy-cig",
+    "title": "Judgy Cig",
+    "category": "lighter-case",
+    "description": "Handcrafted Judgy Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00177.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00177.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00179.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00193.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00195.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-hgh-cig",
+    "title": "H!gh Cig",
+    "category": "lighter-case",
+    "description": "Handcrafted H!gh Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5009.PNG",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5009.PNG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5010.PNG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6659.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6661.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6662.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6666.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6667.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6673.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-hand-smoky",
+    "title": "Hand smoky",
+    "category": "lighter-case",
+    "description": "Handcrafted Hand smoky by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "3200",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02247.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02247.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02248.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02249.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02251.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02252.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02253.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-nice-tie-hgh-boy",
+    "title": "Nice Tie H!!gh Boy",
+    "category": "lighter-case",
+    "description": "Handcrafted Nice Tie H!!gh Boy by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00182.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00182.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00184.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00209.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00212.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-pff-pff-pass",
+    "title": "P!ff P!ff Pass",
+    "category": "lighter-case",
+    "description": "Handcrafted P!ff P!ff Pass by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00038.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00038.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00039.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00041.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00277.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00279.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00282.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00283.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-not-for-drgs",
+    "title": "Not For Dr#gs",
+    "category": "lighter-case",
+    "description": "A little irony never hurt. Sculpted lighter case with bold artistic lettering — the perfect conversation piece for those with a dark sense of humour. Handcrafted in resin.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00108.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00108.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00110.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00272.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00273.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00274.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00276.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-chaarsobees-420",
+    "title": "ChaarsoBees 420",
+    "category": "lighter-case",
+    "description": "Handcrafted ChaarsoBees 420 by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2420",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02240.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02240.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02242.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02243.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-psy-shroom",
+    "title": "Psy Shroom",
+    "category": "lighter-case",
+    "description": "Handcrafted Psy Shroom by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Shades%20of%20pink/Just%20Pink.jpg",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6434.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shades%20of%20pink/Just%20Pink.jpg"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6434.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6435.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6436.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6439.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6440.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6441.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6445.JPG"
     ]
   },
   {
-    "id": "lighter-case-shroom-bummer",
-    "title": "Shroom Bummer",
+    "id": "lighter-case-energy-shroom",
+    "title": "Energy Shroom",
     "category": "lighter-case",
-    "description": "Handcrafted Shroom Bummer by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2999",
+    "description": "Handcrafted Energy Shroom by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2800",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00096.png",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5006.PNG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00096.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00099.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00292.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00294.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00296.jpg"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5006.PNG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5008.PNG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6446.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6449.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6451.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6452.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-shroomhal",
+    "title": "shroomhal",
+    "category": "lighter-case",
+    "description": "Handcrafted shroomhal by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6563.JPG",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6563.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6565.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6566.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6567.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6572.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6576.JPG"
     ]
   },
   {
@@ -1126,49 +878,19 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "lighter-case-skinned-eyes",
-    "title": "Skinned Eyes",
+    "id": "lighter-case-shroom-bummer",
+    "title": "Shroom Bummer",
     "category": "lighter-case",
-    "description": "Handcrafted Skinned Eyes by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2200",
+    "description": "Handcrafted Shroom Bummer by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00141.jpg",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00096.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00141.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00143.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00229.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00231.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/IMG_1363.JPG"
-    ]
-  },
-  {
-    "id": "lighter-case-smoke",
-    "title": "Smoke",
-    "category": "lighter-case",
-    "description": "Handcrafted Smoke by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "2400",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5015.PNG",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5015.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5016.PNG"
-    ]
-  },
-  {
-    "id": "lighter-case-the-other-half",
-    "title": "The Other Half",
-    "category": "lighter-case",
-    "description": "Handcrafted The Other Half by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
-    "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00116.jpg",
-    "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00116.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00118.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00120.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00121.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00239.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00240.jpg"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00096.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00099.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00292.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00294.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00296.jpg"
     ]
   },
   {
@@ -1225,19 +947,50 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "lighter-case-uncle-with-a-septum",
-    "title": "Uncle with a Septum",
+    "id": "lighter-case-eyes-all-around",
+    "title": "Eyes all around",
     "category": "lighter-case",
-    "description": "Handcrafted Uncle with a Septum by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "1999",
+    "description": "Handcrafted Eyes all around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00064.png",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00088.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00064.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00066.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00218.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00220.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/IMG_1364.JPG"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00088.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00091.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00298.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00300.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-dual-eyed",
+    "title": "Dual eyed",
+    "category": "lighter-case",
+    "description": "Handcrafted Dual eyed by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6528.JPG",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6528.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6531.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6533.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6535.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6537.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-skinned-eyes",
+    "title": "Skinned Eyes",
+    "category": "lighter-case",
+    "description": "Handcrafted Skinned Eyes by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2200",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00141.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00141.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00143.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00229.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00231.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/IMG_1363.JPG"
     ]
   },
   {
@@ -1256,17 +1009,188 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "lighter-case-you-cant-sit-with-us",
-    "title": "You Can't Sit With Us",
+    "id": "lighter-case-khoonkhaar",
+    "title": "KhoonKhaar",
     "category": "lighter-case",
-    "description": "Handcrafted You Can't Sit With Us by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "description": "Handcrafted KhoonKhaar by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2800",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00067.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00067.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00068.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00250.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00252.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/IMG_1362.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-dragon-scales",
+    "title": "Dragon Scales",
+    "category": "lighter-case",
+    "description": "Your lighter just got a dragon upgrade. This sculpted lighter case mimics reptilian dragon scales in fine detail — glossy or matte finish, instant collector's item.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02285.jpg",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00144.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02285.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02286.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02287.jpg"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00144.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00146.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00148.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00246.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00248.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-red-snake-around",
+    "title": "Red Snake Around",
+    "category": "lighter-case",
+    "description": "Handcrafted Red Snake Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2400",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00047.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00047.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00049.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00050.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00320.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00322.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-clenched-teeth",
+    "title": "Clenched Teeth",
+    "category": "lighter-case",
+    "description": "Handcrafted Clenched Teeth by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2400",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00309.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00309.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/Clenched%20Teeth.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00310.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00313.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-paper-tongue",
+    "title": "Paper Tongue",
+    "category": "lighter-case",
+    "description": "Handcrafted Paper Tongue by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6487.JPG",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6487.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6489.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6492.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6494.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-fck",
+    "title": "F#CK",
+    "category": "lighter-case",
+    "description": "Say it in style. A premium sculpted lighter case with bold 3D F#CK lettering — for those who wear their attitude on their sleeve. Unapologetic, raw, statement-making.",
+    "price": "2400",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02176.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02176.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02180.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-fck",
+    "title": "FCK",
+    "category": "lighter-case",
+    "description": "Handcrafted FCK by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6651.JPG",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6651.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6653.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6656.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-boom",
+    "title": "Boom!",
+    "category": "lighter-case",
+    "description": "Handcrafted Boom! by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2400",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02268.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02268.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02274.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02276.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02278.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02280.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-grippy-ballz",
+    "title": "Grippy Ballz",
+    "category": "lighter-case",
+    "description": "Handcrafted Grippy Ballz by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6426.JPG",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6426.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6427.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6428.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6430.JPG",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6431.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-batman",
+    "title": "Batman",
+    "category": "lighter-case",
+    "description": "Holy lighter, Batman! This sculpted Clipper lighter case turns your everyday lighter into a collector's item — with the Dark Knight's logo in bold relief. A dhamakedaar gift for Batman fans.",
+    "price": "2800",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00075.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00305.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00307.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-pikachu",
+    "title": "Pikachu",
+    "category": "lighter-case",
+    "description": "Handcrafted Pikachu by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1799",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00059.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00059.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00062.png"
+    ]
+  },
+  {
+    "id": "lighter-case-mojojojo",
+    "title": "Mojojojo",
+    "category": "lighter-case",
+    "description": "Handcrafted Mojojojo by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "2899",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00027.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00027.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00030.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00032.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00034.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00035.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00036.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00257.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00259.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00261.jpg"
     ]
   },
   {
@@ -1285,20 +1209,96 @@ const PRODUCTS = [
     ]
   },
   {
-    "id": "lighter-case-shroomhal",
-    "title": "shroomhal",
+    "id": "lighter-case-binduji",
+    "title": "Binduji",
     "category": "lighter-case",
-    "description": "Handcrafted shroomhal by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
-    "price": "",
+    "description": "Handcrafted Binduji by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6563.JPG",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00155.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6563.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6565.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6566.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6567.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6572.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6576.JPG"
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00155.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00156.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00158.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00221.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00222.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/IMG_1366.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-hum-do-humare-do",
+    "title": "Hum do humare do",
+    "category": "lighter-case",
+    "description": "Handcrafted Hum do humare do by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "3899",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%E2%80%AFPM.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%E2%80%AFPM.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00160.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00163.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/IMG_6499.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-nosy-aunty",
+    "title": "Nosy Aunty",
+    "category": "lighter-case",
+    "description": "Handcrafted Nosy Aunty by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00070.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00070.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00072.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00200.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00202.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-uncle-with-a-septum",
+    "title": "Uncle with a Septum",
+    "category": "lighter-case",
+    "description": "Handcrafted Uncle with a Septum by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00064.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00064.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00066.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00218.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00220.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/IMG_1364.JPG"
+    ]
+  },
+  {
+    "id": "lighter-case-you-cant-sit-with-us",
+    "title": "You Can't Sit With Us",
+    "category": "lighter-case",
+    "description": "Handcrafted You Can't Sit With Us by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02285.jpg",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02285.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02286.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02287.jpg"
+    ]
+  },
+  {
+    "id": "lighter-case-itll-pass",
+    "title": "It'll Pass",
+    "category": "lighter-case",
+    "description": "Handcrafted It'll Pass by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
+    "price": "1999",
+    "size": "",
+    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00100.png",
+    "gallery": [
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00100.png",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00102.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00263.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00264.jpg",
+      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/IMG_1365.JPG"
     ]
   },
   {
