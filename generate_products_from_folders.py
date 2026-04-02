@@ -26,7 +26,7 @@ from urllib.parse import quote
 
 # ─── Configuration ────────────────────────────────────────────────────────────
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "Mair Website ABUBAKAR")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "mair website final")
 OUTPUT_FILE = os.path.join(os.path.dirname(__file__), "products_clustered.js")
 IMAGE_EXTS = {'.jpg', '.jpeg', '.png', '.gif', '.webp', '.heic', '.heif'}
 
@@ -93,39 +93,36 @@ def file_md5(path):
             h.update(chunk)
     return h.hexdigest()
 
-def cover_priority(name):
+def cover_priority(name, category=''):
     """
     Returns a sort key (lower = higher priority) for cover image selection.
-
-    Priority rules (white-background, no writing):
-      1 = Photoroom images   (white bg, background removed by app)
-      2 = IMG_0xxx images    (studio white bg close-ups, rings)
-      3 = IMG_9xxx images    (on-white angled shots, rings)
-      9 = Everything else   (DSC dark studio, IMG_1xxx annotated/posters, etc.)
-
-    Files with priority 9 are still included in the gallery; they just
-    won't be chosen as the cover unless there are no better options.
+    Category-aware: DSC files get priority 1 for lighter-case (design on lighter is clearest).
+    IMG_1xxx files (annotated/doodle) always deprioritised everywhere.
     """
     lower = name.lower()
-    # Photoroom = background-removed white image
-    if 'photoroom' in lower:
-        return 1
-    # Check for IMG_ prefix with number range
+    # Lighter cases: DSC files show the case design clearly on the actual lighter
+    if category == 'lighter-case':
+        if lower.startswith('dsc'): return 1
+        if 'photoroom' in lower:    return 2
+        m = re.match(r'img_(\d+)', lower)
+        if m:
+            num = int(m.group(1))
+            if 0 <= num <= 1299: return 3
+            if 9000 <= num <= 9999: return 4
+            return 9
+        return 5
+    # All other categories
+    if 'photoroom' in lower: return 1
     m = re.match(r'img_(\d+)', lower)
     if m:
         num = int(m.group(1))
-        if 0 <= num <= 1299:   # IMG_0xxx / early IMG_1xxx — white bg close-ups
-            return 2
-        if 9000 <= num <= 9999:  # IMG_9xxx — white bg angled
-            return 3
-        # IMG_1300–8999: annotated, lifestyle, or poster images → deprioritised
-        return 9
-    # DSC files are dark-background studio shots on lighter cases → not for cover
-    if lower.startswith('dsc'):
-        return 9
+        if 0 <= num <= 1299:  return 2
+        if 9000 <= num <= 9999: return 3
+        return 9   # IMG_1300+ = annotated/doodle — lowest priority
+    if lower.startswith('dsc'): return 9
     return 9
 
-def get_images(folder, prod_name=''):
+def get_images(folder, prod_name='', category=''):
     """Return (cover_url, gallery_urls) for a product folder.
 
     gallery_urls = all unique images (cover first).
@@ -160,10 +157,9 @@ def get_images(folder, prod_name=''):
             print(f"    [skip duplicate] {name}")
             continue
         seen_hashes.add(h)
-        # Build a browser-safe relative URL
         rel_raw = os.path.relpath(path, os.path.dirname(__file__))
         rel = '/'.join(quote(seg, safe='') for seg in rel_raw.replace('\\', '/').split('/'))
-        prio = cover_priority(name)
+        prio = cover_priority(name, category)
         entries_data.append((prio, name, rel))
 
     if not entries_data:
@@ -184,11 +180,21 @@ def get_images(folder, prod_name=''):
         entries_data.sort(key=lambda x: (x[0], x[1]))
         cover_url = entries_data[0][2]
 
-    # Gallery = cover first, then remaining in original sorted filename order
+    # Gallery = cover first, then remaining sorted so IMG_1xxx (doodle/annotated) come LAST
+    def gallery_sort_key(url):
+        fname = url.split('/')[-1].lower()
+        m = re.match(r'img_(\d+)', fname)
+        if m:
+            n = int(m.group(1))
+            if 1300 <= n <= 8999: return (2, fname)   # annotated/doodle → last
+        return (0, fname)   # everything else → normal alpha order
+
     all_urls_ordered = [e[2] for e in sorted(entries_data, key=lambda x: x[1])]
     # Move cover to front
     if cover_url in all_urls_ordered:
         all_urls_ordered.remove(cover_url)
+    # Sort remainder so doodle/annotated images end up last
+    all_urls_ordered.sort(key=gallery_sort_key)
     gallery = [cover_url] + all_urls_ordered
 
     return cover_url, gallery
@@ -527,7 +533,7 @@ def generate():
                         continue
 
                     product_folder_count += 1
-                    cover, gallery = get_images(sub_prod_path, sub_prod_name)
+                    cover, gallery = get_images(sub_prod_path, sub_prod_name, cat_slug)
                     if not gallery:
                         print(f"    ⚠️  [{sub_prod_name}] — NO IMAGES FOUND")
 
@@ -551,7 +557,7 @@ def generate():
 
             # 3-level: standard product folder
             product_folder_count += 1
-            cover, gallery = get_images(prod_path, prod_name)
+            cover, gallery = get_images(prod_path, prod_name, cat_slug)
 
             if not gallery:
                 print(f"  ⚠️  [{prod_name}] — NO IMAGES FOUND (folder will still be listed)")
