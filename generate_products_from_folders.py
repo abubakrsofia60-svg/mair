@@ -43,6 +43,7 @@ CATEGORY_SLUG_MAP = {
     'metal earrings':     'metal-earrings',
     'necklaces':          'necklaces',
     'other rings':        'other-rings',
+    'mair clothes':       'clothing',
 }
 
 # Category name → display label
@@ -55,6 +56,7 @@ CATEGORY_LABEL_MAP = {
     'metal earrings':     'Earrings',
     'necklaces':          'Necklaces',
     'other rings':        'Rings',
+    'mair clothes':       'Clothing',
 }
 
 # ─── Manual Cover Overrides ───────────────────────────────────────────────────
@@ -497,6 +499,57 @@ def generate():
             if not os.path.isdir(prod_path):
                 continue
 
+            # Check if this folder has images directly inside
+            has_images = any(
+                os.path.splitext(f)[1].lower() in IMAGE_EXTS
+                for f in os.listdir(prod_path)
+                if os.path.isfile(os.path.join(prod_path, f))
+            )
+            has_subdirs = any(
+                os.path.isdir(os.path.join(prod_path, f))
+                for f in os.listdir(prod_path)
+                if not f.startswith('.')
+            )
+
+            # 4-level: this folder is a subcategory (no images, has subfolders)
+            if not has_images and has_subdirs:
+                subcat_slug = slugify(prod_name)
+                print(f"  📂 Subcategory: {prod_name}")
+                try:
+                    sub_product_names = sorted(os.listdir(prod_path))
+                except PermissionError:
+                    continue
+                for sub_prod_name in sub_product_names:
+                    if sub_prod_name.startswith('.') or sub_prod_name.startswith('__'):
+                        continue
+                    sub_prod_path = os.path.join(prod_path, sub_prod_name)
+                    if not os.path.isdir(sub_prod_path):
+                        continue
+
+                    product_folder_count += 1
+                    cover, gallery = get_images(sub_prod_path, sub_prod_name)
+                    if not gallery:
+                        print(f"    ⚠️  [{sub_prod_name}] — NO IMAGES FOUND")
+
+                    product_id = f"{cat_slug}-{subcat_slug}-{slugify(sub_prod_name)}"
+                    price = _lookup(PRICES, sub_prod_name)
+                    size  = _lookup(SIZES,  sub_prod_name)
+                    product = {
+                        "id":          product_id,
+                        "title":       sub_prod_name.strip(),
+                        "category":    cat_slug,
+                        "subcategory": subcat_slug,
+                        "description": get_description(sub_prod_name),
+                        "price":       str(price) if price is not None else "",
+                        "size":        size if size else "",
+                        "image":       cover,
+                        "gallery":     gallery,
+                    }
+                    products.append(product)
+                    print(f"    ✅ {sub_prod_name} ({len(gallery)} images, cover: {os.path.basename(cover) if cover else 'none'})")
+                continue  # don't process the subcategory folder itself as a product
+
+            # 3-level: standard product folder
             product_folder_count += 1
             cover, gallery = get_images(prod_path, prod_name)
 
