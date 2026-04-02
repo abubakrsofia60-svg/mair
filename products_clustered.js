@@ -10,15 +10,13 @@ const PRODUCTS = [
     "description": "Ek aisi ring jo tumhari taaqat ko dikhaye — a full-finger armour ring sculpted with a fierce goddess figure, cloaked in flowing flame patterns. Antique silver finish, alloy metal, one-size-fits-most (6–8 cm band). Bohot kam logon ke paas yeh hoti hai.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0063.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Artistic%20Goddess/artistic-goddess-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0063.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0065.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0066.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0069.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0072.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_1354.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_1658.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Artistic%20Goddess/artistic-goddess-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Artistic%20Goddess/artistic-goddess-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Artistic%20Goddess/artistic-goddess-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Artistic%20Goddess/artistic-goddess-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Artistic%20Goddess/artistic-goddess-5.jpg"
     ]
   },
   {
@@ -28,17 +26,13 @@ const PRODUCTS = [
     "description": "Unleash your inner warrior. This full-finger flame ring channels raw, savage energy with a battle-worn barbarian face and razor-sharp spikes running down the band. Matte antique silver finish. Jo ring pehnte hain, woh crowd mein notice hote hain.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_9999.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Barbarian%20Fury/barbarian-fury-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_9999.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_0001.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_0002.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_0004.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_0006.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_0008.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_0010.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_1350.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Barbarian%20Fury/IMG_1666.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Barbarian%20Fury/barbarian-fury-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Barbarian%20Fury/barbarian-fury-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Barbarian%20Fury/barbarian-fury-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Barbarian%20Fury/barbarian-fury-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Barbarian%20Fury/barbarian-fury-5.jpg"
     ]
   },
   {
@@ -48,15 +42,13 @@ const PRODUCTS = [
     "description": "One eye, infinite power. Inspired by mythological giants, this dramatic armour ring features a menacing Cyclops face framed in raging flames. Heavy alloy, antique finish — the kind of piece that makes people ask 'where did you get that?'",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_0051.jpg",
+    "image": "mair%20website%20final/Full%20finger%20flame/Cyclops/cyclops-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_0051.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_0057.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_0059.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_0062.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_1353.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_1356.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Cyclops/IMG_1659.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Cyclops/cyclops-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Cyclops/cyclops-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Cyclops/cyclops-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Cyclops/cyclops-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Cyclops/cyclops-5.jpg"
     ]
   },
   {
@@ -66,16 +58,13 @@ const PRODUCTS = [
     "description": "Dark, dangerous, devastating. A full-claw armour ring forged in the image of a horned demonic creature with bared fangs. The flame-engraved band wraps your entire finger in dark energy. Goth, rock, ou festival looks ke liye perfect.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9939.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Demonic%20Beast/demonic-beast-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9939.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9941.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9948.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9950.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9954.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9957.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_1347.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_1661.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Demonic%20Beast/demonic-beast-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Demonic%20Beast/demonic-beast-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Demonic%20Beast/demonic-beast-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Demonic%20Beast/demonic-beast-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Demonic%20Beast/demonic-beast-5.jpg"
     ]
   },
   {
@@ -85,17 +74,13 @@ const PRODUCTS = [
     "description": "Breathe fire. This full-finger dragon ring captures a mid-roar dragon, its scales and wicked claws detailed in high-relief antique silver. Fits fingers 6–8 cm — a statement piece for those who don't play small.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0013.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Dragon%27s%20Breath/dragons-breath-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0013.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0016.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0018.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0019.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0021.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0030.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_0031.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_1351.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Dragon%27s%20Breath/IMG_1656.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Dragon%27s%20Breath/dragons-breath-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Dragon%27s%20Breath/dragons-breath-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Dragon%27s%20Breath/dragons-breath-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Dragon%27s%20Breath/dragons-breath-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Dragon%27s%20Breath/dragons-breath-5.jpg"
     ]
   },
   {
@@ -105,17 +90,13 @@ const PRODUCTS = [
     "description": "Timeless mystery from the land of pharaohs. An intricate full-finger armour ring inspired by ancient Egyptian guardian deities, carved with hieroglyphic flame patterns. A collector's piece and conversation starter.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_0077.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Egyptian%20Mythical%20Creature/egyptian-mystic-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_0077.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_0078.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_0080.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_0083.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_0087.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_0092.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_1355.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_1595.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Egyptian%20Mythical%20Creature/IMG_1657.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Egyptian%20Mythical%20Creature/egyptian-mystic-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Egyptian%20Mythical%20Creature/egyptian-mystic-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Egyptian%20Mythical%20Creature/egyptian-mystic-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Egyptian%20Mythical%20Creature/egyptian-mystic-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Egyptian%20Mythical%20Creature/egyptian-mystic-5.jpg"
     ]
   },
   {
@@ -125,16 +106,13 @@ const PRODUCTS = [
     "description": "Command every room you enter. A fearsome beast skull with massive fangs anchors this full-finger flame ring — surrounded by a wave of fire that flows to a tapered claw tip. Bold, brutal, beautiful.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_0111.jpg",
+    "image": "mair%20website%20final/Full%20finger%20flame/Feral%20Fang%20Beastmaster/feral-fang-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_0111.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_0112.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_0115.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_0117.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_0119.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_0122.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_1357.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Feral%20Fang%20Beastmaster/IMG_1594.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Feral%20Fang%20Beastmaster/feral-fang-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Feral%20Fang%20Beastmaster/feral-fang-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Feral%20Fang%20Beastmaster/feral-fang-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Feral%20Fang%20Beastmaster/feral-fang-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Feral%20Fang%20Beastmaster/feral-fang-5.jpg"
     ]
   },
   {
@@ -144,15 +122,13 @@ const PRODUCTS = [
     "description": "Born to conquer. This armour ring pays homage to ancient gladiators — a warrior face shield in high relief, flanked by battle flames. Wear it like the arena champion you are. Works great with ethnic fusion or streetwear.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9958.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Gladiator/gladiator-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9958.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9965.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9970.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9973.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_9976.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_1348.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Gladiator/IMG_1662.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Gladiator/gladiator-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Gladiator/gladiator-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Gladiator/gladiator-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Gladiator/gladiator-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Gladiator/gladiator-5.jpg"
     ]
   },
   {
@@ -162,15 +138,13 @@ const PRODUCTS = [
     "description": "Love that's built like armour. A full-finger ring where a bold anatomical heart sits at the centre, encased in flame-armour detailing. For those who wear their heart — literally — on their hand.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_0037.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Heart%20Armor/heart-armor-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_0037.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_0041.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_0044.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_0045.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_0048.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_1352.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Heart%20Armor/IMG_1660.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Heart%20Armor/heart-armor-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Heart%20Armor/heart-armor-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Heart%20Armor/heart-armor-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Heart%20Armor/heart-armor-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Heart%20Armor/heart-armor-5.jpg"
     ]
   },
   {
@@ -180,15 +154,13 @@ const PRODUCTS = [
     "description": "Skulls never go out of style — but this one has horns. A full-finger flame armour ring with a prominent horned skull at its crown, descending into talon-like tips. Heavy wear, heavy presence.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9919.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/Horned%20Skull/horned-skull-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9919.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9920.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9922.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9926.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_9936.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_1346.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Horned%20Skull/IMG_1664.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Horned%20Skull/horned-skull-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Horned%20Skull/horned-skull-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Horned%20Skull/horned-skull-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Horned%20Skull/horned-skull-4.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Horned%20Skull/horned-skull-5.jpg"
     ]
   },
   {
@@ -198,14 +170,12 @@ const PRODUCTS = [
     "description": "When death has good taste. The Grim Reaper's cloaked face sits atop this dramatic full-finger ring, with scythe detailing etching down the flame-covered band. Perfect for Halloween, gigs, or just being you.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Reaper%27s%20Whisper/IMG_0097.jpg",
+    "image": "mair%20website%20final/Full%20finger%20flame/Reaper%27s%20Whisper/reapers-whisper-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Reaper%27s%20Whisper/IMG_0097.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Reaper%27s%20Whisper/IMG_0093.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Reaper%27s%20Whisper/IMG_0103.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Reaper%27s%20Whisper/IMG_0105.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Reaper%27s%20Whisper/IMG_0109.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Reaper%27s%20Whisper/IMG_1672.JPG"
+      "mair%20website%20final/Full%20finger%20flame/Reaper%27s%20Whisper/reapers-whisper-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Reaper%27s%20Whisper/reapers-whisper-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Reaper%27s%20Whisper/reapers-whisper-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/Reaper%27s%20Whisper/reapers-whisper-4.jpg"
     ]
   },
   {
@@ -215,15 +185,12 @@ const PRODUCTS = [
     "description": "Wear your bones on the outside. This full-finger ring wraps your finger in a hyper-detailed skeletal ribcage design — eerily realistic, undeniably cool. A must for anatomy fans, dark-aesthetic lovers, and metalheads.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9986.JPG",
+    "image": "mair%20website%20final/Full%20finger%20flame/skeletal%20ribcage/skeletal-ribcage-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9986.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9990.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9992.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9993.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_9996.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_1349.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20flame/skeletal%20ribcage/IMG_1665.JPG"
+      "mair%20website%20final/Full%20finger%20flame/skeletal%20ribcage/skeletal-ribcage-1.jpg",
+      "mair%20website%20final/Full%20finger%20flame/skeletal%20ribcage/skeletal-ribcage-2.jpg",
+      "mair%20website%20final/Full%20finger%20flame/skeletal%20ribcage/skeletal-ribcage-3.jpg",
+      "mair%20website%20final/Full%20finger%20flame/skeletal%20ribcage/skeletal-ribcage-4.jpg"
     ]
   },
   {
@@ -233,15 +200,13 @@ const PRODUCTS = [
     "description": "Medium-sized menace. A compact but powerful full-finger armour ring featuring a beast-face topper and armour-plated sides. Fits a slightly smaller finger size — same wild energy, more refined fit.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9778.JPG",
+    "image": "mair%20website%20final/Full%20finger%20med/Beast%20Armour/beast-armour-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9778.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9782.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9785.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9789.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_9792.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_1338.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Beast%20Armour/IMG_1638.JPG"
+      "mair%20website%20final/Full%20finger%20med/Beast%20Armour/beast-armour-1.jpg",
+      "mair%20website%20final/Full%20finger%20med/Beast%20Armour/beast-armour-2.jpg",
+      "mair%20website%20final/Full%20finger%20med/Beast%20Armour/beast-armour-3.jpg",
+      "mair%20website%20final/Full%20finger%20med/Beast%20Armour/beast-armour-4.jpg",
+      "mair%20website%20final/Full%20finger%20med/Beast%20Armour/beast-armour-5.jpg"
     ]
   },
   {
@@ -251,15 +216,13 @@ const PRODUCTS = [
     "description": "Classic biker. This medium full-finger ring puts a smooth, grinning skull front and centre with a clean armour band. Pairs perfectly with leather bands and dark outfits. Timeless rock 'n' roll style.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9766.JPG",
+    "image": "mair%20website%20final/Full%20finger%20med/Biker%20Skull/biker-skull-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9766.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9770.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9771.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9774.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_9777.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_1337.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Biker%20Skull/IMG_1640.JPG"
+      "mair%20website%20final/Full%20finger%20med/Biker%20Skull/biker-skull-1.jpg",
+      "mair%20website%20final/Full%20finger%20med/Biker%20Skull/biker-skull-2.jpg",
+      "mair%20website%20final/Full%20finger%20med/Biker%20Skull/biker-skull-3.jpg",
+      "mair%20website%20final/Full%20finger%20med/Biker%20Skull/biker-skull-4.jpg",
+      "mair%20website%20final/Full%20finger%20med/Biker%20Skull/biker-skull-5.jpg"
     ]
   },
   {
@@ -269,14 +232,12 @@ const PRODUCTS = [
     "description": "The skull that haunts. A medium full-finger ring featuring a hollow-eyed phantom skull emerging from the band, antique silver finish. Subtle enough for everyday wear, striking enough to turn heads.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9756.JPG",
+    "image": "mair%20website%20final/Full%20finger%20med/Phantom%20Skull/phantom-skull-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9756.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9760.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9762.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_9764.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_1336.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20med/Phantom%20Skull/IMG_1639.JPG"
+      "mair%20website%20final/Full%20finger%20med/Phantom%20Skull/phantom-skull-1.jpg",
+      "mair%20website%20final/Full%20finger%20med/Phantom%20Skull/phantom-skull-2.jpg",
+      "mair%20website%20final/Full%20finger%20med/Phantom%20Skull/phantom-skull-3.jpg",
+      "mair%20website%20final/Full%20finger%20med/Phantom%20Skull/phantom-skull-4.jpg"
     ]
   },
   {
@@ -286,14 +247,10 @@ const PRODUCTS = [
     "description": "Small but lethal. A snug full-finger ring combining a bullet tip claw design with a bold skull face. Compact size makes it ideal for smaller fingers. Perfect for stacking or wearing solo as a statement.",
     "price": "1499",
     "size": "4-6cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9856.JPG",
+    "image": "mair%20website%20final/Full%20finger%20small/Bullet%20skull/bullet-skull-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9856.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9857.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9858.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_9859.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_1341.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Bullet%20skull/IMG_1646.JPG"
+      "mair%20website%20final/Full%20finger%20small/Bullet%20skull/bullet-skull-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Bullet%20skull/bullet-skull-2.jpg"
     ]
   },
   {
@@ -303,16 +260,13 @@ const PRODUCTS = [
     "description": "Don't let the size fool you — this one bites. A small-sized full-finger ring with an aggressively detailed skull topper and flame band. Tough, edgy, perfect for those who like their jewellery with attitude.",
     "price": "1499",
     "size": "4-6cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9900.JPG",
+    "image": "mair%20website%20final/Full%20finger%20small/Fierce%20Skull/fierce-skull-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9900.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9903.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9906.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9910.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9914.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_9917.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_1345.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Fierce%20Skull/IMG_1643.JPG"
+      "mair%20website%20final/Full%20finger%20small/Fierce%20Skull/fierce-skull-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Fierce%20Skull/fierce-skull-2.jpg",
+      "mair%20website%20final/Full%20finger%20small/Fierce%20Skull/fierce-skull-3.jpg",
+      "mair%20website%20final/Full%20finger%20small/Fierce%20Skull/fierce-skull-4.jpg",
+      "mair%20website%20final/Full%20finger%20small/Fierce%20Skull/fierce-skull-5.jpg"
     ]
   },
   {
@@ -322,15 +276,10 @@ const PRODUCTS = [
     "description": "Mischief on your finger. A quirky full-finger armour ring shaped like a grinning goblin mask, ideal for fantasy lovers, comic fans, and those who appreciate unusual artistry.",
     "price": "1499",
     "size": "4-6cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9883.JPG",
+    "image": "mair%20website%20final/Full%20finger%20small/Goblin%20Mask/goblin-mask-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9883.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9887.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9890.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9894.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_9895.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_1344.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Goblin%20Mask/IMG_1644.JPG"
+      "mair%20website%20final/Full%20finger%20small/Goblin%20Mask/goblin-mask-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Goblin%20Mask/goblin-mask-2.jpg"
     ]
   },
   {
@@ -340,15 +289,11 @@ const PRODUCTS = [
     "description": "Your personal protector. This small full-finger ring features a shield-and-warrior motif — a guardian face ready for battle. Perfect for students, young professionals, and anyone channelling warrior energy.",
     "price": "1499",
     "size": "4-6cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9862.JPG",
+    "image": "mair%20website%20final/Full%20finger%20small/Guardian%20Of%20Steel/guardian-steel-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9862.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9866.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9870.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9874.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_9877.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_1343.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Guardian%20Of%20Steel/IMG_1645.JPG"
+      "mair%20website%20final/Full%20finger%20small/Guardian%20Of%20Steel/guardian-steel-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Guardian%20Of%20Steel/guardian-steel-2.jpg",
+      "mair%20website%20final/Full%20finger%20small/Guardian%20Of%20Steel/guardian-steel-3.jpg"
     ]
   },
   {
@@ -358,15 +303,11 @@ const PRODUCTS = [
     "description": "Wings of steel. A full-finger small ring designed around a fierce iron bird — wings spread, talons gripping the band. For the free spirits who like their jewellery wild and symbolic.",
     "price": "1499",
     "size": "4-6cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9794.jpg",
+    "image": "mair%20website%20final/Full%20finger%20small/Iron%20Bird/iron-bird-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9794.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9797.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9803.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9804.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_9811.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_1339.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Iron%20Bird/IMG_1682.JPG"
+      "mair%20website%20final/Full%20finger%20small/Iron%20Bird/iron-bird-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Iron%20Bird/iron-bird-2.jpg",
+      "mair%20website%20final/Full%20finger%20small/Iron%20Bird/iron-bird-3.jpg"
     ]
   },
   {
@@ -376,16 +317,11 @@ const PRODUCTS = [
     "description": "Mystical power, small footprint. A compact full-finger ring with intricate warrior-rune engravings and a masked warrior face. Perfect for those who love fantasy, mythology, and unique accessories.",
     "price": "1499",
     "size": "4-6cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9813.JPG",
+    "image": "mair%20website%20final/Full%20finger%20small/Mystic%20Warrior/mystic-warrior-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9813.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9814.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9816.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9820.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9826.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_9828.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_1340.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Mystic%20Warrior/IMG_1641.JPG"
+      "mair%20website%20final/Full%20finger%20small/Mystic%20Warrior/mystic-warrior-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Mystic%20Warrior/mystic-warrior-2.jpg",
+      "mair%20website%20final/Full%20finger%20small/Mystic%20Warrior/mystic-warrior-3.jpg"
     ]
   },
   {
@@ -411,15 +347,11 @@ const PRODUCTS = [
     "description": "The skull that haunts. A medium full-finger ring featuring a hollow-eyed phantom skull emerging from the band, antique silver finish. Subtle enough for everyday wear, striking enough to turn heads.",
     "price": "1899",
     "size": "6-8cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9831.JPG",
+    "image": "mair%20website%20final/Full%20finger%20small/Phantom%20Skull/phantom-skull-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9831.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9840.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9841.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9844.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_9847.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_1342.JPG",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Phantom%20Skull/IMG_1642.JPG"
+      "mair%20website%20final/Full%20finger%20small/Phantom%20Skull/phantom-skull-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Phantom%20Skull/phantom-skull-2.jpg",
+      "mair%20website%20final/Full%20finger%20small/Phantom%20Skull/phantom-skull-3.jpg"
     ]
   },
   {
@@ -429,11 +361,11 @@ const PRODUCTS = [
     "description": "Two worlds collide — a skull with wings. This compact full-finger ring fuses avian freedom with dark skull imagery for a look that's both poetic and powerful.",
     "price": "1499",
     "size": "4-6cm",
-    "image": "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Winged%20Bird%20Skull/DSC00327.jpg",
+    "image": "mair%20website%20final/Full%20finger%20small/Winged%20Bird%20Skull/winged-skull-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Winged%20Bird%20Skull/DSC00327.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Winged%20Bird%20Skull/DSC00328.jpg",
-      "Mair%20Website%20ABUBAKAR/Full%20finger%20small/Winged%20Bird%20Skull/DSC00332.jpg"
+      "mair%20website%20final/Full%20finger%20small/Winged%20Bird%20Skull/winged-skull-1.jpg",
+      "mair%20website%20final/Full%20finger%20small/Winged%20Bird%20Skull/winged-skull-2.jpg",
+      "mair%20website%20final/Full%20finger%20small/Winged%20Bird%20Skull/winged-skull-3.jpg"
     ]
   },
   {
@@ -443,30 +375,12 @@ const PRODUCTS = [
     "description": "Genuine leather meets medieval metal. A wide black leather wristband studded with antique silver armour medallions and dome rivets. Adjustable fit, rock-solid quality. Pairs with every edgy outfit imaginable — concerts, bike rides, casual outings.",
     "price": "1199",
     "size": "Adjustable",
-    "image": "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2057%2018%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Leather%20bands/Armoured%20Leather%20Band/armoured-band-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2057%2018%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0755.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0757.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0758.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0759.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0761.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0763.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0765.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0766.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0767.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0769.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/IMG_0773.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2057%2031%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2000%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2004%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2006%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2018%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2026%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2034%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2039%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2058%2043%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2059%2015%20PM-Photoroom.JPG"
+      "mair%20website%20final/Leather%20bands/Armoured%20Leather%20Band/armoured-band-1.jpg",
+      "mair%20website%20final/Leather%20bands/Armoured%20Leather%20Band/armoured-band-2.jpg",
+      "mair%20website%20final/Leather%20bands/Armoured%20Leather%20Band/armoured-band-3.jpg",
+      "mair%20website%20final/Leather%20bands/Armoured%20Leather%20Band/armoured-band-4.jpg"
     ]
   },
   {
@@ -476,22 +390,12 @@ const PRODUCTS = [
     "description": "Handcrafted Greenz Leaf Leather Band by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1199",
     "size": "Adjustable",
-    "image": "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2055%2032%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Leather%20bands/Greenz%20Leaf%20Leather%20Band/leaf-band-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2055%2032%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/IMG_0743.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/IMG_0745.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/IMG_0747.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/IMG_0749.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/IMG_0750.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/IMG_0751.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/IMG_0753.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2055%2040%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2056%2008%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2056%2012%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2056%2014%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2056%2019%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Leather%20bands/Greenz%20Leaf%20Leather%20Band/Photo%2018-12-24%2C%2011%2056%2028%20PM-Photoroom.JPG"
+      "mair%20website%20final/Leather%20bands/Greenz%20Leaf%20Leather%20Band/leaf-band-1.jpg",
+      "mair%20website%20final/Leather%20bands/Greenz%20Leaf%20Leather%20Band/leaf-band-2.jpg",
+      "mair%20website%20final/Leather%20bands/Greenz%20Leaf%20Leather%20Band/leaf-band-3.jpg",
+      "mair%20website%20final/Leather%20bands/Greenz%20Leaf%20Leather%20Band/leaf-band-4.jpg"
     ]
   },
   {
@@ -501,19 +405,13 @@ const PRODUCTS = [
     "description": "Handcrafted Pink hearts all around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00134.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Pink%20hearts%20all%20around/pink-hearts-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00134.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00138.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00139.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00233.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00234.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00235.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00236.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/DSC00237.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/IMG_6521.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/IMG_6523.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pink%20hearts%20all%20around/IMG_6526.JPG"
+      "mair%20website%20final/Lighter%20case/Pink%20hearts%20all%20around/pink-hearts-1.jpg",
+      "mair%20website%20final/Lighter%20case/Pink%20hearts%20all%20around/pink-hearts-2.jpg",
+      "mair%20website%20final/Lighter%20case/Pink%20hearts%20all%20around/pink-hearts-3.jpg",
+      "mair%20website%20final/Lighter%20case/Pink%20hearts%20all%20around/pink-hearts-4.jpg",
+      "mair%20website%20final/Lighter%20case/Pink%20hearts%20all%20around/pink-hearts-5.jpg"
     ]
   },
   {
@@ -523,14 +421,13 @@ const PRODUCTS = [
     "description": "Handcrafted Red Hearts All Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00104.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Red%20Hearts%20All%20Around/red-hearts-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00104.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00106.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00253.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/DSC00256.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/IMG_6543.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Hearts%20All%20Around/IMG_6556.JPG"
+      "mair%20website%20final/Lighter%20case/Red%20Hearts%20All%20Around/red-hearts-1.jpg",
+      "mair%20website%20final/Lighter%20case/Red%20Hearts%20All%20Around/red-hearts-2.jpg",
+      "mair%20website%20final/Lighter%20case/Red%20Hearts%20All%20Around/red-hearts-3.jpg",
+      "mair%20website%20final/Lighter%20case/Red%20Hearts%20All%20Around/red-hearts-4.jpg",
+      "mair%20website%20final/Lighter%20case/Red%20Hearts%20All%20Around/red-hearts-5.jpg"
     ]
   },
   {
@@ -540,9 +437,9 @@ const PRODUCTS = [
     "description": "Handcrafted Shades of pink by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Shades%20of%20pink/Just%20Pink.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Shades%20of%20pink/shades-of-pink-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shades%20of%20pink/Just%20Pink.jpg"
+      "mair%20website%20final/Lighter%20case/Shades%20of%20pink/shades-of-pink-1.jpg"
     ]
   },
   {
@@ -552,18 +449,14 @@ const PRODUCTS = [
     "description": "Handcrafted Purple heart all over by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00083.png",
+    "image": "mair%20website%20final/Lighter%20case/Purple%20heart%20all%20over/purple-hearts-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00083.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00086.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00087.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00265.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00266.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/DSC00269.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/IMG_6507.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/IMG_6511.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/IMG_6512.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Purple%20heart%20all%20over/IMG_6514.JPG"
+      "mair%20website%20final/Lighter%20case/Purple%20heart%20all%20over/purple-hearts-1.png",
+      "mair%20website%20final/Lighter%20case/Purple%20heart%20all%20over/purple-hearts-2.jpg",
+      "mair%20website%20final/Lighter%20case/Purple%20heart%20all%20over/purple-hearts-3.jpg",
+      "mair%20website%20final/Lighter%20case/Purple%20heart%20all%20over/purple-hearts-4.jpg",
+      "mair%20website%20final/Lighter%20case/Purple%20heart%20all%20over/purple-hearts-5.jpg",
+      "mair%20website%20final/Lighter%20case/Purple%20heart%20all%20over/purple-hearts-6.jpg"
     ]
   },
   {
@@ -573,14 +466,12 @@ const PRODUCTS = [
     "description": "Handcrafted Half a heart by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00112.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Half%20a%20heart/half-heart-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00112.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00113.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00119.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00122.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00243.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Half%20a%20heart/DSC00244.jpg"
+      "mair%20website%20final/Lighter%20case/Half%20a%20heart/half-heart-1.jpg",
+      "mair%20website%20final/Lighter%20case/Half%20a%20heart/half-heart-2.jpg",
+      "mair%20website%20final/Lighter%20case/Half%20a%20heart/half-heart-3.jpg",
+      "mair%20website%20final/Lighter%20case/Half%20a%20heart/half-heart-4.jpg"
     ]
   },
   {
@@ -590,14 +481,11 @@ const PRODUCTS = [
     "description": "Handcrafted The Other Half by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00116.jpg",
+    "image": "mair%20website%20final/Lighter%20case/The%20Other%20Half/other-half-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00116.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00118.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00120.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00121.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00239.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/The%20Other%20Half/DSC00240.jpg"
+      "mair%20website%20final/Lighter%20case/The%20Other%20Half/other-half-1.jpg",
+      "mair%20website%20final/Lighter%20case/The%20Other%20Half/other-half-2.jpg",
+      "mair%20website%20final/Lighter%20case/The%20Other%20Half/other-half-3.jpg"
     ]
   },
   {
@@ -607,14 +495,12 @@ const PRODUCTS = [
     "description": "Handcrafted I'm Just A Girl by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00128.jpg",
+    "image": "mair%20website%20final/Lighter%20case/I%27m%20Just%20A%20Girl/im-just-a-girl-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00128.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00130.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00131.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00225.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00227.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/I%27m%20Just%20A%20Girl/DSC00228.jpg"
+      "mair%20website%20final/Lighter%20case/I%27m%20Just%20A%20Girl/im-just-a-girl-1.jpg",
+      "mair%20website%20final/Lighter%20case/I%27m%20Just%20A%20Girl/im-just-a-girl-2.jpg",
+      "mair%20website%20final/Lighter%20case/I%27m%20Just%20A%20Girl/im-just-a-girl-3.jpg",
+      "mair%20website%20final/Lighter%20case/I%27m%20Just%20A%20Girl/im-just-a-girl-4.jpg"
     ]
   },
   {
@@ -624,14 +510,12 @@ const PRODUCTS = [
     "description": "Handcrafted Makeup Lips by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00172.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Makeup%20Lips%20/makeup-lips-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00172.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00175.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00187.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00188.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00189.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Makeup%20Lips%20/DSC00190.jpg"
+      "mair%20website%20final/Lighter%20case/Makeup%20Lips%20/makeup-lips-1.jpg",
+      "mair%20website%20final/Lighter%20case/Makeup%20Lips%20/makeup-lips-2.jpg",
+      "mair%20website%20final/Lighter%20case/Makeup%20Lips%20/makeup-lips-3.jpg",
+      "mair%20website%20final/Lighter%20case/Makeup%20Lips%20/makeup-lips-4.jpg"
     ]
   },
   {
@@ -641,12 +525,12 @@ const PRODUCTS = [
     "description": "Handcrafted H!gh Lipshtickk by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00180.jpg",
+    "image": "mair%20website%20final/Lighter%20case/H%21gh%20Lipshtickk/high-lipshtick-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00180.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00181.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00196.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Lipshtickk/DSC00198.jpg"
+      "mair%20website%20final/Lighter%20case/H%21gh%20Lipshtickk/high-lipshtick-1.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Lipshtickk/high-lipshtick-2.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Lipshtickk/high-lipshtick-3.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Lipshtickk/high-lipshtick-4.jpg"
     ]
   },
   {
@@ -656,15 +540,11 @@ const PRODUCTS = [
     "description": "Handcrafted Lippy Peircing by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00168.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Lippy%20Peircing/lippy-piercing-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00168.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00171.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00206.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC00207.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02138.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02144.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Lippy%20Peircing/DSC02152.jpg"
+      "mair%20website%20final/Lighter%20case/Lippy%20Peircing/lippy-piercing-1.jpg",
+      "mair%20website%20final/Lighter%20case/Lippy%20Peircing/lippy-piercing-2.jpg",
+      "mair%20website%20final/Lighter%20case/Lippy%20Peircing/lippy-piercing-3.jpg"
     ]
   },
   {
@@ -674,10 +554,10 @@ const PRODUCTS = [
     "description": "Handcrafted Smoke by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5015.PNG",
+    "image": "mair%20website%20final/Lighter%20case/Smoke/smoke-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5015.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Smoke/IMG_5016.PNG"
+      "mair%20website%20final/Lighter%20case/Smoke/smoke-1.png",
+      "mair%20website%20final/Lighter%20case/Smoke/smoke-2.png"
     ]
   },
   {
@@ -687,12 +567,12 @@ const PRODUCTS = [
     "description": "Handcrafted Ghost Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00165.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Ghost%20Cig/ghost-cig-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00165.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00167.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00204.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Ghost%20Cig/DSC00205.jpg"
+      "mair%20website%20final/Lighter%20case/Ghost%20Cig/ghost-cig-1.jpg",
+      "mair%20website%20final/Lighter%20case/Ghost%20Cig/ghost-cig-2.jpg",
+      "mair%20website%20final/Lighter%20case/Ghost%20Cig/ghost-cig-3.jpg",
+      "mair%20website%20final/Lighter%20case/Ghost%20Cig/ghost-cig-4.jpg"
     ]
   },
   {
@@ -702,12 +582,12 @@ const PRODUCTS = [
     "description": "Handcrafted Judgy Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00177.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Judgy%20Cig/judgy-cig-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00177.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00179.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00193.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Judgy%20Cig/DSC00195.jpg"
+      "mair%20website%20final/Lighter%20case/Judgy%20Cig/judgy-cig-1.jpg",
+      "mair%20website%20final/Lighter%20case/Judgy%20Cig/judgy-cig-2.jpg",
+      "mair%20website%20final/Lighter%20case/Judgy%20Cig/judgy-cig-3.jpg",
+      "mair%20website%20final/Lighter%20case/Judgy%20Cig/judgy-cig-4.jpg"
     ]
   },
   {
@@ -717,16 +597,14 @@ const PRODUCTS = [
     "description": "Handcrafted H!gh Cig by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5009.PNG",
+    "image": "mair%20website%20final/Lighter%20case/H%21gh%20Cig/high-cig-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5009.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_5010.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6659.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6661.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6662.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6666.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6667.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/H%21gh%20Cig/IMG_6673.JPG"
+      "mair%20website%20final/Lighter%20case/H%21gh%20Cig/high-cig-1.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Cig/high-cig-2.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Cig/high-cig-3.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Cig/high-cig-4.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Cig/high-cig-5.jpg",
+      "mair%20website%20final/Lighter%20case/H%21gh%20Cig/high-cig-6.jpg"
     ]
   },
   {
@@ -736,14 +614,14 @@ const PRODUCTS = [
     "description": "Handcrafted Hand smoky by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "3200",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02247.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Hand%20smoky/hand-smoky-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02247.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02248.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02249.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02251.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02252.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hand%20smoky/DSC02253.jpg"
+      "mair%20website%20final/Lighter%20case/Hand%20smoky/hand-smoky-1.jpg",
+      "mair%20website%20final/Lighter%20case/Hand%20smoky/hand-smoky-2.jpg",
+      "mair%20website%20final/Lighter%20case/Hand%20smoky/hand-smoky-3.jpg",
+      "mair%20website%20final/Lighter%20case/Hand%20smoky/hand-smoky-4.jpg",
+      "mair%20website%20final/Lighter%20case/Hand%20smoky/hand-smoky-5.jpg",
+      "mair%20website%20final/Lighter%20case/Hand%20smoky/hand-smoky-6.jpg"
     ]
   },
   {
@@ -753,12 +631,12 @@ const PRODUCTS = [
     "description": "Handcrafted Nice Tie H!!gh Boy by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00182.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/high-tie-boy-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00182.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00184.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00209.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/DSC00212.jpg"
+      "mair%20website%20final/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/high-tie-boy-1.jpg",
+      "mair%20website%20final/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/high-tie-boy-2.jpg",
+      "mair%20website%20final/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/high-tie-boy-3.jpg",
+      "mair%20website%20final/Lighter%20case/Nice%20Tie%20H%21%21gh%20Boy/high-tie-boy-4.jpg"
     ]
   },
   {
@@ -768,15 +646,13 @@ const PRODUCTS = [
     "description": "Handcrafted P!ff P!ff Pass by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00038.png",
+    "image": "mair%20website%20final/Lighter%20case/P%21ff%20P%21ff%20Pass/piff-pass-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00038.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00039.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00041.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00277.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00279.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00282.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/P%21ff%20P%21ff%20Pass/DSC00283.jpg"
+      "mair%20website%20final/Lighter%20case/P%21ff%20P%21ff%20Pass/piff-pass-1.png",
+      "mair%20website%20final/Lighter%20case/P%21ff%20P%21ff%20Pass/piff-pass-2.jpg",
+      "mair%20website%20final/Lighter%20case/P%21ff%20P%21ff%20Pass/piff-pass-3.jpg",
+      "mair%20website%20final/Lighter%20case/P%21ff%20P%21ff%20Pass/piff-pass-4.jpg",
+      "mair%20website%20final/Lighter%20case/P%21ff%20P%21ff%20Pass/piff-pass-5.jpg"
     ]
   },
   {
@@ -786,14 +662,12 @@ const PRODUCTS = [
     "description": "A little irony never hurt. Sculpted lighter case with bold artistic lettering — the perfect conversation piece for those with a dark sense of humour. Handcrafted in resin.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00108.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Not%20For%20Dr%23gs/not-for-drugs-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00108.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00110.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00272.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00273.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00274.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Not%20For%20Dr%23gs/DSC00276.jpg"
+      "mair%20website%20final/Lighter%20case/Not%20For%20Dr%23gs/not-for-drugs-1.jpg",
+      "mair%20website%20final/Lighter%20case/Not%20For%20Dr%23gs/not-for-drugs-2.jpg",
+      "mair%20website%20final/Lighter%20case/Not%20For%20Dr%23gs/not-for-drugs-3.jpg",
+      "mair%20website%20final/Lighter%20case/Not%20For%20Dr%23gs/not-for-drugs-4.jpg"
     ]
   },
   {
@@ -803,11 +677,11 @@ const PRODUCTS = [
     "description": "Handcrafted ChaarsoBees 420 by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2420",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02240.jpg",
+    "image": "mair%20website%20final/Lighter%20case/ChaarsoBees%20420/chaarsoBees-420-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02240.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02242.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/ChaarsoBees%20420/DSC02243.jpg"
+      "mair%20website%20final/Lighter%20case/ChaarsoBees%20420/chaarsoBees-420-1.jpg",
+      "mair%20website%20final/Lighter%20case/ChaarsoBees%20420/chaarsoBees-420-2.jpg",
+      "mair%20website%20final/Lighter%20case/ChaarsoBees%20420/chaarsoBees-420-3.jpg"
     ]
   },
   {
@@ -817,15 +691,15 @@ const PRODUCTS = [
     "description": "Handcrafted Psy Shroom by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6434.JPG",
+    "image": "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6434.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6435.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6436.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6439.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6440.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6441.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Psy%20Shroom/IMG_6445.JPG"
+      "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-1.jpg",
+      "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-2.jpg",
+      "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-3.jpg",
+      "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-4.jpg",
+      "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-5.jpg",
+      "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-6.jpg",
+      "mair%20website%20final/Lighter%20case/Psy%20Shroom/psy-shroom-7.jpg"
     ]
   },
   {
@@ -835,14 +709,12 @@ const PRODUCTS = [
     "description": "Handcrafted Energy Shroom by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2800",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5006.PNG",
+    "image": "mair%20website%20final/Lighter%20case/Energy%20Shroom/energy-shroom-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5006.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_5008.PNG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6446.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6449.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6451.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Energy%20Shroom/IMG_6452.JPG"
+      "mair%20website%20final/Lighter%20case/Energy%20Shroom/energy-shroom-1.jpg",
+      "mair%20website%20final/Lighter%20case/Energy%20Shroom/energy-shroom-2.jpg",
+      "mair%20website%20final/Lighter%20case/Energy%20Shroom/energy-shroom-3.jpg",
+      "mair%20website%20final/Lighter%20case/Energy%20Shroom/energy-shroom-4.jpg"
     ]
   },
   {
@@ -852,14 +724,14 @@ const PRODUCTS = [
     "description": "Handcrafted shroomhal by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6563.JPG",
+    "image": "mair%20website%20final/Lighter%20case/shroomhal/shroomhal-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6563.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6565.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6566.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6567.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6572.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/shroomhal/IMG_6576.JPG"
+      "mair%20website%20final/Lighter%20case/shroomhal/shroomhal-1.jpg",
+      "mair%20website%20final/Lighter%20case/shroomhal/shroomhal-2.jpg",
+      "mair%20website%20final/Lighter%20case/shroomhal/shroomhal-3.jpg",
+      "mair%20website%20final/Lighter%20case/shroomhal/shroomhal-4.jpg",
+      "mair%20website%20final/Lighter%20case/shroomhal/shroomhal-5.jpg",
+      "mair%20website%20final/Lighter%20case/shroomhal/shroomhal-6.jpg"
     ]
   },
   {
@@ -869,12 +741,12 @@ const PRODUCTS = [
     "description": "Handcrafted Shroom Trippy by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2800",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Trippy/DSC00055.png",
+    "image": "mair%20website%20final/Lighter%20case/Shroom%20Trippy/shroom-trippy-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Trippy/DSC00055.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Trippy/DSC00057.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Trippy/DSC00286.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Trippy/DSC00301.jpg"
+      "mair%20website%20final/Lighter%20case/Shroom%20Trippy/shroom-trippy-1.png",
+      "mair%20website%20final/Lighter%20case/Shroom%20Trippy/shroom-trippy-2.png",
+      "mair%20website%20final/Lighter%20case/Shroom%20Trippy/shroom-trippy-3.jpg",
+      "mair%20website%20final/Lighter%20case/Shroom%20Trippy/shroom-trippy-4.jpg"
     ]
   },
   {
@@ -884,13 +756,13 @@ const PRODUCTS = [
     "description": "Handcrafted Shroom Bummer by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00096.png",
+    "image": "mair%20website%20final/Lighter%20case/Shroom%20Bummer/shroom-bummer-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00096.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00099.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00292.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00294.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Shroom%20Bummer/DSC00296.jpg"
+      "mair%20website%20final/Lighter%20case/Shroom%20Bummer/shroom-bummer-1.png",
+      "mair%20website%20final/Lighter%20case/Shroom%20Bummer/shroom-bummer-2.png",
+      "mair%20website%20final/Lighter%20case/Shroom%20Bummer/shroom-bummer-3.jpg",
+      "mair%20website%20final/Lighter%20case/Shroom%20Bummer/shroom-bummer-4.jpg",
+      "mair%20website%20final/Lighter%20case/Shroom%20Bummer/shroom-bummer-5.jpg"
     ]
   },
   {
@@ -900,13 +772,12 @@ const PRODUCTS = [
     "description": "Handcrafted Trippy Eye by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2800",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Eye/DSC00123.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Trippy%20Eye/trippy-eye-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Eye/DSC00123.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Eye/DSC00125.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Eye/DSC00127.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Eye/DSC00223.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Eye/DSC00224.jpg"
+      "mair%20website%20final/Lighter%20case/Trippy%20Eye/trippy-eye-1.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20Eye/trippy-eye-2.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20Eye/trippy-eye-3.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20Eye/trippy-eye-4.jpg"
     ]
   },
   {
@@ -916,15 +787,13 @@ const PRODUCTS = [
     "description": "Handcrafted Trippy Rounds Black by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/DSC00076.png",
+    "image": "mair%20website%20final/Lighter%20case/Trippy%20Rounds%20Black/trippy-rounds-black-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/DSC00076.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/DSC00078.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/DSC00287.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/DSC00290.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/IMG_6590.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/IMG_6594.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20Rounds%20Black/IMG_6595.JPG"
+      "mair%20website%20final/Lighter%20case/Trippy%20Rounds%20Black/trippy-rounds-black-1.png",
+      "mair%20website%20final/Lighter%20case/Trippy%20Rounds%20Black/trippy-rounds-black-2.png",
+      "mair%20website%20final/Lighter%20case/Trippy%20Rounds%20Black/trippy-rounds-black-3.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20Rounds%20Black/trippy-rounds-black-4.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20Rounds%20Black/trippy-rounds-black-5.jpg"
     ]
   },
   {
@@ -934,16 +803,12 @@ const PRODUCTS = [
     "description": "Handcrafted Trippy rounds Green by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/DSC00079.png",
+    "image": "mair%20website%20final/Lighter%20case/Trippy%20rounds%20Green/trippy-rounds-green-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/DSC00079.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/DSC00081.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/DSC00270.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/DSC00271.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/IMG_6479.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/IMG_6480.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/IMG_6481.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Trippy%20rounds%20Green/IMG_6484.JPG"
+      "mair%20website%20final/Lighter%20case/Trippy%20rounds%20Green/trippy-rounds-green-1.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20rounds%20Green/trippy-rounds-green-2.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20rounds%20Green/trippy-rounds-green-3.jpg",
+      "mair%20website%20final/Lighter%20case/Trippy%20rounds%20Green/trippy-rounds-green-4.jpg"
     ]
   },
   {
@@ -953,12 +818,11 @@ const PRODUCTS = [
     "description": "Handcrafted Eyes all around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00088.png",
+    "image": "mair%20website%20final/Lighter%20case/Eyes%20all%20around/eyes-all-around-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00088.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00091.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00298.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Eyes%20all%20around/DSC00300.jpg"
+      "mair%20website%20final/Lighter%20case/Eyes%20all%20around/eyes-all-around-1.png",
+      "mair%20website%20final/Lighter%20case/Eyes%20all%20around/eyes-all-around-2.jpg",
+      "mair%20website%20final/Lighter%20case/Eyes%20all%20around/eyes-all-around-3.jpg"
     ]
   },
   {
@@ -968,13 +832,13 @@ const PRODUCTS = [
     "description": "Handcrafted Dual eyed by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6528.JPG",
+    "image": "mair%20website%20final/Lighter%20case/Dual%20eyed/dual-eyed-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6528.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6531.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6533.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6535.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dual%20eyed/IMG_6537.JPG"
+      "mair%20website%20final/Lighter%20case/Dual%20eyed/dual-eyed-1.jpg",
+      "mair%20website%20final/Lighter%20case/Dual%20eyed/dual-eyed-2.jpg",
+      "mair%20website%20final/Lighter%20case/Dual%20eyed/dual-eyed-3.jpg",
+      "mair%20website%20final/Lighter%20case/Dual%20eyed/dual-eyed-4.jpg",
+      "mair%20website%20final/Lighter%20case/Dual%20eyed/dual-eyed-5.jpg"
     ]
   },
   {
@@ -984,13 +848,12 @@ const PRODUCTS = [
     "description": "Handcrafted Skinned Eyes by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2200",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00141.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Skinned%20Eyes/skinned-eyes-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00141.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00143.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00229.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/DSC00231.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Skinned%20Eyes/IMG_1363.JPG"
+      "mair%20website%20final/Lighter%20case/Skinned%20Eyes/skinned-eyes-1.jpg",
+      "mair%20website%20final/Lighter%20case/Skinned%20Eyes/skinned-eyes-2.jpg",
+      "mair%20website%20final/Lighter%20case/Skinned%20Eyes/skinned-eyes-3.jpg",
+      "mair%20website%20final/Lighter%20case/Skinned%20Eyes/skinned-eyes-4.jpg"
     ]
   },
   {
@@ -1000,12 +863,12 @@ const PRODUCTS = [
     "description": "Handcrafted Vamp H!gh Eyes by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2200",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Vamp%20H%21gh%20Eyes/DSC00150.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Vamp%20H%21gh%20Eyes/vamp-high-eyes-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Vamp%20H%21gh%20Eyes/DSC00150.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Vamp%20H%21gh%20Eyes/DSC00151.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Vamp%20H%21gh%20Eyes/DSC00213.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Vamp%20H%21gh%20Eyes/DSC00215.jpg"
+      "mair%20website%20final/Lighter%20case/Vamp%20H%21gh%20Eyes/vamp-high-eyes-1.jpg",
+      "mair%20website%20final/Lighter%20case/Vamp%20H%21gh%20Eyes/vamp-high-eyes-2.jpg",
+      "mair%20website%20final/Lighter%20case/Vamp%20H%21gh%20Eyes/vamp-high-eyes-3.jpg",
+      "mair%20website%20final/Lighter%20case/Vamp%20H%21gh%20Eyes/vamp-high-eyes-4.jpg"
     ]
   },
   {
@@ -1015,13 +878,12 @@ const PRODUCTS = [
     "description": "Handcrafted KhoonKhaar by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2800",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00067.png",
+    "image": "mair%20website%20final/Lighter%20case/KhoonKhaar/khoonkhaar-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00067.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00068.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00250.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/DSC00252.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/KhoonKhaar/IMG_1362.JPG"
+      "mair%20website%20final/Lighter%20case/KhoonKhaar/khoonkhaar-1.png",
+      "mair%20website%20final/Lighter%20case/KhoonKhaar/khoonkhaar-2.png",
+      "mair%20website%20final/Lighter%20case/KhoonKhaar/khoonkhaar-3.jpg",
+      "mair%20website%20final/Lighter%20case/KhoonKhaar/khoonkhaar-4.jpg"
     ]
   },
   {
@@ -1031,13 +893,12 @@ const PRODUCTS = [
     "description": "Your lighter just got a dragon upgrade. This sculpted lighter case mimics reptilian dragon scales in fine detail — glossy or matte finish, instant collector's item.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00144.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Dragon%20Scales/dragon-scales-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00144.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00146.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00148.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00246.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Dragon%20Scales/DSC00248.jpg"
+      "mair%20website%20final/Lighter%20case/Dragon%20Scales/dragon-scales-1.jpg",
+      "mair%20website%20final/Lighter%20case/Dragon%20Scales/dragon-scales-2.jpg",
+      "mair%20website%20final/Lighter%20case/Dragon%20Scales/dragon-scales-3.jpg",
+      "mair%20website%20final/Lighter%20case/Dragon%20Scales/dragon-scales-4.jpg"
     ]
   },
   {
@@ -1047,13 +908,12 @@ const PRODUCTS = [
     "description": "Handcrafted Red Snake Around by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00047.png",
+    "image": "mair%20website%20final/Lighter%20case/Red%20Snake%20Around/red-snake-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00047.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00049.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00050.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00320.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Red%20Snake%20Around/DSC00322.jpg"
+      "mair%20website%20final/Lighter%20case/Red%20Snake%20Around/red-snake-1.png",
+      "mair%20website%20final/Lighter%20case/Red%20Snake%20Around/red-snake-2.png",
+      "mair%20website%20final/Lighter%20case/Red%20Snake%20Around/red-snake-3.jpg",
+      "mair%20website%20final/Lighter%20case/Red%20Snake%20Around/red-snake-4.jpg"
     ]
   },
   {
@@ -1063,12 +923,12 @@ const PRODUCTS = [
     "description": "Handcrafted Clenched Teeth by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00309.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Clenched%20Teeth/clenched-teeth-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00309.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/Clenched%20Teeth.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00310.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Clenched%20Teeth/DSC00313.jpg"
+      "mair%20website%20final/Lighter%20case/Clenched%20Teeth/clenched-teeth-1.png",
+      "mair%20website%20final/Lighter%20case/Clenched%20Teeth/clenched-teeth-2.jpg",
+      "mair%20website%20final/Lighter%20case/Clenched%20Teeth/clenched-teeth-3.jpg",
+      "mair%20website%20final/Lighter%20case/Clenched%20Teeth/clenched-teeth-4.jpg"
     ]
   },
   {
@@ -1078,12 +938,12 @@ const PRODUCTS = [
     "description": "Handcrafted Paper Tongue by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6487.JPG",
+    "image": "mair%20website%20final/Lighter%20case/Paper%20Tongue/paper-tongue-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6487.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6489.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6492.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Paper%20Tongue/IMG_6494.JPG"
+      "mair%20website%20final/Lighter%20case/Paper%20Tongue/paper-tongue-1.jpg",
+      "mair%20website%20final/Lighter%20case/Paper%20Tongue/paper-tongue-2.jpg",
+      "mair%20website%20final/Lighter%20case/Paper%20Tongue/paper-tongue-3.jpg",
+      "mair%20website%20final/Lighter%20case/Paper%20Tongue/paper-tongue-4.jpg"
     ]
   },
   {
@@ -1093,10 +953,10 @@ const PRODUCTS = [
     "description": "Say it in style. A premium sculpted lighter case with bold 3D F#CK lettering — for those who wear their attitude on their sleeve. Unapologetic, raw, statement-making.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02176.jpg",
+    "image": "mair%20website%20final/Lighter%20case/F%23CK/fck-black-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02176.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/F%23CK/DSC02180.jpg"
+      "mair%20website%20final/Lighter%20case/F%23CK/fck-black-1.jpg",
+      "mair%20website%20final/Lighter%20case/F%23CK/fck-black-2.jpg"
     ]
   },
   {
@@ -1106,11 +966,11 @@ const PRODUCTS = [
     "description": "Handcrafted FCK by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6651.JPG",
+    "image": "mair%20website%20final/Lighter%20case/FCK/fck-white-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6651.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6653.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/FCK/IMG_6656.JPG"
+      "mair%20website%20final/Lighter%20case/FCK/fck-white-1.jpg",
+      "mair%20website%20final/Lighter%20case/FCK/fck-white-2.jpg",
+      "mair%20website%20final/Lighter%20case/FCK/fck-white-3.jpg"
     ]
   },
   {
@@ -1120,13 +980,13 @@ const PRODUCTS = [
     "description": "Handcrafted Boom! by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2400",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02268.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Boom%21/boom-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02268.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02274.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02276.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02278.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Boom%21/DSC02280.jpg"
+      "mair%20website%20final/Lighter%20case/Boom%21/boom-1.jpg",
+      "mair%20website%20final/Lighter%20case/Boom%21/boom-2.jpg",
+      "mair%20website%20final/Lighter%20case/Boom%21/boom-3.jpg",
+      "mair%20website%20final/Lighter%20case/Boom%21/boom-4.jpg",
+      "mair%20website%20final/Lighter%20case/Boom%21/boom-5.jpg"
     ]
   },
   {
@@ -1136,13 +996,13 @@ const PRODUCTS = [
     "description": "Handcrafted Grippy Ballz by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6426.JPG",
+    "image": "mair%20website%20final/Lighter%20case/Grippy%20Ballz/grippy-ballz-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6426.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6427.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6428.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6430.JPG",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Grippy%20Ballz/IMG_6431.JPG"
+      "mair%20website%20final/Lighter%20case/Grippy%20Ballz/grippy-ballz-1.jpg",
+      "mair%20website%20final/Lighter%20case/Grippy%20Ballz/grippy-ballz-2.jpg",
+      "mair%20website%20final/Lighter%20case/Grippy%20Ballz/grippy-ballz-3.jpg",
+      "mair%20website%20final/Lighter%20case/Grippy%20Ballz/grippy-ballz-4.jpg",
+      "mair%20website%20final/Lighter%20case/Grippy%20Ballz/grippy-ballz-5.jpg"
     ]
   },
   {
@@ -1152,12 +1012,12 @@ const PRODUCTS = [
     "description": "Holy lighter, Batman! This sculpted Clipper lighter case turns your everyday lighter into a collector's item — with the Dark Knight's logo in bold relief. A dhamakedaar gift for Batman fans.",
     "price": "2800",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png",
+    "image": "mair%20website%20final/Lighter%20case/Batman/batman-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00075.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00305.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00307.jpg"
+      "mair%20website%20final/Lighter%20case/Batman/batman-1.png",
+      "mair%20website%20final/Lighter%20case/Batman/batman-2.png",
+      "mair%20website%20final/Lighter%20case/Batman/batman-3.jpg",
+      "mair%20website%20final/Lighter%20case/Batman/batman-4.jpg"
     ]
   },
   {
@@ -1167,10 +1027,10 @@ const PRODUCTS = [
     "description": "Handcrafted Pikachu by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1799",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00059.png",
+    "image": "mair%20website%20final/Lighter%20case/Pikachu/pikachu-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00059.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Pikachu/DSC00062.png"
+      "mair%20website%20final/Lighter%20case/Pikachu/pikachu-1.png",
+      "mair%20website%20final/Lighter%20case/Pikachu/pikachu-2.png"
     ]
   },
   {
@@ -1180,17 +1040,13 @@ const PRODUCTS = [
     "description": "Handcrafted Mojojojo by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2899",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00027.png",
+    "image": "mair%20website%20final/Lighter%20case/Mojojojo/mojojojo-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00027.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00030.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00032.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00034.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00035.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00036.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00257.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00259.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Mojojojo/DSC00261.jpg"
+      "mair%20website%20final/Lighter%20case/Mojojojo/mojojojo-1.png",
+      "mair%20website%20final/Lighter%20case/Mojojojo/mojojojo-2.png",
+      "mair%20website%20final/Lighter%20case/Mojojojo/mojojojo-3.png",
+      "mair%20website%20final/Lighter%20case/Mojojojo/mojojojo-4.jpg",
+      "mair%20website%20final/Lighter%20case/Mojojojo/mojojojo-5.jpg"
     ]
   },
   {
@@ -1200,12 +1056,12 @@ const PRODUCTS = [
     "description": "Handcrafted nOne by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "2200",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/nOne/DSC00043.png",
+    "image": "mair%20website%20final/Lighter%20case/nOne/none-lighter-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/nOne/DSC00043.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/nOne/DSC00045.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/nOne/DSC00315.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/nOne/DSC00317.jpg"
+      "mair%20website%20final/Lighter%20case/nOne/none-lighter-1.png",
+      "mair%20website%20final/Lighter%20case/nOne/none-lighter-2.png",
+      "mair%20website%20final/Lighter%20case/nOne/none-lighter-3.jpg",
+      "mair%20website%20final/Lighter%20case/nOne/none-lighter-4.jpg"
     ]
   },
   {
@@ -1215,14 +1071,12 @@ const PRODUCTS = [
     "description": "Handcrafted Binduji by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00155.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Binduji/binduji-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00155.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00156.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00158.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00221.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/DSC00222.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Binduji/IMG_1366.JPG"
+      "mair%20website%20final/Lighter%20case/Binduji/binduji-1.jpg",
+      "mair%20website%20final/Lighter%20case/Binduji/binduji-2.jpg",
+      "mair%20website%20final/Lighter%20case/Binduji/binduji-3.jpg",
+      "mair%20website%20final/Lighter%20case/Binduji/binduji-4.jpg"
     ]
   },
   {
@@ -1232,12 +1086,11 @@ const PRODUCTS = [
     "description": "Handcrafted Hum do humare do by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "3899",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%E2%80%AFPM.jpg",
+    "image": "mair%20website%20final/Lighter%20case/Hum%20do%20humare%20do/hum-do-humare-do-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00120%2011.24.43%E2%80%AFPM.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00160.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/DSC00163.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Hum%20do%20humare%20do/IMG_6499.JPG"
+      "mair%20website%20final/Lighter%20case/Hum%20do%20humare%20do/hum-do-humare-do-1.jpg",
+      "mair%20website%20final/Lighter%20case/Hum%20do%20humare%20do/hum-do-humare-do-2.jpg",
+      "mair%20website%20final/Lighter%20case/Hum%20do%20humare%20do/hum-do-humare-do-3.jpg"
     ]
   },
   {
@@ -1247,12 +1100,12 @@ const PRODUCTS = [
     "description": "Handcrafted Nosy Aunty by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00070.png",
+    "image": "mair%20website%20final/Lighter%20case/Nosy%20Aunty/nosy-aunty-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00070.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00072.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00200.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Nosy%20Aunty/DSC00202.jpg"
+      "mair%20website%20final/Lighter%20case/Nosy%20Aunty/nosy-aunty-1.png",
+      "mair%20website%20final/Lighter%20case/Nosy%20Aunty/nosy-aunty-2.png",
+      "mair%20website%20final/Lighter%20case/Nosy%20Aunty/nosy-aunty-3.jpg",
+      "mair%20website%20final/Lighter%20case/Nosy%20Aunty/nosy-aunty-4.jpg"
     ]
   },
   {
@@ -1262,13 +1115,12 @@ const PRODUCTS = [
     "description": "Handcrafted Uncle with a Septum by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00064.png",
+    "image": "mair%20website%20final/Lighter%20case/Uncle%20with%20a%20Septum/uncle-septum-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00064.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00066.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00218.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/DSC00220.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/Uncle%20with%20a%20Septum/IMG_1364.JPG"
+      "mair%20website%20final/Lighter%20case/Uncle%20with%20a%20Septum/uncle-septum-1.png",
+      "mair%20website%20final/Lighter%20case/Uncle%20with%20a%20Septum/uncle-septum-2.png",
+      "mair%20website%20final/Lighter%20case/Uncle%20with%20a%20Septum/uncle-septum-3.jpg",
+      "mair%20website%20final/Lighter%20case/Uncle%20with%20a%20Septum/uncle-septum-4.jpg"
     ]
   },
   {
@@ -1278,11 +1130,11 @@ const PRODUCTS = [
     "description": "Handcrafted You Can't Sit With Us by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02285.jpg",
+    "image": "mair%20website%20final/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/cant-sit-with-us-1.jpg",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02285.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02286.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/DSC02287.jpg"
+      "mair%20website%20final/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/cant-sit-with-us-1.jpg",
+      "mair%20website%20final/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/cant-sit-with-us-2.jpg",
+      "mair%20website%20final/Lighter%20case/You%20Can%27t%20Sit%20With%20Us/cant-sit-with-us-3.jpg"
     ]
   },
   {
@@ -1292,13 +1144,12 @@ const PRODUCTS = [
     "description": "Handcrafted It'll Pass by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "1999",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00100.png",
+    "image": "mair%20website%20final/Lighter%20case/It%27ll%20Pass/itll-pass-1.png",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00100.png",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00102.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00263.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/DSC00264.jpg",
-      "Mair%20Website%20ABUBAKAR/Lighter%20case/It%27ll%20Pass/IMG_1365.JPG"
+      "mair%20website%20final/Lighter%20case/It%27ll%20Pass/itll-pass-1.png",
+      "mair%20website%20final/Lighter%20case/It%27ll%20Pass/itll-pass-2.jpg",
+      "mair%20website%20final/Lighter%20case/It%27ll%20Pass/itll-pass-3.jpg",
+      "mair%20website%20final/Lighter%20case/It%27ll%20Pass/itll-pass-4.jpg"
     ]
   },
   {
@@ -1308,13 +1159,11 @@ const PRODUCTS = [
     "description": "Handcrafted Anchored by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "499",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Anchored/Photo%2018-12-24%2C%2011%2028%2051%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Anchored/IMG_0700.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Anchored/Photo%2018-12-24%2C%2011%2028%2051%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Anchored/IMG_0700.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Anchored/IMG_0703.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Anchored/Photo%2018-12-24%2C%2011%2028%2059%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Anchored/IMG_3713.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Anchored/IMG_0700.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Anchored/IMG_0703.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Anchored/IMG_3713.JPG"
     ]
   },
   {
@@ -1324,13 +1173,11 @@ const PRODUCTS = [
     "description": "Handcrafted Blade by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "499",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade/Photo%2018-12-24%2C%2011%2033%2021%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Blade/IMG_0721.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade/Photo%2018-12-24%2C%2011%2033%2021%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade/IMG_0721.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade/IMG_0724.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade/Photo%2018-12-24%2C%2011%2033%2048%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade/IMG_3723.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Blade/IMG_0721.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Blade/IMG_0724.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Blade/IMG_3723.JPG"
     ]
   },
   {
@@ -1340,15 +1187,11 @@ const PRODUCTS = [
     "description": "Handcrafted Blade Witth Chain by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "499",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/Photo%2018-12-24%2C%2011%2031%2025%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_0713.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/Photo%2018-12-24%2C%2011%2031%2025%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_0713.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_0715.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_0717.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/Photo%2018-12-24%2C%2011%2032%2001%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/Photo%2018-12-24%2C%2011%2032%2013%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_3703.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_0713.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_0717.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Blade%20Witth%20Chain/IMG_3703.JPG"
     ]
   },
   {
@@ -1358,15 +1201,11 @@ const PRODUCTS = [
     "description": "Sharp style. A pair of sleek dagger-shaped drop earrings in antique silver — minimalist on the surface, dangerous in its edge. Pairs beautifully with both ethnic and western looks.",
     "price": "499",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/Photo%2018-12-24%2C%2011%2030%2002%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Dagger/IMG_0705.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/Photo%2018-12-24%2C%2011%2030%2002%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/IMG_0705.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/IMG_0707.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/IMG_0712.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/Photo%2018-12-24%2C%2011%2030%2023%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/Photo%2018-12-24%2C%2011%2030%2038%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Dagger/IMG_3708.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Dagger/IMG_0705.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Dagger/IMG_0712.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Dagger/IMG_3708.JPG"
     ]
   },
   {
@@ -1376,12 +1215,10 @@ const PRODUCTS = [
     "description": "Handcrafted Ladybugs by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "599",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Ladybugs/IMG_0621%202.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Ladybugs/IMG_0621%202.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Ladybugs/IMG_0621%202.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Ladybugs/IMG_0622%202.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Ladybugs/IMG_0623%202.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Ladybugs/IMG_0626.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Ladybugs/IMG_0621%202.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Ladybugs/IMG_0623%202.JPG"
     ]
   },
   {
@@ -1391,11 +1228,10 @@ const PRODUCTS = [
     "description": "Handcrafted Leaf by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "499",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leaf/IMG_0633%202.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Leaf/IMG_0635%202.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leaf/IMG_0633%202.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leaf/IMG_0635%202.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leaf/IMG_0638%202.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Leaf/IMG_0635%202.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Leaf/IMG_0638%202.JPG"
     ]
   },
   {
@@ -1405,13 +1241,10 @@ const PRODUCTS = [
     "description": "Handcrafted Leafy by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "499",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leafy/Photo%2018-12-24%2C%2011%2027%2049%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Leaf/IMG_0635%202.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leafy/Photo%2018-12-24%2C%2011%2027%2049%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leafy/IMG_0693.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leafy/IMG_0695.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leafy/Photo%2018-12-24%2C%2011%2028%2002%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Leafy/Photo%2018-12-24%2C%2011%2028%2005%20PM-Photoroom.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Leaf/IMG_0635%202.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Leaf/IMG_0638%202.JPG"
     ]
   },
   {
@@ -1421,15 +1254,11 @@ const PRODUCTS = [
     "description": "Handcrafted Saw by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "499",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/Photo%2018-12-24%2C%2011%2025%2014%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Saw%20/IMG_0686.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/Photo%2018-12-24%2C%2011%2025%2014%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/IMG_0686.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/IMG_0690.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/IMG_0691.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/Photo%2018-12-24%2C%2011%2025%2027%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/Photo%2018-12-24%2C%2011%2027%2003%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Saw%20/IMG_3733.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Saw%20/IMG_0686.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Saw%20/IMG_0691.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Saw%20/IMG_3733.JPG"
     ]
   },
   {
@@ -1439,10 +1268,10 @@ const PRODUCTS = [
     "description": "Handcrafted Tree of life by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Tree%20of%20life/IMG_0615%202.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/Tree%20of%20life/IMG_0615%202.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Tree%20of%20life/IMG_0615%202.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/Tree%20of%20life/IMG_0619%202.JPG"
+      "mair%20website%20final/Metal%20earrings%20/Tree%20of%20life/IMG_0615%202.JPG",
+      "mair%20website%20final/Metal%20earrings%20/Tree%20of%20life/IMG_0619%202.JPG"
     ]
   },
   {
@@ -1452,10 +1281,10 @@ const PRODUCTS = [
     "description": "Handcrafted autumn leaf by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/autumn%20leaf/IMG_0693.JPG",
+    "image": "mair%20website%20final/Metal%20earrings%20/autumn%20leaf/IMG_0693.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/autumn%20leaf/IMG_0693.JPG",
-      "Mair%20Website%20ABUBAKAR/Metal%20earrings%20/autumn%20leaf/IMG_0695.JPG"
+      "mair%20website%20final/Metal%20earrings%20/autumn%20leaf/IMG_0693.JPG",
+      "mair%20website%20final/Metal%20earrings%20/autumn%20leaf/IMG_0695.JPG"
     ]
   },
   {
@@ -1479,19 +1308,12 @@ const PRODUCTS = [
     "description": "Love, open and unguarded. A delicate golden open-heart pendant necklace — perfect for everyday wear or as a heartfelt gift. Simple, beautiful, timeless.",
     "price": "850",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0414.JPG",
+    "image": "mair%20website%20final/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0414.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0414.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0420.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0451.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0465.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_1791.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_1792%202.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_1795.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_1796.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_1797.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_1802.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_1803.JPG"
+      "mair%20website%20final/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0414.JPG",
+      "mair%20website%20final/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0420.JPG",
+      "mair%20website%20final/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0451.JPG",
+      "mair%20website%20final/Necklaces/Golden%20Open%20Heart%20Pendant/IMG_0465.JPG"
     ]
   },
   {
@@ -1501,22 +1323,13 @@ const PRODUCTS = [
     "description": "Handcrafted Silver Open Heart Pendants by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "899",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0315.JPG",
+    "image": "mair%20website%20final/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0315.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0315.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0317.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0321.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0330.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0369.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0373.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1772.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1774.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1775.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1776.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1777.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1779.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1781.JPG",
-      "Mair%20Website%20ABUBAKAR/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_1784.JPG"
+      "mair%20website%20final/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0315.JPG",
+      "mair%20website%20final/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0317.JPG",
+      "mair%20website%20final/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0321.JPG",
+      "mair%20website%20final/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0330.JPG",
+      "mair%20website%20final/Necklaces/Silver%20Open%20Heart%20Pendants/IMG_0369.JPG"
     ]
   },
   {
@@ -1526,16 +1339,12 @@ const PRODUCTS = [
     "description": "Handcrafted Claw Wrap by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "899",
     "size": "Adjustable",
-    "image": "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/Photo%2018-12-24%2C%2011%2017%2035%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Other%20rings/Claw%20Wrap/IMG_0641.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/Photo%2018-12-24%2C%2011%2017%2035%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/IMG_0641.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/IMG_0643.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/IMG_0646.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/IMG_0649.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/Photo%2018-12-24%2C%2011%2017%2048%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/Photo%2018-12-24%2C%2011%2018%2010%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Claw%20Wrap/Photo%2018-12-24%2C%2011%2018%2022%20PM-Photoroom.JPG"
+      "mair%20website%20final/Other%20rings/Claw%20Wrap/IMG_0641.JPG",
+      "mair%20website%20final/Other%20rings/Claw%20Wrap/IMG_0643.JPG",
+      "mair%20website%20final/Other%20rings/Claw%20Wrap/IMG_0646.JPG",
+      "mair%20website%20final/Other%20rings/Claw%20Wrap/IMG_0649.JPG"
     ]
   },
   {
@@ -1545,12 +1354,12 @@ const PRODUCTS = [
     "description": "Handcrafted Fidget Chain by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "599",
     "size": "18, 19, 20, 21",
-    "image": "Mair%20Website%20ABUBAKAR/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2020%2056%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2020%2056%20PM-Photoroom.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2020%2056%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2021%2021%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2021%2032%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2022%2026%20PM-Photoroom.JPG"
+      "mair%20website%20final/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2020%2056%20PM-Photoroom.JPG",
+      "mair%20website%20final/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2021%2021%20PM-Photoroom.JPG",
+      "mair%20website%20final/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2021%2032%20PM-Photoroom.JPG",
+      "mair%20website%20final/Other%20rings/Fidget%20Chain/Photo%2018-12-24%2C%2011%2022%2026%20PM-Photoroom.JPG"
     ]
   },
   {
@@ -1560,12 +1369,10 @@ const PRODUCTS = [
     "description": "Hug it out — always. A sweet, abstract 'hug' motif ring — a perfect reminder to give and receive love freely. A heartfelt gifting option.",
     "price": "250",
     "size": "One size",
-    "image": "Mair%20Website%20ABUBAKAR/Other%20rings/Hug%20/Photo%2018-12-24%2C%2011%2020%2016%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Other%20rings/Hug%20/IMG_0662.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Hug%20/Photo%2018-12-24%2C%2011%2020%2016%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Hug%20/IMG_0662.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Hug%20/IMG_0665.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Hug%20/Photo%2018-12-24%2C%2011%2020%2020%20PM-Photoroom.JPG"
+      "mair%20website%20final/Other%20rings/Hug%20/IMG_0662.JPG",
+      "mair%20website%20final/Other%20rings/Hug%20/IMG_0665.JPG"
     ]
   },
   {
@@ -1575,16 +1382,12 @@ const PRODUCTS = [
     "description": "Sleek serpent energy. A smooth, minimalist snake coil ring — elegant curves, timeless symbolism. Suits both dark and delicate aesthetics.",
     "price": "666",
     "size": "Adjustable",
-    "image": "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/Photo%2018-12-24%2C%2011%2019%2001%20PM-Photoroom.JPG",
+    "image": "mair%20website%20final/Other%20rings/Snake/IMG_0653.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/Photo%2018-12-24%2C%2011%2019%2001%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/IMG_0653.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/IMG_0656.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/IMG_0657.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/IMG_0660.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/Photo%2018-12-24%2C%2011%2019%2010%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/Photo%2018-12-24%2C%2011%2019%2022%20PM-Photoroom.JPG",
-      "Mair%20Website%20ABUBAKAR/Other%20rings/Snake/Photo%2018-12-24%2C%2011%2019%2039%20PM-Photoroom.JPG"
+      "mair%20website%20final/Other%20rings/Snake/IMG_0653.JPG",
+      "mair%20website%20final/Other%20rings/Snake/IMG_0656.JPG",
+      "mair%20website%20final/Other%20rings/Snake/IMG_0657.JPG",
+      "mair%20website%20final/Other%20rings/Snake/IMG_0660.JPG"
     ]
   },
   {
@@ -1595,11 +1398,11 @@ const PRODUCTS = [
     "description": "Handcrafted Basketball Bunny by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7178.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7178.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7178.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7208.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7236.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7178.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7208.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Basketball%20Bunny/IMG_7236.JPG"
     ]
   },
   {
@@ -1610,11 +1413,11 @@ const PRODUCTS = [
     "description": "Handcrafted Big Love all over by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7532.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7532.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7532.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7538.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7539.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7532.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7538.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Big%20Love%20all%20over/IMG_7539.JPG"
     ]
   },
   {
@@ -1625,12 +1428,12 @@ const PRODUCTS = [
     "description": "Handcrafted Blue Thunder by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5970.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5970.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5970.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5974.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5976.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5980.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5970.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5974.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5976.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Blue%20Thunder/IMG_5980.JPG"
     ]
   },
   {
@@ -1641,13 +1444,13 @@ const PRODUCTS = [
     "description": "Handcrafted Crosses by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5764.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5764.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5764.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5771.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5773.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5817.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5822.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5764.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5771.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5773.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5817.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Crosses/IMG_5822.JPG"
     ]
   },
   {
@@ -1658,12 +1461,12 @@ const PRODUCTS = [
     "description": "Handcrafted Demon Slayer by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7282.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7282.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7282.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7292.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7382.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7394.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7282.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7292.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7382.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Demon%20Slayer/IMG_7394.JPG"
     ]
   },
   {
@@ -1674,12 +1477,12 @@ const PRODUCTS = [
     "description": "Handcrafted Dragon Wrap by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5850.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5850.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5850.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5854.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5872.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5874.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5850.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5854.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5872.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Dragon%20Wrap/IMG_5874.JPG"
     ]
   },
   {
@@ -1690,12 +1493,12 @@ const PRODUCTS = [
     "description": "Handcrafted Garfield by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5946.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5946.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5946.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5951.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5959.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5961.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5946.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5951.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5959.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Garfield/IMG_5961.JPG"
     ]
   },
   {
@@ -1706,11 +1509,11 @@ const PRODUCTS = [
     "description": "Handcrafted Ghibli Line art by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8259.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8259.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8259.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8280.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8310.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8259.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8280.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Ghibli%20Line%20art/IMG_8310.JPG"
     ]
   },
   {
@@ -1721,11 +1524,11 @@ const PRODUCTS = [
     "description": "Handcrafted Kuromi by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7567.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7567.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7567.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7574.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7579.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7567.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7574.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Kuromi/IMG_7579.JPG"
     ]
   },
   {
@@ -1736,11 +1539,11 @@ const PRODUCTS = [
     "description": "Handcrafted Mujhse Pehli Si by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%203.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%203.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%203.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%204.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%206.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%203.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%204.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Mujhse%20Pehli%20Si%20/FullSizeRender%206.JPG"
     ]
   },
   {
@@ -1751,13 +1554,13 @@ const PRODUCTS = [
     "description": "Handcrafted Nigaah-e-ulfat pant by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8919.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8919.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8919.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8928.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8939.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8977.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8983.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8919.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8928.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8939.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8977.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Nigaah-e-ulfat%20pant/IMG_8983.JPG"
     ]
   },
   {
@@ -1768,13 +1571,13 @@ const PRODUCTS = [
     "description": "Handcrafted Pink Thunder by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5916.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5916.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5916.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5917.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5923.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5927.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5932.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5916.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5917.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5923.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5927.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pink%20Thunder/IMG_5932.JPG"
     ]
   },
   {
@@ -1785,13 +1588,13 @@ const PRODUCTS = [
     "description": "Handcrafted Pulp FictionXSalt by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5882.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5882.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5882.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5887.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5895.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5900.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5901.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5882.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5887.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5895.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5900.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Pulp%20FictionXSalt/IMG_5901.JPG"
     ]
   },
   {
@@ -1802,11 +1605,11 @@ const PRODUCTS = [
     "description": "Handcrafted Smileys by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5933.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5933.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5933.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5938.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5939.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5933.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5938.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5939.JPG"
     ]
   },
   {
@@ -1817,11 +1620,11 @@ const PRODUCTS = [
     "description": "Handcrafted Spikey Loves by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7748.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7748.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7748.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7769.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7797.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7748.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7769.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spikey%20Loves/IMG_7797.JPG"
     ]
   },
   {
@@ -1832,11 +1635,11 @@ const PRODUCTS = [
     "description": "Handcrafted Spongebob by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7256.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7256.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7256.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7271.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7280.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7256.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7271.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Spongebob/IMG_7280.JPG"
     ]
   },
   {
@@ -1847,14 +1650,14 @@ const PRODUCTS = [
     "description": "Handcrafted baareeki pant by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9003.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_8758.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9003.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9010.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9012.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9054.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_8758.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_8997.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_8758.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_8997.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9003.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9010.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9012.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/baareeki%20pant/IMG_9054.JPG"
     ]
   },
   {
@@ -1865,11 +1668,11 @@ const PRODUCTS = [
     "description": "Handcrafted gothic anime lady by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7313.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7313.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7313.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7317.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7322.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7313.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7317.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/gothic%20anime%20lady/IMG_7322.JPG"
     ]
   },
   {
@@ -1880,12 +1683,12 @@ const PRODUCTS = [
     "description": "Handcrafted Eyes ink patch by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8044.JPG",
+    "image": "mair%20website%20final/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8044.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8044.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8112.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8304.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8330.JPG"
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8044.JPG",
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8112.JPG",
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8304.JPG",
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Eyes%20ink%20patch/IMG_8330.JPG"
     ]
   },
   {
@@ -1896,12 +1699,12 @@ const PRODUCTS = [
     "description": "Handcrafted Portraits ink patch by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8081.JPG",
+    "image": "mair%20website%20final/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8081.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8081.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8121.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8373.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8384.JPG"
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8081.JPG",
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8121.JPG",
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8373.JPG",
+      "mair%20website%20final/mair%20clothes/CROP%20TOP/Portraits%20ink%20patch/IMG_8384.JPG"
     ]
   },
   {
@@ -1911,13 +1714,13 @@ const PRODUCTS = [
     "description": "Handcrafted Jean Jacket by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/Jean%20Jacket/IMG_7435.JPG",
+    "image": "mair%20website%20final/mair%20clothes/Jean%20Jacket/IMG_7435.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/Jean%20Jacket/IMG_7435.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/Jean%20Jacket/IMG_7462.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/Jean%20Jacket/IMG_7471.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/Jean%20Jacket/IMG_7510.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/Jean%20Jacket/IMG_7520.JPG"
+      "mair%20website%20final/mair%20clothes/Jean%20Jacket/IMG_7435.JPG",
+      "mair%20website%20final/mair%20clothes/Jean%20Jacket/IMG_7462.JPG",
+      "mair%20website%20final/mair%20clothes/Jean%20Jacket/IMG_7471.JPG",
+      "mair%20website%20final/mair%20clothes/Jean%20Jacket/IMG_7510.JPG",
+      "mair%20website%20final/mair%20clothes/Jean%20Jacket/IMG_7520.JPG"
     ]
   },
   {
@@ -1928,11 +1731,11 @@ const PRODUCTS = [
     "description": "Handcrafted Apocolypse CAS by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9474.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9474.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9474.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9483.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9491.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9474.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9483.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Apocolypse%20CAS/IMG_9491.JPG"
     ]
   },
   {
@@ -1943,13 +1746,13 @@ const PRODUCTS = [
     "description": "Handcrafted Azaab by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Azaab/IMG_9104.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Azaab/IMG_9104.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Azaab/IMG_9104.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Azaab/IMG_9111.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Azaab/IMG_9142.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Azaab/IMG_9154.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Azaab/IMG_9162.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Azaab/IMG_9104.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Azaab/IMG_9111.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Azaab/IMG_9142.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Azaab/IMG_9154.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Azaab/IMG_9162.JPG"
     ]
   },
   {
@@ -1960,10 +1763,10 @@ const PRODUCTS = [
     "description": "Handcrafted BTS portrait by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/BTS%20portrait/IMG_6077.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/BTS%20portrait/IMG_6077.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/BTS%20portrait/IMG_6077.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/BTS%20portrait/IMG_6082.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/BTS%20portrait/IMG_6077.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/BTS%20portrait/IMG_6082.JPG"
     ]
   },
   {
@@ -1974,13 +1777,13 @@ const PRODUCTS = [
     "description": "Handcrafted DilVil by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/DilVil/IMG_9205.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/DilVil/IMG_9205.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/DilVil/IMG_9205.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/DilVil/IMG_9206.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/DilVil/IMG_9215.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/DilVil/IMG_9225.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/DilVil/IMG_9231.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/DilVil/IMG_9205.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/DilVil/IMG_9206.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/DilVil/IMG_9215.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/DilVil/IMG_9225.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/DilVil/IMG_9231.JPG"
     ]
   },
   {
@@ -1991,14 +1794,14 @@ const PRODUCTS = [
     "description": "Handcrafted Dilkash by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Dilkash/IMG_8884.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Dilkash/last%20photo.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Dilkash/IMG_8884.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Dilkash/last%20photo.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Dilkash/IMG_8885.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Dilkash/IMG_8899.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Dilkash/IMG_8904.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Dilkash/IMG_8914.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Dilkash/last%20photo.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Dilkash/IMG_8884.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Dilkash/IMG_8885.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Dilkash/IMG_8899.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Dilkash/IMG_8904.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Dilkash/IMG_8914.JPG"
     ]
   },
   {
@@ -2009,11 +1812,11 @@ const PRODUCTS = [
     "description": "Handcrafted EMINEM by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/EMINEM/IMG_8932.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/EMINEM/IMG_8932.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/EMINEM/IMG_8932.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/EMINEM/IMG_8939.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/EMINEM/IMG_8950.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/EMINEM/IMG_8932.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/EMINEM/IMG_8939.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/EMINEM/IMG_8950.JPG"
     ]
   },
   {
@@ -2024,10 +1827,10 @@ const PRODUCTS = [
     "description": "Handcrafted Fiery Eyes by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fiery%20Eyes/IMG_6029.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Fiery%20Eyes/IMG_6029.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fiery%20Eyes/IMG_6029.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fiery%20Eyes/IMG_6031.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Fiery%20Eyes/IMG_6029.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Fiery%20Eyes/IMG_6031.JPG"
     ]
   },
   {
@@ -2038,12 +1841,12 @@ const PRODUCTS = [
     "description": "Handcrafted Fight Club X American Pyscho by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8688.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8688.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8688.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8708.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8714.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8724.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8688.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8708.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8714.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Fight%20Club%20X%20American%20Pyscho/IMG_8724.JPG"
     ]
   },
   {
@@ -2054,13 +1857,13 @@ const PRODUCTS = [
     "description": "Handcrafted Graveyard of flowers by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9358.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9358.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9358.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9365.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9374.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9391.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9395.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9358.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9365.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9374.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9391.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Graveyard%20of%20flowers/IMG_9395.JPG"
     ]
   },
   {
@@ -2071,10 +1874,10 @@ const PRODUCTS = [
     "description": "Handcrafted Headless greek by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Headless%20greek/IMG_5858.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Headless%20greek/IMG_5858.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Headless%20greek/IMG_5858.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Headless%20greek/IMG_5859.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Headless%20greek/IMG_5858.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Headless%20greek/IMG_5859.JPG"
     ]
   },
   {
@@ -2085,14 +1888,14 @@ const PRODUCTS = [
     "description": "Handcrafted Hello Spidey Kitty by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5785.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5785.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5785.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5787.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5788.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5795.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5798.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5806.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5785.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5787.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5788.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5795.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5798.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Hello%20Spidey%20Kitty/IMG_5806.JPG"
     ]
   },
   {
@@ -2103,11 +1906,11 @@ const PRODUCTS = [
     "description": "Handcrafted I dream you love me again by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8505.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8505.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8505.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8522.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8541.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8505.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8522.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/I%20dream%20you%20love%20me%20again/IMG_8541.JPG"
     ]
   },
   {
@@ -2118,11 +1921,11 @@ const PRODUCTS = [
     "description": "Handcrafted Jaan-e-ghazal by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9446.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9446.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9446.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9454.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9469.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9446.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9454.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Jaan-e-ghazal/IMG_9469.JPG"
     ]
   },
   {
@@ -2133,11 +1936,11 @@ const PRODUCTS = [
     "description": "Handcrafted Lover TS by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Lover%20TS/IMG_8337.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Lover%20TS/IMG_8337.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Lover%20TS/IMG_8337.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Lover%20TS/IMG_8347.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Lover%20TS/IMG_8358.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Lover%20TS/IMG_8337.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Lover%20TS/IMG_8347.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Lover%20TS/IMG_8358.JPG"
     ]
   },
   {
@@ -2148,12 +1951,12 @@ const PRODUCTS = [
     "description": "Handcrafted Medusa Head by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8613.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8613.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8613.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8619.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8636.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8654.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8613.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8619.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8636.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Medusa%20Head/IMG_8654.JPG"
     ]
   },
   {
@@ -2164,9 +1967,9 @@ const PRODUCTS = [
     "description": "Handcrafted Mohabbat by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Mohabbat/IMG_9260.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Mohabbat/IMG_9260.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Mohabbat/IMG_9260.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Mohabbat/IMG_9260.JPG"
     ]
   },
   {
@@ -2177,13 +1980,13 @@ const PRODUCTS = [
     "description": "Handcrafted Musalsal intezaar by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9512.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9512.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9512.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9522.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9523.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9527.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9528.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9512.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9522.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9523.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9527.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Musalsal%20intezaar/IMG_9528.JPG"
     ]
   },
   {
@@ -2194,12 +1997,12 @@ const PRODUCTS = [
     "description": "Handcrafted Nusrat by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Nusrat/IMG_9413.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Nusrat/IMG_9413.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Nusrat/IMG_9413.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Nusrat/IMG_9423.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Nusrat/IMG_9431.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Nusrat/IMG_9435.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Nusrat/IMG_9413.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Nusrat/IMG_9423.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Nusrat/IMG_9431.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Nusrat/IMG_9435.JPG"
     ]
   },
   {
@@ -2210,12 +2013,12 @@ const PRODUCTS = [
     "description": "Handcrafted Pul Fiction X Salt by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5885.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5885.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5885.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5886.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5888.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5899.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5885.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5886.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5888.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Pul%20Fiction%20X%20Salt/IMG_5899.JPG"
     ]
   },
   {
@@ -2226,11 +2029,11 @@ const PRODUCTS = [
     "description": "Handcrafted Red Eyes Only by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8893.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8893.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8893.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8900.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8916.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8893.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8900.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Red%20Eyes%20Only/IMG_8916.JPG"
     ]
   },
   {
@@ -2241,11 +2044,11 @@ const PRODUCTS = [
     "description": "Handcrafted Reputation TS by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8786.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8786.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8786.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8796.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8855.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8786.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8796.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Reputation%20TS/IMG_8855.JPG"
     ]
   },
   {
@@ -2256,13 +2059,13 @@ const PRODUCTS = [
     "description": "Handcrafted Snakey by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Snakey/IMG_9271.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Snakey/IMG_9271.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Snakey/IMG_9271.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Snakey/IMG_9280.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Snakey/IMG_9303.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Snakey/IMG_9317.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Snakey/IMG_9331.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Snakey/IMG_9271.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Snakey/IMG_9280.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Snakey/IMG_9303.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Snakey/IMG_9317.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Snakey/IMG_9331.JPG"
     ]
   },
   {
@@ -2273,11 +2076,11 @@ const PRODUCTS = [
     "description": "Handcrafted Trippy mushroom by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8478.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8478.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8478.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8480.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8493.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8478.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8480.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/Trippy%20mushroom/IMG_8493.JPG"
     ]
   },
   {
@@ -2288,11 +2091,11 @@ const PRODUCTS = [
     "description": "Handcrafted baareeki top by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/baareeki%20top/IMG_8761.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/baareeki%20top/IMG_8761.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/baareeki%20top/IMG_8761.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/baareeki%20top/IMG_8988.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/baareeki%20top/IMG_8992.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/baareeki%20top/IMG_8761.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/baareeki%20top/IMG_8988.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/baareeki%20top/IMG_8992.JPG"
     ]
   },
   {
@@ -2303,12 +2106,12 @@ const PRODUCTS = [
     "description": "Handcrafted faces all over by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8588.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8588.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8588.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8592.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8597.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8601.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8588.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8592.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8597.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/faces%20all%20over/IMG_8601.JPG"
     ]
   },
   {
@@ -2319,11 +2122,11 @@ const PRODUCTS = [
     "description": "Handcrafted if a man talks shit then i owe him nothing by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6068.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6068.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6068.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6069.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6073.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6068.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6069.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/if%20a%20man%20talks%20shit%20then%20i%20owe%20him%20nothing/IMG_6073.JPG"
     ]
   },
   {
@@ -2334,12 +2137,12 @@ const PRODUCTS = [
     "description": "Handcrafted mair. by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/mair./IMG_6083.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/mair./IMG_6083.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/mair./IMG_6083.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/mair./IMG_6085.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/mair./IMG_6088.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/mair./IMG_6090.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/mair./IMG_6083.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/mair./IMG_6085.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/mair./IMG_6088.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/mair./IMG_6090.JPG"
     ]
   },
   {
@@ -2350,10 +2153,10 @@ const PRODUCTS = [
     "description": "Don't look directly at it — or do. A stunning sculpted Medusa lighter case with serpent hair flowing in all directions. For mythology lovers and those who aren't afraid to be mesmerising.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/medusa/IMG_6097.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/medusa/IMG_6097.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/medusa/IMG_6097.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/medusa/IMG_6098.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/medusa/IMG_6097.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/medusa/IMG_6098.JPG"
     ]
   },
   {
@@ -2364,11 +2167,11 @@ const PRODUCTS = [
     "description": "Handcrafted people in line by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/people%20in%20line/IMG_5982.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/people%20in%20line/IMG_5982.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/people%20in%20line/IMG_5982.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/people%20in%20line/IMG_5983.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/people%20in%20line/IMG_5991.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/people%20in%20line/IMG_5982.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/people%20in%20line/IMG_5983.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/people%20in%20line/IMG_5991.JPG"
     ]
   },
   {
@@ -2379,10 +2182,10 @@ const PRODUCTS = [
     "description": "Handcrafted shirtless gojo by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/shirtless%20gojo/IMG_6042.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/shirtless%20gojo/IMG_6042.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/shirtless%20gojo/IMG_6042.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/shirtless%20gojo/IMG_6044.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/shirtless%20gojo/IMG_6042.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/shirtless%20gojo/IMG_6044.JPG"
     ]
   },
   {
@@ -2393,11 +2196,11 @@ const PRODUCTS = [
     "description": "Handcrafted skeletal spine wings by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6033.JPG",
+    "image": "mair%20website%20final/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6033.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6033.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6034.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6037.JPG"
+      "mair%20website%20final/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6033.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6034.JPG",
+      "mair%20website%20final/mair%20clothes/SHIRTS/skeletal%20spine%20wings/IMG_6037.JPG"
     ]
   },
   {
@@ -2408,11 +2211,11 @@ const PRODUCTS = [
     "description": "Handcrafted smileys by Mair — a one-of-a-kind artisan piece for those who dare to be different.",
     "price": "",
     "size": "",
-    "image": "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/smileys/IMG_8414.JPG",
+    "image": "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5933.JPG",
     "gallery": [
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/smileys/IMG_8414.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/smileys/IMG_8430.JPG",
-      "Mair%20Website%20ABUBAKAR/mair%20clothes/SHIRTS/smileys/IMG_8434.JPG"
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5933.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5938.JPG",
+      "mair%20website%20final/mair%20clothes/BOTTOMWEAR/Smileys/IMG_5939.JPG"
     ]
   }
 ];
