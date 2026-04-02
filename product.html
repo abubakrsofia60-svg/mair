@@ -173,11 +173,11 @@
             <a href="shop.html" class="text-gray-400 hover-fade mb-6 md:mb-8 inline-block text-sm md:text-base">← Back
                 to Shop</a>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-start">
-                <!-- Main image -->
                 <div>
                     <div
-                        class="image-placeholder aspect-square rounded-sm overflow-hidden shadow-2xl hover-scale grunge-overlay">
-                        <img id="product-image" src="" alt="Product" class="w-full h-full object-cover">
+                        class="image-placeholder overflow-hidden shadow-2xl hover-scale grunge-overlay"
+                        style="aspect-ratio:3/4">
+                        <img id="product-image" src="" alt="Product" class="w-full h-full object-cover" style="object-position:center">
                     </div>
                     <!-- Gallery thumbnails -->
                     <div id="product-gallery" class="hidden mt-3 grid grid-cols-4 gap-2"></div>
@@ -194,7 +194,7 @@
                         <p id="product-price" class="text-2xl md:text-3xl" style="font-family:'Cormorant Garamond',serif;font-weight:600;color:var(--dusty-rose);"></p>
                         <p id="product-size" class="text-gray-400 text-sm uppercase tracking-wider"></p>
                     </div>
-                    <div class="space-y-4">
+                    <div class="space-y-4" id="product-actions">
                         <button id="add-to-cart-btn" onclick="handleAddToCart()"
                             class="w-full font-label min-h-[44px] flex items-center justify-center"
                             style="background:var(--black);color:var(--cream);border:2px solid rgba(245,240,235,0.3);font-size:9px;letter-spacing:0.25em;padding:14px;">
@@ -410,7 +410,27 @@
             }
         }
 
-        loadProduct();
+        // Commission-only products — no cart, custom CTA
+        const COMMISSION_IDS = new Set([
+            'clothing-crop-top-eyes-ink-patch',
+            'clothing-crop-top-portraits-ink-patch',
+            'jean-jacket' // add Firestore ID here when known
+        ]);
+
+        loadProduct().then(() => {
+            if (currentProduct && COMMISSION_IDS.has(currentProduct.id)) {
+                const cartBtn = document.getElementById('add-to-cart-btn');
+                if (cartBtn) {
+                    const cta = document.createElement('a');
+                    cta.href = 'contact.html';
+                    cta.textContent = 'Get Yours Custom Now';
+                    cta.className = cartBtn.className;
+                    cta.style.cssText = cartBtn.style.cssText.replace('rgba(245,240,235,0.3)', 'rgba(196,147,138,0.5)') + ';color:var(--blush);text-decoration:none;';
+                    cartBtn.replaceWith(cta);
+                }
+            }
+        });
+
 
 
         // Switch main image on thumbnail click

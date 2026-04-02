@@ -338,6 +338,13 @@
         // ─── Full finger ring categories (grouped together) ────────────────────
         const FULL_FINGER_CATS = new Set(['full-finger-flame', 'full-finger-med', 'full-finger-small']);
 
+        // Commission-only products — no cart, custom CTA
+        const COMMISSION_IDS = new Set([
+          'clothing-crop-top-eyes-ink-patch',
+          'clothing-crop-top-portraits-ink-patch',
+          'jean-jacket' // add Firestore ID here when known
+        ]);
+
         // ─── Build product card HTML ──────────────────────────────────────────────
         function buildProductCard(product) {
             const imgSrc = product.image || '';
@@ -350,11 +357,12 @@
             return `
             <div class="product-card group space-y-3" data-category="${cat}">
                 <a href="product.html?id=${encodedId}" class="block">
-                    <div class="image-placeholder aspect-square overflow-hidden mb-3 grunge-overlay cursor-pointer">
-                        <img 
-                            src="${imgSrc}" 
-                            alt="${name}" 
+                    <div class="image-placeholder overflow-hidden mb-3 grunge-overlay cursor-pointer" style="aspect-ratio:3/4">
+                        <img
+                            src="${imgSrc}"
+                            alt="${name}"
                             class="w-full h-full object-cover"
+                            style="object-position:center"
                             loading="lazy"
                             onerror="this.parentElement.style.background='var(--charcoal)'"
                         >
@@ -362,13 +370,10 @@
                     <h3 class="heading-serif text-sm md:text-base mb-1 leading-tight">${name}</h3>
                     <p class="text-xs mb-2" style="color:var(--dusty-rose);font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;">${price}</p>
                 </a>
-                <button 
-                    onclick="addToCart('${id}')" 
-                    class="w-full font-label min-h-[38px] flex items-center justify-center"
-                    style="background:var(--black);color:var(--cream);border:2px solid rgba(245,240,235,0.3);font-size:9px;letter-spacing:0.25em;padding:10px;"
-                >
-                    Add to Cart
-                </button>
+                ${COMMISSION_IDS.has(id)
+                  ? `<a href="contact.html" class="w-full font-label min-h-[38px] flex items-center justify-center" style="background:var(--black);color:var(--blush);border:2px solid rgba(196,147,138,0.4);font-size:9px;letter-spacing:0.25em;padding:10px;text-decoration:none;">Get Yours Custom Now</a>`
+                  : `<button onclick="addToCart('${id}')" class="w-full font-label min-h-[38px] flex items-center justify-center" style="background:var(--black);color:var(--cream);border:2px solid rgba(245,240,235,0.3);font-size:9px;letter-spacing:0.25em;padding:10px;">Add to Cart</button>`
+                }
             </div>`;
         }
 
