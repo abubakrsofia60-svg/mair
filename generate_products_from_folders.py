@@ -26,7 +26,7 @@ from urllib.parse import quote
 
 # ─── Configuration ────────────────────────────────────────────────────────────
 
-BASE_DIR = os.path.join(os.path.dirname(__file__), "Mair Website ABUBAKAR")
+BASE_DIR = os.path.join(os.path.dirname(__file__), "mair website final")
 OUTPUT_FILE = os.path.join(os.path.dirname(__file__), "products_clustered.js")
 IMAGE_EXTS = {'.jpg', '.jpeg', '.png', '.gif', '.webp', '.heic', '.heif'}
 
