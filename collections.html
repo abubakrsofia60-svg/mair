@@ -170,7 +170,7 @@
 <section class="countdown-section">
   <p class="countdown-label">Next drop in</p>
   <div class="countdown">
-    <div class="countdown-unit"><span class="countdown-num" id="cd-d">07</span><span class="countdown-lbl">Days</span></div>
+    <div class="countdown-unit"><span class="countdown-num" id="cd-d">30</span><span class="countdown-lbl">Days</span></div>
     <span class="countdown-sep">:</span>
     <div class="countdown-unit"><span class="countdown-num" id="cd-h">00</span><span class="countdown-lbl">Hours</span></div>
     <span class="countdown-sep">:</span>
@@ -209,7 +209,6 @@
     <div class="archive-card">
       <img src="Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Artistic%20Goddess/IMG_0063.JPG" alt="Artistic Goddess" loading="lazy" onerror="this.style.display='none'">
       <div class="archive-overlay">
-        <span class="sold-tag">Sold Out</span>
         <div class="archive-card-title">Artistic Goddess</div>
         <div class="archive-card-cat">Full Finger Ring</div>
       </div>
@@ -217,7 +216,6 @@
     <div class="archive-card">
       <img src="Mair%20Website%20ABUBAKAR/Lighter%20case/Batman/DSC00073.png" alt="Batman" loading="lazy" onerror="this.style.display='none'">
       <div class="archive-overlay">
-        <span class="sold-tag">Sold Out</span>
         <div class="archive-card-title">Batman</div>
         <div class="archive-card-cat">Lighter Case</div>
       </div>
@@ -225,7 +223,6 @@
     <div class="archive-card">
       <img src="Mair%20Website%20ABUBAKAR/Leather%20bands/Armoured%20Leather%20Band/Photo%2018-12-24%2C%2011%2057%2018%20PM-Photoroom.JPG" alt="Armoured Leather Band" loading="lazy" onerror="this.style.display='none'">
       <div class="archive-overlay">
-        <span class="sold-tag">Sold Out</span>
         <div class="archive-card-title">Armoured Leather Band</div>
         <div class="archive-card-cat">Leather Band</div>
       </div>
@@ -233,7 +230,6 @@
     <div class="archive-card">
       <img src="Mair%20Website%20ABUBAKAR/Full%20finger%20flame/Demonic%20Beast/IMG_9939.JPG" alt="Demonic Beast" loading="lazy" onerror="this.style.display='none'">
       <div class="archive-overlay">
-        <span class="sold-tag">Sold Out</span>
         <div class="archive-card-title">Demonic Beast</div>
         <div class="archive-card-cat">Full Finger Ring</div>
       </div>
@@ -285,10 +281,10 @@
   window._clDb=firebase.app('cl').firestore();
 })();
 
-// COUNTDOWN — target 7 days from first visit (stored in sessionStorage)
+// COUNTDOWN — target 30 days from first visit (stored in sessionStorage)
 (function(){
   let target=sessionStorage.getItem('mairDropTarget');
-  if(!target){target=Date.now()+7*24*60*60*1000;sessionStorage.setItem('mairDropTarget',target);}
+  if(!target){target=Date.now()+30*24*60*60*1000;sessionStorage.setItem('mairDropTarget',target);}
   target=Number(target);
   const d=document.getElementById('cd-d'),h=document.getElementById('cd-h'),m=document.getElementById('cd-m'),s=document.getElementById('cd-s');
   function pad(n){return String(Math.max(0,n)).padStart(2,'0');}

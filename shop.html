@@ -347,9 +347,16 @@
         ]);
 
         // ─── Build product card HTML ──────────────────────────────────────────────
+        const HIDDEN_PRODUCT_TERMS = ['new folder with items', 'leafy'];
+
+        function shouldHideProduct(product) {
+            const haystack = `${product?.title || ''} ${product?.name || ''} ${product?.id || ''}`.toLowerCase();
+            return HIDDEN_PRODUCT_TERMS.some(term => haystack.includes(term));
+        }
+
         function buildProductCard(product) {
             const imgSrc = product.image || '';
-            const price = product.price ? `₹${Number(product.price).toLocaleString('en-IN')}` : 'Contact for price';
+            const price = product.price ? `₹${Number(product.price).toLocaleString('en-IN')}` : 'Price list available';
             const name = product.title || 'Mair Piece';
             const id = product.id;
             const cat = product.category || '';
@@ -399,6 +406,8 @@ const grid = document.getElementById('product-grid');
             } else {
                 filtered = allProducts.filter(p => p.category === filter);
             }
+
+            filtered = filtered.filter(p => !shouldHideProduct(p));
 
             if (filtered.length === 0) {
                 grid.innerHTML = '';
