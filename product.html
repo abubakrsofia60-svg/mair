@@ -339,7 +339,21 @@
         const productId = urlParams.get('id');
         let currentProduct = null;
 
-        // Load product — static catalog first, Firestore adminProducts fallback
+        function applySoldOutState() {
+            const cartBtn = document.getElementById('add-to-cart-btn');
+            if (!cartBtn || !currentProduct) return;
+            const unavailable = currentProduct.soldOut || currentProduct.shoppable === false;
+            if (unavailable) {
+                cartBtn.disabled = true;
+                cartBtn.textContent = 'Sold Out';
+                cartBtn.style.background = 'var(--charcoal)';
+                cartBtn.style.color = 'var(--mauve)';
+                cartBtn.style.borderColor = 'rgba(196,147,138,0.25)';
+                cartBtn.style.cursor = 'not-allowed';
+            }
+        }
+
+        // Load product — static catalog first, then apply Firestore overrides if present
         async function loadProduct() {
             if (!productId) { window.location.href = 'shop.html'; return; }
 
@@ -348,13 +362,26 @@
                 currentProduct = PRODUCTS.find(p => p.id === productId) || null;
             }
 
-            // Fallback: load from Firestore adminProducts
-            if (!currentProduct && window._pdDb) {
+            // Apply Firestore override if present (for static edits/deletes/sold-out), or fallback for admin-only items
+            if (window._pdDb) {
                 try {
                     const doc = await window._pdDb.collection('adminProducts').doc(productId).get();
                     if (doc.exists) {
                         const d = doc.data();
-                        currentProduct = { id: doc.id, title: d.name, name: d.name, price: String(d.price||''), image: d.image||'', images: d.images||[], category: d.category||'', description: d.description||'', shoppable: d.shoppable };
+                        if (d._deletedStatic || d.shoppable === false) { window.location.href = 'shop.html'; return; }
+                        const override = {
+                            id: doc.id,
+                            title: d.name || currentProduct?.title || currentProduct?.name || 'Mair Piece',
+                            name: d.name || currentProduct?.name || currentProduct?.title || 'Mair Piece',
+                            price: String(d.price ?? currentProduct?.price ?? ''),
+                            image: d.image || currentProduct?.image || '',
+                            images: d.images || currentProduct?.images || [],
+                            category: d.category || currentProduct?.category || '',
+                            description: d.description || currentProduct?.description || '',
+                            shoppable: d.shoppable !== false,
+                            soldOut: !!d.soldOut
+                        };
+                        currentProduct = currentProduct ? { ...currentProduct, ...override } : override;
                     }
                 } catch(e) { console.warn('Firestore lookup failed:', e); }
             }
@@ -429,6 +456,7 @@
         ]);
 
         loadProduct().then(() => {
+            applySoldOutState();
             // Commission CTA override
             if (currentProduct && COMMISSION_IDS.has(currentProduct.id)) {
                 const cartBtn = document.getElementById('add-to-cart-btn');
@@ -471,6 +499,7 @@
         // Expose add-to-cart handler globally for the button
         window.handleAddToCart = function () {
             if (currentProduct) {
+                if (currentProduct.soldOut || currentProduct.shoppable === false) return;
                 addToCartProduct(currentProduct);
             }
         };

@@ -119,6 +119,10 @@ function addToCart(productId) {
 // Add to cart by product object — works with any schema
 function addToCartProduct(product) {
     if (!product) return;
+    if (product.soldOut || product.shoppable === false) {
+        window.alert('This item is currently sold out.');
+        return;
+    }
     // Normalise: support both .name and .title
     const item = {
         id: product.id,
