@@ -361,6 +361,7 @@
             const id = product.id;
             const cat = product.category || '';
             const encodedId = encodeURIComponent(id);
+            const isSoldOut = !!product.soldOut;
 
             return `
             <div class="product-card group space-y-3" data-category="${cat}">
@@ -374,11 +375,14 @@
                             loading="lazy"
                             onerror="this.parentElement.style.background='var(--charcoal)'"
                         >
+                        ${isSoldOut ? `<span style="position:absolute;top:8px;left:8px;background:rgba(23,20,20,.9);border:1px solid rgba(245,240,235,.45);color:var(--cream);padding:4px 8px;font-size:9px;letter-spacing:.15em;text-transform:uppercase;z-index:2;">Sold Out</span>` : ''}
                     </div>
                     <h3 class="heading-serif text-sm md:text-base mb-1 leading-tight">${name}</h3>
                     <p class="text-xs mb-2" style="color:var(--dusty-rose);font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;">${price}</p>
                 </a>
-                ${COMMISSION_IDS.has(id)
+                ${isSoldOut
+                  ? `<button class="w-full font-label min-h-[38px] flex items-center justify-center" style="background:var(--charcoal);color:var(--mauve);border:2px solid rgba(196,147,138,0.25);font-size:9px;letter-spacing:0.25em;padding:10px;cursor:not-allowed;" disabled>Sold Out</button>`
+                  : COMMISSION_IDS.has(id)
                   ? `<a href="contact.html" class="w-full font-label min-h-[38px] flex items-center justify-center" style="background:var(--black);color:var(--blush);border:2px solid rgba(196,147,138,0.4);font-size:9px;letter-spacing:0.25em;padding:10px;text-decoration:none;">Get Yours Custom Now</a>`
                   : `<button onclick="addToCart('${id}')" class="w-full font-label min-h-[38px] flex items-center justify-center" style="background:var(--black);color:var(--cream);border:2px solid rgba(245,240,235,0.3);font-size:9px;letter-spacing:0.25em;padding:10px;">Add to Cart</button>`
                 }
@@ -465,10 +469,8 @@ const grid = document.getElementById('product-grid');
         document.addEventListener('DOMContentLoaded', async () => {
             // Load admin-created products from Firestore and prepend to static list
             try {
-                const snap = await window._shopDb.collection('adminProducts')
-                    .where('shoppable', '==', true)
-                    .get();
-                const adminItems = snap.docs.map(d => {
+                const snap = await window._shopDb.collection('adminProducts').get();
+                const allAdminItems = snap.docs.map(d => {
                     const p = d.data();
                     return {
                         id:          d.id,
@@ -478,18 +480,21 @@ const grid = document.getElementById('product-grid');
                         image:       p.image || '',
                         category:    p.category || 'other',
                         description: p.description || '',
-                        shoppable:   true,
+                        shoppable:   p.shoppable !== false,
+                        soldOut:     !!p.soldOut,
+                        _deletedStatic: !!p._deletedStatic,
                         _source:     'admin'
                     };
                 });
-                if (adminItems.length) {
+                if (allAdminItems.length) {
                     // Build a set of IDs that admin has overridden
-                    const overriddenIds = new Set(adminItems.map(p => p.id));
+                    const overriddenIds = new Set(allAdminItems.map(p => p.id));
                     // Remove static products whose ID has an admin override
                     if (typeof PRODUCTS !== 'undefined') {
                         for (let i = PRODUCTS.length - 1; i >= 0; i--) {
                             if (overriddenIds.has(PRODUCTS[i].id)) PRODUCTS.splice(i, 1);
                         }
+                        const adminItems = allAdminItems.filter(p => p.shoppable && !p._deletedStatic);
                         // Prepend admin products (overrides first, then remaining static)
                         PRODUCTS.unshift(...adminItems);
                     }

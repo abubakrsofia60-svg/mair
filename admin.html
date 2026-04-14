@@ -377,6 +377,13 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
         <span style="font-size:12px;color:var(--mauve)" id="shop-lbl">Visible in shop</span>
       </div>
     </div>
+    <div class="ff ff-full">
+      <label>Stock Status</label>
+      <div class="toggle-row">
+        <label class="toggle"><input type="checkbox" id="pm-sold"/><span class="sli"></span></label>
+        <span style="font-size:12px;color:var(--mauve)" id="sold-lbl">In stock</span>
+      </div>
+    </div>
   </div>
   <div class="fac">
     <button class="btn-cancel" onclick="closePM()">Cancel</button>
@@ -450,10 +457,16 @@ async function loadAdminProds(){
 
 function renderProds(){
   const body=document.getElementById('prod-body');
+  const overriddenIds = new Set(
+    adminProds
+      .filter(p => p._overridesStatic || p._deletedStatic)
+      .map(p => p.id)
+  );
+  const visibleStaticProds = staticProds.filter(p => !overriddenIds.has(p.id));
   let data=[];
   if(listingTab==='admin') data=adminProds;
-  else if(listingTab==='catalog') data=staticProds;
-  else data=[...adminProds,...staticProds];
+  else if(listingTab==='catalog') data=visibleStaticProds;
+  else data=[...adminProds,...visibleStaticProds];
   if(categoryFilter&&categoryFilter!=='all') data=data.filter(p=>p.category===categoryFilter);
   if(!data.length){body.innerHTML=`<div class="empty"><p>No listings found.</p></div>`;return;}
   body.innerHTML=`<div class="pg">${data.map(p=>{
@@ -465,12 +478,12 @@ function renderProds(){
       ${img?`<img class="pc-img" src="${esc(img)}" alt="${esc(name)}" onerror="this.style.display='none'" loading="lazy"/>`:`<div class="pc-ipp">🖼️</div>`}
       <div class="pc-bd">
         <div class="pc-src ${isAdmin?'admin-src':''}">${isAdmin?'Admin Created':'Static Catalog'}</div>
-        <div class="pc-name">${esc(name)}${(isAdmin&&!p.shoppable)?'<span class="hidden-tag">hidden</span>':''}</div>
+        <div class="pc-name">${esc(name)}${(isAdmin&&!p.shoppable)?'<span class="hidden-tag">hidden</span>':''}${p.soldOut?'<span class="hidden-tag">sold out</span>':''}${p._deletedStatic?'<span class="hidden-tag">deleted</span>':''}</div>
         <div class="pc-cat">${esc(p.category||'—')}</div>
         <div class="pc-price">${price}</div>
         <div class="pc-ac">
           <button class="btn-edit" onclick="editProd('${p.id}',${!isAdmin})">Edit</button>
-          ${isAdmin?`<button class="btn-del" onclick="delProd('${p.id}')">✕</button>`:''}
+          <button class="btn-del" onclick="delProd('${p.id}',${!isAdmin})">✕</button>
         </div>
       </div>
     </div>`;
@@ -503,9 +516,10 @@ function openProdModal(){
   ['pm-name','pm-price','pm-desc'].forEach(i=>document.getElementById(i).value='');
   document.getElementById('pm-cat').value='other-rings';
   document.getElementById('pm-shop').checked=true;
+  document.getElementById('pm-sold').checked=false;
   document.getElementById('img-url-inp').value='';
   document.getElementById('upload-prog').textContent='';
-  renderImgMgr(); updateShopLbl();
+  renderImgMgr(); updateShopLbl(); updateSoldLbl();
   document.getElementById('prod-modal').classList.add('open');
 }
 function editProd(id, isStatic){
@@ -523,9 +537,10 @@ function editProd(id, isStatic){
   document.getElementById('pm-cat').value=p.category||'other';
   document.getElementById('pm-desc').value=p.description||'';
   document.getElementById('pm-shop').checked=p.shoppable!==false;
+  document.getElementById('pm-sold').checked=!!p.soldOut;
   document.getElementById('img-url-inp').value='';
   document.getElementById('upload-prog').textContent='';
-  renderImgMgr(); updateShopLbl();
+  renderImgMgr(); updateShopLbl(); updateSoldLbl();
   document.getElementById('prod-modal').classList.add('open');
 }
 function closePM(e){if(!e||e.target===document.getElementById('prod-modal'))document.getElementById('prod-modal').classList.remove('open');}
@@ -598,6 +613,8 @@ async function uploadImgFiles(files){
 
 function updateShopLbl(){document.getElementById('shop-lbl').textContent=document.getElementById('pm-shop').checked?'Visible in shop':'Hidden from shop';}
 document.getElementById('pm-shop').addEventListener('change',updateShopLbl);
+function updateSoldLbl(){document.getElementById('sold-lbl').textContent=document.getElementById('pm-sold').checked?'Sold out':'In stock';}
+document.getElementById('pm-sold').addEventListener('change',updateSoldLbl);
 
 async function saveProd(){
   const name=document.getElementById('pm-name').value.trim();
@@ -613,6 +630,7 @@ async function saveProd(){
       images:modalImages,
       image:modalImages[0]||'',  // first image = cover for backward compat
       shoppable:document.getElementById('pm-shop').checked,
+      soldOut:document.getElementById('pm-sold').checked,
       updatedAt:firebase.firestore.FieldValue.serverTimestamp()
     };
     if(editId && !editIsStatic){
@@ -635,8 +653,33 @@ async function saveProd(){
 }
 async function delProd(id){
   const p=adminProds.find(x=>x.id===id);
-  if(!confirm(`Delete "${p?.name}"?`))return;
-  try{await db.collection('adminProducts').doc(id).delete();toast('Deleted','ok');await loadAdminProds();renderDash();}
+  if(p){
+    if(!confirm(`Delete "${p?.name||p?.title||'this listing'}"?`))return;
+    try{await db.collection('adminProducts').doc(id).delete();toast('Deleted','ok');await loadAdminProds();renderDash();}
+    catch(e){toast('Delete failed','err');}
+    return;
+  }
+  const s=staticProds.find(x=>x.id===id);
+  if(!s){toast('Listing not found','err');return;}
+  if(!confirm(`Delete static listing "${s?.title||s?.name||'this listing'}" from shop? You can restore it later by editing and enabling it.`))return;
+  try{
+    await db.collection('adminProducts').doc(id).set({
+      name:s.title||s.name||'',
+      category:s.category||'other',
+      price:Number(s.price||0),
+      image:s.image||s.cover||'',
+      images:(s.gallery&&s.gallery.length)?s.gallery:[s.image||s.cover].filter(Boolean),
+      description:s.description||'',
+      shoppable:false,
+      soldOut:false,
+      _deletedStatic:true,
+      _overridesStatic:true,
+      createdAt:firebase.firestore.FieldValue.serverTimestamp(),
+      updatedAt:firebase.firestore.FieldValue.serverTimestamp()
+    },{merge:true});
+    toast('Static listing removed from shop','ok');
+    await loadAdminProds(); renderDash();
+  }
   catch(e){toast('Delete failed','err');}
 }
 
