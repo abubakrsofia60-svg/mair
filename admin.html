@@ -406,7 +406,6 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-storage-compat.js"></script>
 <script>
 const ADMIN_EMAIL='wear.mair@gmail.com';
 firebase.initializeApp({apiKey:"AIzaSyAfip-f44oUeJqPYKN0lwv-RCTAxImjgWg",authDomain:"mair-website.firebaseapp.com",projectId:"mair-website",storageBucket:"mair-website.firebasestorage.app",messagingSenderId:"281825471767",appId:"1:281825471767:web:3650721418f9e33af5db52"});
@@ -586,8 +585,7 @@ function addImgFromUrl(){
 }
 document.getElementById('img-url-inp').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();addImgFromUrl();}});
 
-// Upload files to Firebase Storage
-const storage = firebase.storage();
+// Upload files via Cloudinary (Next.js admin-panel API)
 async function uploadImgFiles(files){
   if(!files||!files.length)return;
   const prog=document.getElementById('upload-prog');
@@ -595,10 +593,12 @@ async function uploadImgFiles(files){
   let done=0;
   for(const file of files){
     try{
-      const ref=storage.ref(`adminProducts/${Date.now()}_${file.name}`);
-      const snap=await ref.put(file);
-      const url=await snap.ref.getDownloadURL();
-      modalImages.push(url);
+      const fd=new FormData();
+      fd.set('file',file);
+      const res=await fetch('/admin/api/cloudinary/upload',{method:'POST',body:fd,credentials:'include'});
+      const payload=await res.json().catch(()=> ({}));
+      if(!res.ok) throw new Error(payload?.error||'Upload failed');
+      modalImages.push(payload.url);
       done++;
       prog.textContent=`Uploading ${done} / ${files.length}…`;
       renderImgMgr();
