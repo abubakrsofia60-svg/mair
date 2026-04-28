@@ -24,6 +24,9 @@ export default async function ProtectedLayout({ children }) {
             <Link className="text-sm text-neutral-300 hover:text-neutral-100 hover:underline" href="/admin/listings">
               Listings
             </Link>
+            <Link className="text-sm text-neutral-300 hover:text-neutral-100 hover:underline" href="/admin/users">
+              Users
+            </Link>
             <LogoutButton />
           </nav>
         </div>
