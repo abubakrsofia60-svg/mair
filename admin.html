@@ -246,7 +246,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
   <div class="sbrand"><span class="logo">mair.</span><span>Admin</span></div>
   <button class="nl active" onclick="showPage('dash',this)"><span class="ic">◈</span>Dashboard</button>
   <button class="nl" onclick="showPage('products',this)"><span class="ic">◇</span>Listings</button>
-  <button class="nl" onclick="goToUsers()"><span class="ic">◌</span>Users</button>
+  <button class="nl" onclick="showPage('users',this)"><span class="ic">◌</span>Users</button>
   <button class="nl" onclick="showPage('orders',this)"><span class="ic">◻</span>Orders<span class="nbadge" id="pb" style="display:none">0</span></button>
   <button class="nl" onclick="showPage('contacts',this)"><span class="ic">◁</span>Messages<span class="nbadge" id="cb" style="display:none">0</span></button>
   <div class="spacer"></div>
@@ -323,6 +323,15 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
     <button class="chip" onclick="filterContacts('read',this)">Read</button>
   </div>
   <div class="cg" id="contacts-body"></div>
+</div>
+
+<!-- USERS -->
+<div class="page" id="page-users">
+  <div class="ph"><div><div class="ph-sub">Access</div><h2>Users</h2></div><button class="btn-ic" onclick="loadUsers()">↻ Refresh</button></div>
+  <div class="tw">
+    <div class="th"><h3>Registered Users</h3></div>
+    <div id="users-body"></div>
+  </div>
 </div>
 
 </main>
@@ -411,7 +420,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
 const ADMIN_EMAIL='wear.mair@gmail.com';
 firebase.initializeApp({apiKey:"AIzaSyAfip-f44oUeJqPYKN0lwv-RCTAxImjgWg",authDomain:"mair-website.firebaseapp.com",projectId:"mair-website",storageBucket:"mair-website.firebasestorage.app",messagingSenderId:"281825471767",appId:"1:281825471767:web:3650721418f9e33af5db52"});
 const auth=firebase.auth(),db=firebase.firestore();
-let allOrders=[],allContacts=[],adminProds=[],staticProds=[],activeF='all',searchQ='',listingTab='all',editId=null,editIsStatic=false;
+let allOrders=[],allContacts=[],allUsers=[],adminProds=[],staticProds=[],activeF='all',searchQ='',listingTab='all',editId=null,editIsStatic=false;
 
 // AUTH
 auth.onAuthStateChanged(async u=>{
@@ -436,7 +445,7 @@ function ferr(c){return({'auth/wrong-password':'Incorrect password.','auth/user-
 document.getElementById('lp').addEventListener('keydown',e=>{if(e.key==='Enter')doLogin();});
 
 // LOAD
-async function loadAll(){await Promise.all([loadOrders(),loadContacts(),loadAdminProds()]);loadStaticProds();renderDash();}
+async function loadAll(){await Promise.all([loadOrders(),loadContacts(),loadUsers(),loadAdminProds()]);loadStaticProds();renderDash();}
 
 // STATIC PRODUCTS
 function loadStaticProds(){
@@ -798,6 +807,34 @@ async function deleteContact(id){
   }catch(e){toast('Delete failed: '+e.message,'err');}
 }
 
+// USERS
+async function loadUsers(){
+  const body=document.getElementById('users-body');
+  if(body) body.innerHTML=ldr();
+  try{
+    const res=await fetch('/api/users',{credentials:'include'});
+    const payload=await res.json().catch(()=> ({}));
+    if(!res.ok) throw new Error(payload?.error||'Could not load users.');
+    allUsers=Array.isArray(payload?.users)?payload.users:[];
+    renderUsers();
+  }catch(e){
+    if(body) body.innerHTML=errS('Could not load users: '+(e.message||'Unknown error'));
+    console.error(e);
+  }
+}
+function renderUsers(){
+  const body=document.getElementById('users-body');
+  if(!body) return;
+  if(!allUsers.length){body.innerHTML=emp('No users found');return;}
+  body.innerHTML=`<table><thead><tr><th>Name</th><th>Email</th><th>Created</th><th>Last Sign In</th></tr></thead><tbody>${allUsers.map(u=>`
+    <tr>
+      <td>${esc(u.displayName||'—')}</td>
+      <td style="font-size:12px;color:var(--mauve)">${esc(u.email||'—')}</td>
+      <td style="font-size:11px;color:var(--mauve)">${fmtDate(u.creationTime)}</td>
+      <td style="font-size:11px;color:var(--mauve)">${fmtDate(u.lastSignInTime)}</td>
+    </tr>`).join('')}</tbody></table>`;
+}
+
 // DASHBOARD
 function renderDash(){
   document.getElementById('s-total').textContent=allOrders.length;
@@ -828,13 +865,6 @@ function showPage(id,btn){
   document.querySelectorAll('.nl').forEach(l=>l.classList.remove('active'));
   document.getElementById('page-'+id).classList.add('active');
   btn.classList.add('active');
-}
-function goToUsers(){
-  if(window.location.protocol==='file:'){
-    toast('Users page is in Next admin app: http://localhost:3000/admin/users','err');
-    return;
-  }
-  window.location.href=window.location.origin+'/admin/users';
 }
 
 // UTILS
