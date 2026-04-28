@@ -5,17 +5,17 @@ function ensureAdminApp() {
 
   const projectId = process.env.FIREBASE_SERVICE_ACCOUNT_PROJECT_ID;
   const clientEmail = process.env.FIREBASE_SERVICE_ACCOUNT_CLIENT_EMAIL;
-  const privateKeyRaw = process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY || '';
+  const privateKey = process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY?.replace(/\\n/g, '\n');
 
   // During `next build`, env vars often aren't set yet. Don't crash the build;
   // fail at runtime when a request actually needs Firebase.
-  if (!projectId || !clientEmail || !privateKeyRaw) return;
+  if (!projectId || !clientEmail || !privateKey) return;
 
   admin.initializeApp({
     credential: admin.credential.cert({
       projectId,
       clientEmail,
-      privateKey: privateKeyRaw.replace(/\\n/g, '\n'),
+      privateKey,
     }),
   });
 }

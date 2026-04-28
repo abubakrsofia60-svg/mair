@@ -120,9 +120,9 @@ async function main() {
 
   const projectId = process.env.FIREBASE_SERVICE_ACCOUNT_PROJECT_ID;
   const clientEmail = process.env.FIREBASE_SERVICE_ACCOUNT_CLIENT_EMAIL;
-  const privateKeyRaw = process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY || '';
+  const privateKey = process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY?.replace(/\\n/g, '\n');
 
-  if (!projectId || !clientEmail || !privateKeyRaw) {
+  if (!projectId || !clientEmail || !privateKey) {
     throw new Error(
       'Missing Firebase Admin env vars. Set FIREBASE_SERVICE_ACCOUNT_PROJECT_ID, FIREBASE_SERVICE_ACCOUNT_CLIENT_EMAIL, FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY.'
     );
@@ -138,7 +138,7 @@ async function main() {
       credential: admin.credential.cert({
         projectId,
         clientEmail,
-        privateKey: privateKeyRaw.replace(/\\n/g, '\n'),
+        privateKey,
       }),
     });
   }
