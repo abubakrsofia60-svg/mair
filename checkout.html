@@ -458,7 +458,10 @@
                 formError.scrollIntoView({ behavior: 'smooth', block: 'center' });
             }
 
-            function hideError() { formError.classList.add('hidden'); }
+            function hideError() {
+                formError.textContent = '';
+                formError.classList.add('hidden');
+            }
 
             function setBtnLoading(loading) {
                 payBtn.disabled = loading;
@@ -633,6 +636,7 @@
                 if (!res.ok || payload.success !== true) {
                     throw new Error(payload.error || 'Payment verification failed.');
                 }
+                return payload;
             }
 
             // ── Open Razorpay checkout ───────────────────────────────────
@@ -689,6 +693,8 @@
             // ── Form submit ──────────────────────────────────────────────
             checkoutForm.addEventListener('submit', async function (e) {
                 e.preventDefault();
+
+                // Every new payment attempt starts with a clean error state.
                 hideError();
 
                 // Auth check
@@ -728,24 +734,34 @@
                 }
 
                 setBtnLoading(true);
+                let createdOrderId = null;
 
                 try {
                     // 1. Create server-side Razorpay order
                     const orderPayload = await createRazorpayOrder(totalPaise);
+                    createdOrderId = orderPayload.order_id;
 
                     // 2. Open Razorpay checkout with backend order_id
                     const paymentData = await openRazorpay(name, email, phone, orderPayload);
 
                     // 3. Verify payment signature on backend
-                    await verifyRazorpayPayment(paymentData);
+                    const verification = await verifyRazorpayPayment(paymentData);
+                    if (!verification || verification.success !== true) {
+                        throw new Error('VERIFICATION_FAILED');
+                    }
 
-                    // 4. Save order to Firestore
+                    // 4. Save order to Firestore ONLY after successful verification
                     showToast('Payment received! Saving your order…', 'info');
-                    await saveOrderToFirestore(paymentData);
+                    const savedOrderRef = await saveOrderToFirestore(paymentData);
+                    const placedOrderId = savedOrderRef && savedOrderRef.id ? savedOrderRef.id : null;
+                    if (!placedOrderId) {
+                        throw new Error('Could not finalize your order after payment. Please contact support.');
+                    }
 
                     // 5. Snapshot order for confirmation page, clear cart & redirect
                     try {
                         localStorage.setItem('mair_last_order', JSON.stringify({
+                            orderId: placedOrderId,
                             items: cart.items,
                             total: cart.getTotal(),
                         }));
@@ -753,18 +769,25 @@
                     cart.clearCart();
                     showToast('Order placed! Redirecting…', 'success');
                     setTimeout(function () {
-                        window.location.href = 'order-confirmation.html';
+                        window.location.href = 'thankyou.html?orderId=' + encodeURIComponent(placedOrderId);
                     }, 1200);
 
                 } catch (err) {
                     setBtnLoading(false);
                     if (err.message === 'DISMISSED') {
-                        // User closed Razorpay modal — not an error
-                        showToast('Payment cancelled. Your items are still in your cart.', 'info');
+                        showError('Payment cancelled. You can try again.');
+                        showToast('Payment cancelled. You can try again.', 'info');
                         return;
                     }
-                    showError(err.message || 'Something went wrong. Please try again.');
-                    showToast(err.message || 'Payment failed.', 'error');
+                    if (String(err.message || '').toLowerCase().includes('verification')) {
+                        const supportOrderText = createdOrderId ? (' Order ID: ' + createdOrderId) : '';
+                        showError('Payment verification failed. Please contact support with your order ID.' + supportOrderText);
+                        showToast('Payment verification failed. Please contact support with your order ID.', 'error');
+                        return;
+                    }
+                    const friendlyFailure = err.message || 'Payment failed. Please try again.';
+                    showError(friendlyFailure);
+                    showToast(friendlyFailure, 'error');
                 }
             });
 

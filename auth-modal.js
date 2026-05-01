@@ -416,6 +416,7 @@
                     <div id="mair-nav-avatar" title="Account">?</div>
                     <span id="mair-nav-display-name"></span>
                     <div id="mair-nav-dropdown">
+                        <a class="mair-dropdown-item" id="mair-nav-my-orders" href="my-orders.html">My Orders</a>
                         <button class="mair-dropdown-item" id="mair-nav-signout">Sign Out</button>
                     </div>
                 </div>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Mair.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <script src="products_clustered.js"></script>
+    <script src="cart.js"></script>
+    <script src="firebase.js" defer></script>
+    <script src="auth-modal.js" defer></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #f5f5f0;
+        }
+
+        .heading-serif {
+            font-family: 'Playfair Display', serif;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="min-h-screen px-4 flex items-center justify-center">
+        <section class="w-full max-w-md border border-gray-800 bg-[#141414] rounded p-8 text-center">
+            <h1 class="heading-serif text-4xl font-bold mb-2">Sign in</h1>
+            <p class="text-gray-400 text-sm mb-6">Sign in to continue to your account pages.</p>
+            <button id="open-login"
+                class="w-full bg-white text-black py-3 px-6 uppercase text-xs tracking-widest font-bold rounded hover:bg-gray-100 transition-colors">Sign
+                In / Create Account</button>
+        </section>
+    </main>
+
+    <script>
+        (function () {
+            const redirectParam = new URLSearchParams(window.location.search).get('redirect');
+            const redirectUrl = redirectParam || 'index.html';
+
+            function openAuthModal() {
+                if (window.MairAuth && typeof window.MairAuth.openModal === 'function') {
+                    window.MairAuth.openModal();
+                }
+            }
+
+            document.getElementById('open-login').addEventListener('click', openAuthModal);
+            setTimeout(openAuthModal, 350);
+
+            window.onMairFirebaseReady(function (fb) {
+                fb.onAuthStateChanged(function (user) {
+                    if (user) {
+                        window.location.href = redirectUrl;
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>

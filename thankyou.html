@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You | Mair.</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <script src="products_clustered.js"></script>
+    <script src="cart.js"></script>
+    <script src="firebase.js" defer></script>
+    <script src="auth-modal.js" defer></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            color: #f5f5f0;
+        }
+
+        .heading-serif {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hover-fade {
+            transition: opacity 0.3s ease;
+        }
+
+        .hover-fade:hover {
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 py-3 md:py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="heading-serif text-2xl font-bold tracking-tight">mair.</a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="hover-fade text-sm uppercase tracking-wider">Home</a>
+                    <a href="shop.html" class="hover-fade text-sm uppercase tracking-wider">Shop</a>
+                    <a href="collections.html" class="hover-fade text-sm uppercase tracking-wider">Collections</a>
+                    <a href="contact.html" class="hover-fade text-sm uppercase tracking-wider">Contact</a>
+                    <a href="cart.html" class="hover-fade text-sm uppercase tracking-wider">Cart</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-white p-2" aria-label="Toggle menu">
+                    <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                        </path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="menu-overlay" class="fixed inset-0 bg-black/80 z-40 hidden md:hidden"></div>
+        <div id="mobile-menu"
+            class="fixed top-0 left-0 h-full w-64 bg-black border-r border-gray-900 z-50 md:hidden overflow-y-auto -translate-x-full transition-transform">
+            <div class="p-6">
+                <nav class="space-y-4 mt-4">
+                    <a href="index.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800">Home</a>
+                    <a href="shop.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800">Shop</a>
+                    <a href="collections.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800">Collections</a>
+                    <a href="contact.html"
+                        class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800">Contact</a>
+                    <a href="cart.html" class="block py-3 text-sm uppercase tracking-wider border-b border-gray-800">Cart</a>
+                </nav>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pt-28 md:pt-36 pb-20 px-4 md:px-6">
+        <div class="max-w-2xl mx-auto border border-gray-800 bg-[#141414] rounded p-8 md:p-10 text-center">
+            <h1 class="heading-serif text-4xl md:text-5xl font-bold mb-3">Order placed successfully!</h1>
+            <p class="text-gray-400 mb-8">Thank you for shopping with Mair.</p>
+            <div class="border border-gray-700 bg-black/60 px-5 py-4 rounded inline-block">
+                <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Order ID</p>
+                <p id="order-id" class="text-lg md:text-xl font-semibold break-all">—</p>
+            </div>
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="my-orders.html"
+                    class="w-full sm:w-auto bg-white text-black px-6 py-3 text-xs uppercase tracking-widest font-bold rounded hover:bg-gray-100 transition-colors">My
+                    Orders</a>
+                <a href="shop.html"
+                    class="w-full sm:w-auto border border-gray-600 px-6 py-3 text-xs uppercase tracking-widest font-bold rounded hover:bg-white hover:text-black transition-colors">Continue
+                    Shopping</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        (function () {
+            const orderIdEl = document.getElementById('order-id');
+            const params = new URLSearchParams(window.location.search);
+            let orderId = params.get('orderId');
+
+            if (!orderId) {
+                try {
+                    const lastOrder = JSON.parse(localStorage.getItem('mair_last_order') || '{}');
+                    orderId = lastOrder.orderId || null;
+                } catch (e) {
+                    orderId = null;
+                }
+            }
+
+            orderIdEl.textContent = orderId || 'Unavailable';
+
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuOverlay = document.getElementById('menu-overlay');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            function closeMobileMenu() {
+                mobileMenu.classList.add('-translate-x-full');
+                menuOverlay.classList.add('hidden');
+                menuIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+
+            mobileMenuBtn && mobileMenuBtn.addEventListener('click', function () {
+                const isOpen = !mobileMenu.classList.contains('-translate-x-full');
+                if (isOpen) {
+                    closeMobileMenu();
+                } else {
+                    mobileMenu.classList.remove('-translate-x-full');
+                    menuOverlay.classList.remove('hidden');
+                    menuIcon.classList.add('hidden');
+                    closeIcon.classList.remove('hidden');
+                    document.body.style.overflow = 'hidden';
+                }
+            });
+            menuOverlay && menuOverlay.addEventListener('click', closeMobileMenu);
+        })();
+    </script>
+</body>
+
+</html>
