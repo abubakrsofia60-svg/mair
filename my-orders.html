@@ -186,7 +186,7 @@
                 window.location.href = 'login.html?redirect=' + encodeURIComponent('my-orders.html');
             }
 
-            async function handleAuthAndLoadOrders(user) {
+            function handleAuthAndLoadOrders(user) {
                     console.log('[MyOrders] Auth state changed:', user ? {
                         uid: user.uid,
                         email: user.email || null,
@@ -199,14 +199,13 @@
                         return;
                     }
 
-                    try {
-                        const query = getOrdersCollection(fb).where(USER_ID_FIELD, '==', user.uid);
-                        console.log('[MyOrders] Running Firestore query:', {
-                            collection: ORDERS_COLLECTION,
-                            where: [USER_ID_FIELD, '==', user.uid]
-                        });
+                    const query = getOrdersCollection(fb).where(USER_ID_FIELD, '==', user.uid);
+                    console.log('[MyOrders] Running Firestore query:', {
+                        collection: ORDERS_COLLECTION,
+                        where: [USER_ID_FIELD, '==', user.uid]
+                    });
 
-                        const snapshot = await query.get();
+                    query.get().then(function (snapshot) {
                         console.log('[MyOrders] Query completed:', {
                             count: snapshot.size,
                             docIds: snapshot.docs.map(function (d) { return d.id; })
@@ -225,11 +224,11 @@
                         const sortedOrders = sortOrdersNewestFirst(orders);
                         hideStatus();
                         renderOrders(sortedOrders);
-                    } catch (err) {
+                    }).catch(function (err) {
                         console.error('[MyOrders] Failed to load orders:', err);
                         hideStatus();
                         showError('Could not load your orders right now. Please try again.');
-                    }
+                    });
             }
 
             // Match checkout.html readiness pattern: poll until Firebase helper is available.

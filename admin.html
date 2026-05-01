@@ -697,7 +697,13 @@ async function delProd(id){
 // ORDERS
 async function loadOrders(){
   document.getElementById('orders-body').innerHTML=ldr();
-  try{const snap=await db.collection(ORDERS_COLLECTION).orderBy('createdAt','desc').get();allOrders=snap.docs.map(d=>({id:d.id,...d.data()}));renderOrders();upBadges();}
+  try{
+    const res=await fetch('/api/admin-orders');
+    const payload=await res.json().catch(()=>({}));
+    if(!res.ok) throw new Error(payload.error||'Could not load orders.');
+    allOrders=Array.isArray(payload.orders)?payload.orders:[];
+    renderOrders();upBadges();
+  }
   catch(e){document.getElementById('orders-body').innerHTML=errS('Could not load orders.');console.error(e);}
 }
 function renderOrders(){
@@ -725,7 +731,16 @@ function renderOrders(){
     </tr>`).join('')}</tbody></table>`;
 }
 async function updStatus(id,status){
-  try{await db.collection(ORDERS_COLLECTION).doc(id).update({status});const o=allOrders.find(x=>x.id===id);if(o)o.status=status;renderOrders();upBadges();renderDash();toast('Status → '+status,'ok');}
+  try{
+    const res=await fetch('/api/admin-order-status',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({id,status})
+    });
+    const payload=await res.json().catch(()=>({}));
+    if(!res.ok) throw new Error(payload.error||'Update failed');
+    const o=allOrders.find(x=>x.id===id);if(o)o.status=status;renderOrders();upBadges();renderDash();toast('Status → '+status,'ok');
+  }
   catch(e){toast('Update failed','err');}
 }
 function filterOrders(f,btn){activeF=f;document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));btn.classList.add('active');renderOrders();}

@@ -2,11 +2,11 @@ const admin = require('firebase-admin');
 
 function normalizePrivateKey(rawKey) {
   if (!rawKey) return rawKey;
-  const unescaped = rawKey.replace(/\\n/g, '\n');
-  if (unescaped.startsWith('"') && unescaped.endsWith('"')) {
-    return unescaped.slice(1, -1);
-  }
-  return unescaped;
+  return rawKey
+    .replace(/^"(.*)"$/s, '$1')
+    .replace(/\\\\n/g, '\n')
+    .replace(/\\n/g, '\n')
+    .replace(/\r/g, '');
 }
 
 function ensureAdminApp() {
