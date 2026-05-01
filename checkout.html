@@ -410,10 +410,6 @@
         (function () {
             'use strict';
 
-            // ── Razorpay Key (replace with your live key when ready) ────
-            // Get yours at: https://dashboard.razorpay.com → Settings → API Keys
-            const RAZORPAY_KEY = 'rzp_test_YOUR_KEY_HERE';
-
             // ── DOM refs ────────────────────────────────────────────────
             const authGate = document.getElementById('auth-gate');
             const checkoutGrid = document.getElementById('checkout-grid');
@@ -605,8 +601,42 @@
                 return window.MairFirebase.saveOrder(orderDoc);
             }
 
+            // ── Backend: create Razorpay order ──────────────────────────
+            async function createRazorpayOrder(totalPaise) {
+                const res = await fetch('/api/create-order', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        amount: totalPaise,
+                        currency: 'INR',
+                        receipt: 'mair_' + Date.now(),
+                    }),
+                });
+
+                const payload = await res.json().catch(function () { return {}; });
+                if (!res.ok) {
+                    throw new Error(payload.error || 'Could not create payment order. Please try again.');
+                }
+
+                return payload;
+            }
+
+            // ── Backend: verify Razorpay signature ──────────────────────
+            async function verifyRazorpayPayment(paymentData) {
+                const res = await fetch('/api/verify-payment', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(paymentData),
+                });
+
+                const payload = await res.json().catch(function () { return {}; });
+                if (!res.ok || payload.success !== true) {
+                    throw new Error(payload.error || 'Payment verification failed.');
+                }
+            }
+
             // ── Open Razorpay checkout ───────────────────────────────────
-            function openRazorpay(name, email, phone, totalPaise) {
+            function openRazorpay(name, email, phone, orderPayload) {
                 return new Promise(function (resolve, reject) {
                     if (typeof Razorpay === 'undefined') {
                         reject(new Error('Payment system failed to load. Please refresh and try again.'));
@@ -614,9 +644,10 @@
                     }
 
                     const options = {
-                        key: RAZORPAY_KEY,
-                        amount: totalPaise,   // in paise (₹1 = 100 paise)
-                        currency: 'INR',
+                        key: orderPayload.key_id,
+                        amount: orderPayload.amount,
+                        currency: orderPayload.currency || 'INR',
+                        order_id: orderPayload.order_id,
                         name: 'Mair.',
                         description: 'Hand-Painted Wearable Art',
                         image: 'https://raw.githubusercontent.com/abubakrsofia60-svg/mair/main/assets/logo.png',
@@ -691,17 +722,28 @@
                 const phone = document.getElementById('phone').value.trim();
                 const totalPaise = Math.round(total * 100); // convert ₹ to paise
 
+                if (totalPaise < 100) {
+                    showError('Minimum payment amount is ₹1.00.');
+                    return;
+                }
+
                 setBtnLoading(true);
 
                 try {
-                    // 1. Open Razorpay
-                    const paymentData = await openRazorpay(name, email, phone, totalPaise);
+                    // 1. Create server-side Razorpay order
+                    const orderPayload = await createRazorpayOrder(totalPaise);
 
-                    // 2. Save order to Firestore
+                    // 2. Open Razorpay checkout with backend order_id
+                    const paymentData = await openRazorpay(name, email, phone, orderPayload);
+
+                    // 3. Verify payment signature on backend
+                    await verifyRazorpayPayment(paymentData);
+
+                    // 4. Save order to Firestore
                     showToast('Payment received! Saving your order…', 'info');
                     await saveOrderToFirestore(paymentData);
 
-                    // 3. Snapshot order for confirmation page, clear cart & redirect
+                    // 5. Snapshot order for confirmation page, clear cart & redirect
                     try {
                         localStorage.setItem('mair_last_order', JSON.stringify({
                             items: cart.items,
