@@ -186,8 +186,7 @@
                 window.location.href = 'login.html?redirect=' + encodeURIComponent('my-orders.html');
             }
 
-            window.onMairFirebaseReady(function (fb) {
-                fb.onAuthStateChanged(async function (user) {
+            function handleAuthAndLoadOrders(user) {
                     console.log('[MyOrders] Auth state changed:', user ? {
                         uid: user.uid,
                         email: user.email || null,
@@ -231,8 +230,15 @@
                         hideStatus();
                         showError('Could not load your orders right now. Please try again.');
                     }
-                });
-            });
+            }
+
+            // Match checkout.html readiness pattern: poll until Firebase helper is available.
+            var _fbPoll = setInterval(function () {
+                if (window.MairFirebase && typeof window.MairFirebase.onAuthStateChanged === 'function') {
+                    clearInterval(_fbPoll);
+                    window.MairFirebase.onAuthStateChanged(handleAuthAndLoadOrders);
+                }
+            }, 100);
 
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');

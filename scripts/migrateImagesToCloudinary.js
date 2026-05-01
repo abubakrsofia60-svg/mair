@@ -18,6 +18,15 @@ require('dotenv').config({ path: require('path').resolve(__dirname, '../.env.loc
 
 const path = require('path');
 
+function normalizePrivateKey(rawKey) {
+  if (!rawKey) return rawKey;
+  const unescaped = rawKey.replace(/\\n/g, '\n');
+  if (unescaped.startsWith('"') && unescaped.endsWith('"')) {
+    return unescaped.slice(1, -1);
+  }
+  return unescaped;
+}
+
 function isCloudinaryUrl(url) {
   return typeof url === 'string' && url.includes('res.cloudinary.com');
 }
@@ -120,7 +129,7 @@ async function main() {
 
   const projectId = process.env.FIREBASE_SERVICE_ACCOUNT_PROJECT_ID;
   const clientEmail = process.env.FIREBASE_SERVICE_ACCOUNT_CLIENT_EMAIL;
-  const privateKey = process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY?.replace(/\\n/g, '\n');
+  const privateKey = normalizePrivateKey(process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY);
 
   if (!projectId || !clientEmail || !privateKey) {
     throw new Error(
