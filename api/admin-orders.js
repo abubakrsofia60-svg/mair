@@ -1,35 +1,4 @@
-const admin = require('firebase-admin');
-
-function normalizePrivateKey(rawKey) {
-  if (!rawKey) return rawKey;
-  return rawKey
-    .replace(/^"(.*)"$/s, '$1')
-    .replace(/\\\\n/g, '\n')
-    .replace(/\\n/g, '\n')
-    .replace(/\r/g, '');
-}
-
-function ensureAdminApp() {
-  if (admin.apps.length) return;
-
-  const projectId = process.env.FIREBASE_SERVICE_ACCOUNT_PROJECT_ID;
-  const clientEmail = process.env.FIREBASE_SERVICE_ACCOUNT_CLIENT_EMAIL;
-  const privateKey = normalizePrivateKey(process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY);
-
-  if (!projectId || !clientEmail || !privateKey) {
-    throw new Error(
-      'Firebase Admin not initialized. Set FIREBASE_SERVICE_ACCOUNT_PROJECT_ID, FIREBASE_SERVICE_ACCOUNT_CLIENT_EMAIL, FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY.'
-    );
-  }
-
-  admin.initializeApp({
-    credential: admin.credential.cert({
-      projectId,
-      clientEmail,
-      privateKey,
-    }),
-  });
-}
+const { admin, ensureAdminApp } = require('./_firebaseAdmin');
 
 module.exports = async (req, res) => {
   if (req.method !== 'GET') {

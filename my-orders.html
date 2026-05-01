@@ -199,7 +199,7 @@
                         return;
                     }
 
-                    const query = getOrdersCollection(fb).where(USER_ID_FIELD, '==', user.uid);
+                    const query = getOrdersCollection(window.MairFirebase).where(USER_ID_FIELD, '==', user.uid);
                     console.log('[MyOrders] Running Firestore query:', {
                         collection: ORDERS_COLLECTION,
                         where: [USER_ID_FIELD, '==', user.uid]
