@@ -421,6 +421,7 @@ const ADMIN_EMAIL='wear.mair@gmail.com';
 firebase.initializeApp({apiKey:"AIzaSyAfip-f44oUeJqPYKN0lwv-RCTAxImjgWg",authDomain:"mair-website.firebaseapp.com",projectId:"mair-website",storageBucket:"mair-website.firebasestorage.app",messagingSenderId:"281825471767",appId:"1:281825471767:web:3650721418f9e33af5db52"});
 const auth=firebase.auth(),db=firebase.firestore();
 let allOrders=[],allContacts=[],allUsers=[],adminProds=[],staticProds=[],activeF='all',searchQ='',listingTab='all',editId=null,editIsStatic=false;
+const ORDERS_COLLECTION='orders';
 
 // AUTH
 auth.onAuthStateChanged(async u=>{
@@ -696,7 +697,7 @@ async function delProd(id){
 // ORDERS
 async function loadOrders(){
   document.getElementById('orders-body').innerHTML=ldr();
-  try{const snap=await db.collection('orders').orderBy('createdAt','desc').get();allOrders=snap.docs.map(d=>({id:d.id,...d.data()}));renderOrders();upBadges();}
+  try{const snap=await db.collection(ORDERS_COLLECTION).orderBy('createdAt','desc').get();allOrders=snap.docs.map(d=>({id:d.id,...d.data()}));renderOrders();upBadges();}
   catch(e){document.getElementById('orders-body').innerHTML=errS('Could not load orders.');console.error(e);}
 }
 function renderOrders(){
@@ -724,7 +725,7 @@ function renderOrders(){
     </tr>`).join('')}</tbody></table>`;
 }
 async function updStatus(id,status){
-  try{await db.collection('orders').doc(id).update({status});const o=allOrders.find(x=>x.id===id);if(o)o.status=status;renderOrders();upBadges();renderDash();toast('Status → '+status,'ok');}
+  try{await db.collection(ORDERS_COLLECTION).doc(id).update({status});const o=allOrders.find(x=>x.id===id);if(o)o.status=status;renderOrders();upBadges();renderDash();toast('Status → '+status,'ok');}
   catch(e){toast('Update failed','err');}
 }
 function filterOrders(f,btn){activeF=f;document.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));btn.classList.add('active');renderOrders();}

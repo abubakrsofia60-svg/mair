@@ -94,6 +94,8 @@
 
     <script>
         (function () {
+            const ORDERS_COLLECTION = 'orders';
+            const USER_ID_FIELD = 'userId';
             const loadingEl = document.getElementById('orders-loading');
             const emptyEl = document.getElementById('orders-empty');
             const listEl = document.getElementById('orders-list');
@@ -169,7 +171,7 @@
             }
 
             function getOrdersCollection(fb) {
-                return fb.db.collection('orders');
+                return fb.db.collection(ORDERS_COLLECTION);
             }
 
             function sortOrdersNewestFirst(docs) {
@@ -186,13 +188,31 @@
 
             window.onMairFirebaseReady(function (fb) {
                 fb.onAuthStateChanged(async function (user) {
+                    console.log('[MyOrders] Auth state changed:', user ? {
+                        uid: user.uid,
+                        email: user.email || null,
+                        displayName: user.displayName || null
+                    } : null);
+
                     if (!user) {
+                        console.log('[MyOrders] No authenticated user. Redirecting to login.');
                         redirectToLogin();
                         return;
                     }
 
                     try {
-                        const snapshot = await getOrdersCollection(fb).where('userId', '==', user.uid).get();
+                        const query = getOrdersCollection(fb).where(USER_ID_FIELD, '==', user.uid);
+                        console.log('[MyOrders] Running Firestore query:', {
+                            collection: ORDERS_COLLECTION,
+                            where: [USER_ID_FIELD, '==', user.uid]
+                        });
+
+                        const snapshot = await query.get();
+                        console.log('[MyOrders] Query completed:', {
+                            count: snapshot.size,
+                            docIds: snapshot.docs.map(function (d) { return d.id; })
+                        });
+
                         const orders = snapshot.docs.map(function (doc) {
                             const data = doc.data() || {};
                             return {
@@ -202,10 +222,12 @@
                                 total: data.total || 0
                             };
                         });
+                        console.log('[MyOrders] Parsed order docs:', orders);
                         const sortedOrders = sortOrdersNewestFirst(orders);
                         hideStatus();
                         renderOrders(sortedOrders);
                     } catch (err) {
+                        console.error('[MyOrders] Failed to load orders:', err);
                         hideStatus();
                         showError('Could not load your orders right now. Please try again.');
                     }
