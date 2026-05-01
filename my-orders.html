@@ -186,7 +186,7 @@
                 window.location.href = 'login.html?redirect=' + encodeURIComponent('my-orders.html');
             }
 
-            function handleAuthAndLoadOrders(user) {
+            async function handleAuthAndLoadOrders(user) {
                     console.log('[MyOrders] Auth state changed:', user ? {
                         uid: user.uid,
                         email: user.email || null,
