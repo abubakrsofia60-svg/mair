@@ -586,10 +586,7 @@
                 }
             }, 100);
 
-            // ── Save order to Firestore ──────────────────────────────────
-            async function saveOrderToFirestore(paymentData) {
-                if (!window.MairFirebase) throw new Error('Firebase not ready. Refresh and try again.');
-
+            function buildOrderPayloadForVerify(paymentData) {
                 const name = document.getElementById('full-name').value.trim();
                 const email = document.getElementById('email').value.trim();
                 const phone = document.getElementById('phone').value.trim();
@@ -599,22 +596,21 @@
                 const country = document.getElementById('country').value.trim();
                 const notes = document.getElementById('notes').value.trim();
 
-                const orderDoc = {
+                return {
+                    razorpay_order_id: paymentData.razorpay_order_id,
+                    razorpay_payment_id: paymentData.razorpay_payment_id,
+                    razorpay_signature: paymentData.razorpay_signature,
                     userId: currentUser ? currentUser.uid : 'guest',
                     userEmail: currentUser ? currentUser.email : email,
                     customerName: name,
                     phone: phone,
-                    shippingAddress: { address, city, zip, country },
+                    shippingAddress: { address: address, city: city, zip: zip, country: country },
                     orderNotes: notes,
                     items: cart.items.map(function (item) {
                         return { id: item.id, name: item.name, quantity: item.quantity, price: item.price };
                     }),
                     total: cart.getTotal(),
-                    status: 'pending',
-                    payment: paymentData,
                 };
-
-                return window.MairFirebase.saveOrder(orderDoc);
             }
 
             // ── Backend: create Razorpay order ──────────────────────────
@@ -637,17 +633,20 @@
                 return payload;
             }
 
-            // ── Backend: verify Razorpay signature ──────────────────────
+            // ── Backend: verify payment + save order (server-side Firestore) ──
             async function verifyRazorpayPayment(paymentData) {
                 const res = await fetch('/api/verify-payment', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(paymentData),
+                    body: JSON.stringify(buildOrderPayloadForVerify(paymentData)),
                 });
 
                 const payload = await res.json().catch(function () { return {}; });
                 if (!res.ok || payload.success !== true) {
                     throw new Error(payload.error || 'Payment verification failed.');
+                }
+                if (!payload.orderId) {
+                    throw new Error('Order could not be saved after payment. Please contact support.');
                 }
                 return payload;
             }
@@ -775,24 +774,21 @@
                     // 2. Open Razorpay checkout with backend order_id
                     const paymentData = await openRazorpay(name, email, phone, orderPayload);
 
-                    // 3. Verify payment signature on backend
+                    // 3. Verify payment and save order on server (Firebase Admin)
+                    showToast('Payment received! Finalizing your order…', 'info');
                     const verification = await verifyRazorpayPayment(paymentData);
                     if (!verification || verification.success !== true) {
                         throw new Error('VERIFICATION_FAILED');
                     }
 
-                    // 4. Save order to Firestore ONLY after successful verification
-                    showToast('Payment received! Saving your order…', 'info');
-                    const savedOrderRef = await saveOrderToFirestore(paymentData);
-                    const placedOrderId = savedOrderRef && savedOrderRef.id ? savedOrderRef.id : null;
-                    if (!placedOrderId) {
-                        throw new Error('Could not finalize your order after payment. Please contact support.');
-                    }
+                    const placedOrderId = verification.orderId;
+                    const placedOrderNumber = verification.orderNumber;
 
-                    // 5. Snapshot order for confirmation page, clear cart & redirect
+                    // 4. Snapshot order for confirmation page, clear cart & redirect
                     try {
                         localStorage.setItem('mair_last_order', JSON.stringify({
                             orderId: placedOrderId,
+                            orderNumber: placedOrderNumber,
                             items: cart.items,
                             total: cart.getTotal(),
                         }));
@@ -800,7 +796,11 @@
                     cart.clearCart();
                     showToast('Order placed! Redirecting…', 'success');
                     setTimeout(function () {
-                        window.location.href = 'thankyou.html?orderId=' + encodeURIComponent(placedOrderId);
+                        var thankyouUrl = 'thankyou.html?orderId=' + encodeURIComponent(placedOrderId);
+                        if (placedOrderNumber != null && placedOrderNumber !== '') {
+                            thankyouUrl += '&orderNumber=' + encodeURIComponent(placedOrderNumber);
+                        }
+                        window.location.href = thankyouUrl;
                     }, 1200);
 
                 } catch (err) {

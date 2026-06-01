@@ -81,7 +81,7 @@
             <h1 class="heading-serif text-4xl md:text-5xl font-bold mb-3">Order placed successfully!</h1>
             <p class="text-gray-400 mb-8">Thank you for shopping with Mair.</p>
             <div class="border border-gray-700 bg-black/60 px-5 py-4 rounded inline-block">
-                <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Order ID</p>
+                <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Order Number</p>
                 <p id="order-id" class="text-lg md:text-xl font-semibold break-all">—</p>
             </div>
             <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -100,17 +100,27 @@
             const orderIdEl = document.getElementById('order-id');
             const params = new URLSearchParams(window.location.search);
             let orderId = params.get('orderId');
+            let orderNumber = params.get('orderNumber');
 
-            if (!orderId) {
+            if (!orderId || !orderNumber) {
                 try {
                     const lastOrder = JSON.parse(localStorage.getItem('mair_last_order') || '{}');
-                    orderId = lastOrder.orderId || null;
+                    if (!orderId) orderId = lastOrder.orderId || null;
+                    if (!orderNumber && lastOrder.orderNumber != null) {
+                        orderNumber = String(lastOrder.orderNumber);
+                    }
                 } catch (e) {
-                    orderId = null;
+                    orderId = orderId || null;
                 }
             }
 
-            orderIdEl.textContent = orderId || 'Unavailable';
+            if (orderNumber) {
+                orderIdEl.textContent = '#' + orderNumber;
+            } else if (orderId) {
+                orderIdEl.textContent = orderId;
+            } else {
+                orderIdEl.textContent = 'Unavailable';
+            }
 
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');

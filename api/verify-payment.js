@@ -1,4 +1,36 @@
 const crypto = require('crypto');
+const { admin, ensureAdminApp } = require('./_firebaseAdmin');
+
+async function getNextOrderNumber(db) {
+  const counterRef = db.collection('metadata').doc('orderCounter');
+  try {
+    return await db.runTransaction(async (transaction) => {
+      const counterDoc = await transaction.get(counterRef);
+      const current = counterDoc.exists ? Number(counterDoc.data().count) || 0 : 0;
+      const next = current + 1;
+      transaction.set(counterRef, { count: next }, { merge: true });
+      return next;
+    });
+  } catch (err) {
+    console.warn('[verify-payment] orderCounter transaction failed, using count fallback:', err);
+    const snap = await db.collection('orders').get();
+    return snap.size + 1;
+  }
+}
+
+async function findOrderByPaymentId(db, paymentId) {
+  const snap = await db
+    .collection('orders')
+    .where('payment.razorpay_payment_id', '==', paymentId)
+    .limit(1)
+    .get();
+  if (snap.empty) return null;
+  const doc = snap.docs[0];
+  return {
+    orderId: doc.id,
+    orderNumber: doc.data().orderNumber,
+  };
+}
 
 module.exports = async (req, res) => {
   if (req.method !== 'POST') {
@@ -6,13 +38,22 @@ module.exports = async (req, res) => {
   }
 
   try {
+    const body = req.body || {};
     const {
-      razorpay_order_id: orderId,
+      razorpay_order_id: razorpayOrderId,
       razorpay_payment_id: paymentId,
       razorpay_signature: signature,
-    } = req.body || {};
+      userId,
+      userEmail,
+      customerName,
+      phone,
+      shippingAddress,
+      orderNotes,
+      items,
+      total,
+    } = body;
 
-    if (!orderId || !paymentId || !signature) {
+    if (!razorpayOrderId || !paymentId || !signature) {
       return res.status(400).json({ error: 'Missing required payment fields.' });
     }
 
@@ -23,16 +64,60 @@ module.exports = async (req, res) => {
 
     const expected = crypto
       .createHmac('sha256', keySecret)
-      .update(`${orderId}|${paymentId}`)
+      .update(`${razorpayOrderId}|${paymentId}`)
       .digest('hex');
 
     if (expected !== signature) {
       return res.status(400).json({ success: false, error: 'Invalid payment signature.' });
     }
 
-    return res.status(200).json({ success: true });
+    ensureAdminApp();
+    const db = admin.firestore();
+
+    const existing = await findOrderByPaymentId(db, paymentId);
+    if (existing) {
+      return res.status(200).json({
+        success: true,
+        orderId: existing.orderId,
+        orderNumber: existing.orderNumber,
+      });
+    }
+
+    if (!userId || !Array.isArray(items) || items.length === 0) {
+      return res.status(400).json({ error: 'Missing order details.' });
+    }
+
+    const orderNumber = await getNextOrderNumber(db);
+    const payment = {
+      razorpay_payment_id: paymentId,
+      razorpay_order_id: razorpayOrderId,
+      razorpay_signature: signature,
+    };
+
+    const orderRef = await db.collection('orders').add({
+      userId: String(userId),
+      userEmail: userEmail || '',
+      customerName: customerName || '',
+      phone: phone || '',
+      shippingAddress: shippingAddress || {},
+      orderNotes: orderNotes || '',
+      items,
+      total: Number(total) || 0,
+      orderNumber,
+      status: 'pending',
+      trackingLink: '',
+      payment,
+      createdAt: admin.firestore.FieldValue.serverTimestamp(),
+      updatedAt: admin.firestore.FieldValue.serverTimestamp(),
+    });
+
+    return res.status(200).json({
+      success: true,
+      orderId: orderRef.id,
+      orderNumber,
+    });
   } catch (err) {
+    console.error('[verify-payment]', err);
     return res.status(500).json({ error: err?.message || 'Failed to verify payment.' });
   }
 };
-
