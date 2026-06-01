@@ -18,14 +18,7 @@ require('dotenv').config({ path: require('path').resolve(__dirname, '../.env.loc
 
 const path = require('path');
 
-function normalizePrivateKey(rawKey) {
-  if (!rawKey) return rawKey;
-  const unescaped = rawKey.replace(/\\n/g, '\n');
-  if (unescaped.startsWith('"') && unescaped.endsWith('"')) {
-    return unescaped.slice(1, -1);
-  }
-  return unescaped;
-}
+const { normalizePrivateKey } = require('../lib/normalizePrivateKey');
 
 function isCloudinaryUrl(url) {
   return typeof url === 'string' && url.includes('res.cloudinary.com');

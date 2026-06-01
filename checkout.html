@@ -4,8 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Checkout | Mair. | Hand-Painted Wearable Art</title>
-    <meta name="description" content="Complete your purchase of hand-painted wearable art from Mair.">
+    <title>Checkout | Mair Store — Handcrafted Rings, Jewellery & Clothing</title>
+    <meta name="description" content="Secure checkout at Mair Store — handcrafted rings, jewellery and clothing.">
+    <link rel="canonical" href="https://www.mairstore.com/checkout">
+    <meta property="og:url" content="https://www.mairstore.com/checkout">
+    <script src="seo.js"></script>
 
     <!-- Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -463,6 +466,16 @@
                 formError.classList.add('hidden');
             }
 
+            function clearAllErrors() {
+                hideError();
+                const t = document.getElementById('toast');
+                if (t) {
+                    t.textContent = '';
+                    t.classList.remove('show');
+                    t.className = 'toast';
+                }
+            }
+
             function setBtnLoading(loading) {
                 payBtn.disabled = loading;
                 if (loading) {
@@ -695,7 +708,7 @@
                 e.preventDefault();
 
                 // Every new payment attempt starts with a clean error state.
-                hideError();
+                clearAllErrors();
 
                 // Auth check
                 if (!currentUser) {

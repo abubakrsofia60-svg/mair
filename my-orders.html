@@ -4,7 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Orders | Mair.</title>
+    <title>My Orders | Mair Store</title>
+    <meta name="description" content="View your Mair Store orders — handcrafted rings, jewellery and clothing.">
+    <link rel="canonical" href="https://www.mairstore.com/my-orders">
+    <script src="seo.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -231,9 +234,9 @@
                     });
             }
 
-            // Match checkout.html readiness pattern: poll until Firebase helper is available.
+            // Match checkout.html: poll until window.MairFirebase is ready before Firestore queries.
             var _fbPoll = setInterval(function () {
-                if (window.MairFirebase && typeof window.MairFirebase.onAuthStateChanged === 'function') {
+                if (window.MairFirebase) {
                     clearInterval(_fbPoll);
                     window.MairFirebase.onAuthStateChanged(handleAuthAndLoadOrders);
                 }

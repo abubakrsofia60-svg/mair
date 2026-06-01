@@ -1,10 +1,19 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-mair-seo-defer="true">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product | Mair. | Hand-Painted Wearable Art</title>
+    <title>Mair Store | Handcrafted Rings, Jewellery & Clothing</title>
+    <meta name="description" content="Shop handcrafted rings, jewellery and clothing at Mair Store.">
+    <link rel="canonical" href="https://www.mairstore.com/product">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mair Store">
+    <meta property="og:title" content="Mair Store | Handcrafted Rings, Jewellery & Clothing">
+    <meta property="og:description" content="Shop handcrafted rings, jewellery and clothing at Mair Store.">
+    <meta property="og:url" content="https://www.mairstore.com/product">
+    <meta property="og:image" content="https://raw.githubusercontent.com/abubakrsofia60-svg/mair/main/assets/logo.png">
+    <script src="seo.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -405,7 +414,11 @@
 
             document.getElementById('product-image').src = currentProduct.image || currentProduct.cover || '';
             document.getElementById('product-image').alt = currentProduct.title;
-            document.title = `${currentProduct.title} | Mair.`;
+            if (window.MairSeo && typeof window.MairSeo.applyProduct === 'function') {
+                window.MairSeo.applyProduct(currentProduct);
+            } else {
+                document.title = `${currentProduct.title} | Mair Store`;
+            }
 
             // Price & Size
             const priceNum = Number(currentProduct.price);

@@ -3,14 +3,8 @@ import admin from 'firebase-admin';
 function normalizePrivateKey(rawKey) {
   if (!rawKey) return rawKey;
   return String(rawKey)
-    .trim()
-    .replace(/^"(.*)"$/s, '$1')
-    .replace(/\\\\r\\\\n/g, '\n')
-    .replace(/\\\\n/g, '\n')
-    .replace(/\\r\\n/g, '\n')
-    .replace(/\\n/g, '\n')
-    .replace(/\r/g, '')
-    .trim();
+    .replace(/^["']|["']$/g, '')
+    .replace(/\\n/g, '\n');
 }
 
 function ensureAdminApp() {

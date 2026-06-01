@@ -1,17 +1,5 @@
 const admin = require('firebase-admin');
-
-function normalizePrivateKey(rawKey) {
-  if (!rawKey) return rawKey;
-  return String(rawKey)
-    .trim()
-    .replace(/^"(.*)"$/s, '$1')
-    .replace(/\\\\r\\\\n/g, '\n')
-    .replace(/\\\\n/g, '\n')
-    .replace(/\\r\\n/g, '\n')
-    .replace(/\\n/g, '\n')
-    .replace(/\r/g, '')
-    .trim();
-}
+const { normalizePrivateKey } = require('../lib/normalizePrivateKey');
 
 function parseServiceAccountJson(raw) {
   if (!raw) return null;
