@@ -660,6 +660,25 @@
                         return;
                     }
 
+                    var settled = false;
+
+                    function onPaymentSuccess(response) {
+                        if (settled) return;
+                        settled = true;
+                        clearAllErrors();
+                        resolve({
+                            razorpay_payment_id: response.razorpay_payment_id,
+                            razorpay_order_id: response.razorpay_order_id || null,
+                            razorpay_signature: response.razorpay_signature || null,
+                        });
+                    }
+
+                    function onModalDismissed() {
+                        if (settled) return;
+                        settled = true;
+                        reject(new Error('DISMISSED'));
+                    }
+
                     const options = {
                         key: orderPayload.key_id,
                         amount: orderPayload.amount,
@@ -681,23 +700,22 @@
                             wallet: true,
                         },
                         handler: function (response) {
-                            // Payment successful — Razorpay calls this with payment_id, order_id, signature
-                            resolve({
-                                razorpay_payment_id: response.razorpay_payment_id,
-                                razorpay_order_id: response.razorpay_order_id || null,
-                                razorpay_signature: response.razorpay_signature || null,
-                            });
+                            onPaymentSuccess(response);
                         },
                         modal: {
                             ondismiss: function () {
-                                reject(new Error('DISMISSED'));
+                                onModalDismissed();
                             },
                         },
                     };
 
                     const rzp = new Razorpay(options);
                     rzp.on('payment.failed', function (resp) {
-                        reject(new Error(resp.error.description || 'Payment failed. Please try again.'));
+                        var msg = (resp.error && resp.error.description)
+                            ? resp.error.description
+                            : 'Payment failed. Please try again.';
+                        showError(msg);
+                        showToast(msg, 'error');
                     });
                     rzp.open();
                 });
