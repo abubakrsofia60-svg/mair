@@ -99,10 +99,36 @@ const firebaseConfig = {
                 currentUser() { return auth.currentUser; },
                 /** Subscribe to auth state changes */
                 onAuthStateChanged(cb) { return auth.onAuthStateChanged(cb); },
+                /** Assign next sequential order number (transaction + count fallback). */
+                async getNextOrderNumber() {
+                    const counterRef = db.collection('metadata').doc('orderCounter');
+                    try {
+                        return await db.runTransaction(async (transaction) => {
+                            const counterDoc = await transaction.get(counterRef);
+                            const current = counterDoc.exists
+                                ? Number(counterDoc.data().count) || 0
+                                : 0;
+                            const next = current + 1;
+                            transaction.set(counterRef, { count: next }, { merge: true });
+                            return next;
+                        });
+                    } catch (err) {
+                        console.warn(
+                            '[MairFirebase] orderCounter transaction failed, using order count fallback:',
+                            err
+                        );
+                        const snap = await db.collection('orders').get();
+                        return snap.size + 1;
+                    }
+                },
                 /** Save an order document to Firestore */
                 async saveOrder(orderData) {
+                    const orderNumber = await window.MairFirebase.getNextOrderNumber();
                     return db.collection('orders').add({
                         ...orderData,
+                        orderNumber,
+                        status: orderData.status || 'pending',
+                        trackingLink: orderData.trackingLink || '',
                         createdAt: firebase.firestore.FieldValue.serverTimestamp(),
                     });
                 },

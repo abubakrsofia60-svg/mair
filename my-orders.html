@@ -39,6 +39,46 @@
         .hover-fade:hover {
             opacity: 0.7;
         }
+
+        .status-badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            border-radius: 2px;
+        }
+
+        .status-pending {
+            border: 1px solid #b8956a;
+            color: #b8956a;
+        }
+
+        .status-shipped {
+            border: 1px solid #d4b5a8;
+            color: #d4b5a8;
+        }
+
+        .status-delivered {
+            border: 1px solid #7ecda0;
+            color: #7ecda0;
+        }
+
+        .status-cancelled {
+            border: 1px solid #c4938a;
+            color: #c4938a;
+        }
+
+        .track-link {
+            color: #d4b5a8;
+            text-decoration: underline;
+            font-size: 0.875rem;
+        }
+
+        .track-link:hover {
+            color: #f5f5f0;
+        }
     </style>
 </head>
 
@@ -85,7 +125,7 @@
 
     <main class="pt-28 md:pt-36 pb-20 px-4 md:px-6 max-w-6xl mx-auto">
         <h1 class="heading-serif text-4xl md:text-5xl font-bold mb-2">My Orders</h1>
-        <p class="text-muted mb-8">Your orders are shown from most recent to oldest.</p>
+        <p class="text-muted mb-8">Your orders are shown from most recent to oldest. Status updates appear automatically.</p>
         <div id="orders-error"
             class="hidden bg-red-950/50 border border-red-900 text-red-300 text-sm px-4 py-3 rounded mb-6"></div>
         <div id="orders-loading" class="text-sm text-gray-400">Loading your orders...</div>
@@ -103,12 +143,31 @@
             const emptyEl = document.getElementById('orders-empty');
             const listEl = document.getElementById('orders-list');
             const errorEl = document.getElementById('orders-error');
+            let ordersUnsubscribe = null;
+
+            function parseTimestamp(createdAt) {
+                if (!createdAt) return null;
+                if (typeof createdAt.toDate === 'function') {
+                    try { return createdAt.toDate(); } catch (e) {}
+                }
+                if (createdAt instanceof Date && !isNaN(createdAt.getTime())) return createdAt;
+                if (typeof createdAt === 'number') {
+                    const d = new Date(createdAt);
+                    return isNaN(d.getTime()) ? null : d;
+                }
+                if (typeof createdAt === 'string') {
+                    const d = new Date(createdAt);
+                    return isNaN(d.getTime()) ? null : d;
+                }
+                if (createdAt.seconds != null) return new Date(createdAt.seconds * 1000);
+                if (createdAt._seconds != null) return new Date(createdAt._seconds * 1000);
+                return null;
+            }
 
             function formatDate(createdAt) {
+                const dateObj = parseTimestamp(createdAt);
+                if (!dateObj) return 'Date unavailable';
                 try {
-                    if (!createdAt) return 'Date unavailable';
-                    const dateObj = typeof createdAt.toDate === 'function' ? createdAt.toDate() : new Date(createdAt);
-                    if (!(dateObj instanceof Date) || isNaN(dateObj.getTime())) return 'Date unavailable';
                     return new Intl.DateTimeFormat('en-IN', {
                         day: '2-digit',
                         month: 'short',
@@ -127,7 +186,47 @@
                 return '₹' + n.toFixed(2);
             }
 
+            function normStatus(status) {
+                if (status === 'paid') return 'pending';
+                return status || 'pending';
+            }
+
+            function statusLabel(status) {
+                const s = normStatus(status);
+                const labels = {
+                    pending: 'Pending',
+                    shipped: 'Shipped',
+                    delivered: 'Delivered',
+                    cancelled: 'Cancelled'
+                };
+                return labels[s] || (s.charAt(0).toUpperCase() + s.slice(1));
+            }
+
+            function orderLabel(order) {
+                if (order.orderNumber != null && order.orderNumber !== '') {
+                    return '#' + order.orderNumber;
+                }
+                return '#' + String(order.id || '').slice(-6).toUpperCase();
+            }
+
+            function trackingHref(link) {
+                const t = String(link || '').trim();
+                if (!t) return '';
+                return /^https?:\/\//i.test(t) ? t : 'https://' + t;
+            }
+
+            function escHtml(str) {
+                return String(str || '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;');
+            }
+
             function renderOrders(orders) {
+                listEl.innerHTML = '';
+                emptyEl.classList.add('hidden');
+
                 if (!orders.length) {
                     emptyEl.classList.remove('hidden');
                     return;
@@ -135,29 +234,45 @@
 
                 listEl.innerHTML = orders.map(function (order) {
                     const items = Array.isArray(order.items) ? order.items : [];
+                    const status = normStatus(order.status);
                     const itemsHtml = items.map(function (item) {
                         const qty = Number(item.quantity || 1);
                         const name = item.name || 'Item';
-                        return '<li class="text-sm text-gray-200">' + name + ' x ' + qty + '</li>';
+                        return '<li class="text-sm text-gray-200">' + escHtml(name) + ' x ' + qty + '</li>';
                     }).join('');
 
+                    let trackingHtml = '';
+                    if (order.trackingLink && String(order.trackingLink).trim()) {
+                        const href = escHtml(trackingHref(order.trackingLink));
+                        trackingHtml = [
+                            '<div class="mt-4 pt-4 border-t border-gray-800">',
+                            '<p class="text-xs uppercase tracking-widest text-gray-500 mb-2">Tracking</p>',
+                            '<a class="track-link" href="', href, '" target="_blank" rel="noopener noreferrer">',
+                            'Track your shipment</a>',
+                            '</div>'
+                        ].join('');
+                    }
+
                     return [
-                        '<article class="border border-gray-800 bg-[#141414] rounded p-5 md:p-6">',
+                        '<article class="border border-gray-800 bg-[#141414] rounded p-5 md:p-6" data-order-id="',
+                        escHtml(order.id), '">',
                         '<div class="flex flex-col md:flex-row md:items-start md:justify-between gap-3 mb-4">',
                         '<div>',
-                        '<p class="text-xs uppercase tracking-widest text-gray-500 mb-1">Order ID</p>',
-                        '<p class="text-sm md:text-base font-semibold break-all">' + (order.id || 'Unavailable') + '</p>',
+                        '<p class="text-xs uppercase tracking-widest text-gray-500 mb-1">Order</p>',
+                        '<p class="text-sm md:text-base font-semibold">', escHtml(orderLabel(order)), '</p>',
                         '</div>',
-                        '<div class="text-left md:text-right">',
-                        '<p class="text-xs uppercase tracking-widest text-gray-500 mb-1">Date</p>',
-                        '<p class="text-sm text-gray-200">' + formatDate(order.createdAt) + '</p>',
+                        '<div class="flex flex-col items-start md:items-end gap-2">',
+                        '<span class="status-badge status-', escHtml(status), '">',
+                        escHtml(statusLabel(order.status)), '</span>',
+                        '<p class="text-xs text-gray-500">', formatDate(order.createdAt), '</p>',
                         '</div>',
                         '</div>',
-                        '<ul class="space-y-1 border-t border-gray-800 pt-4 mb-4">' + itemsHtml + '</ul>',
+                        '<ul class="space-y-1 border-t border-gray-800 pt-4 mb-4">', itemsHtml, '</ul>',
                         '<div class="border-t border-gray-800 pt-4 flex items-center justify-between">',
                         '<p class="text-xs uppercase tracking-widest text-gray-500">Total Amount</p>',
-                        '<p class="heading-serif text-2xl font-bold">' + formatINR(order.total) + '</p>',
+                        '<p class="heading-serif text-2xl font-bold">', formatINR(order.total), '</p>',
                         '</div>',
+                        trackingHtml,
                         '</article>'
                     ].join('');
                 }).join('');
@@ -177,11 +292,26 @@
                 return fb.db.collection(ORDERS_COLLECTION);
             }
 
-            function sortOrdersNewestFirst(docs) {
-                return docs.sort(function (a, b) {
-                    const aTime = a.createdAt && typeof a.createdAt.toMillis === 'function' ? a.createdAt.toMillis() : 0;
-                    const bTime = b.createdAt && typeof b.createdAt.toMillis === 'function' ? b.createdAt.toMillis() : 0;
-                    return bTime - aTime;
+            function docToOrder(doc) {
+                const data = doc.data() || {};
+                return {
+                    id: doc.id,
+                    orderNumber: data.orderNumber,
+                    createdAt: data.createdAt || null,
+                    items: data.items || [],
+                    total: data.total || 0,
+                    status: data.status || 'pending',
+                    trackingLink: data.trackingLink || ''
+                };
+            }
+
+            function sortOrdersNewestFirst(orders) {
+                return orders.sort(function (a, b) {
+                    const aTime = parseTimestamp(a.createdAt);
+                    const bTime = parseTimestamp(b.createdAt);
+                    const aMs = aTime ? aTime.getTime() : 0;
+                    const bMs = bTime ? bTime.getTime() : 0;
+                    return bMs - aMs;
                 });
             }
 
@@ -189,58 +319,46 @@
                 window.location.href = 'login.html?redirect=' + encodeURIComponent('my-orders.html');
             }
 
+            function stopOrdersListener() {
+                if (ordersUnsubscribe) {
+                    ordersUnsubscribe();
+                    ordersUnsubscribe = null;
+                }
+            }
+
             function handleAuthAndLoadOrders(user) {
-                    console.log('[MyOrders] Auth state changed:', user ? {
-                        uid: user.uid,
-                        email: user.email || null,
-                        displayName: user.displayName || null
-                    } : null);
+                stopOrdersListener();
 
-                    if (!user) {
-                        console.log('[MyOrders] No authenticated user. Redirecting to login.');
-                        redirectToLogin();
-                        return;
-                    }
+                if (!user) {
+                    redirectToLogin();
+                    return;
+                }
 
-                    const query = getOrdersCollection(window.MairFirebase).where(USER_ID_FIELD, '==', user.uid);
-                    console.log('[MyOrders] Running Firestore query:', {
-                        collection: ORDERS_COLLECTION,
-                        where: [USER_ID_FIELD, '==', user.uid]
-                    });
+                const query = getOrdersCollection(window.MairFirebase).where(USER_ID_FIELD, '==', user.uid);
 
-                    query.get().then(function (snapshot) {
-                        console.log('[MyOrders] Query completed:', {
-                            count: snapshot.size,
-                            docIds: snapshot.docs.map(function (d) { return d.id; })
-                        });
-
-                        const orders = snapshot.docs.map(function (doc) {
-                            const data = doc.data() || {};
-                            return {
-                                id: doc.id,
-                                createdAt: data.createdAt || null,
-                                items: data.items || [],
-                                total: data.total || 0
-                            };
-                        });
-                        console.log('[MyOrders] Parsed order docs:', orders);
+                ordersUnsubscribe = query.onSnapshot(
+                    function (snapshot) {
+                        const orders = snapshot.docs.map(docToOrder);
                         const sortedOrders = sortOrdersNewestFirst(orders);
                         hideStatus();
                         renderOrders(sortedOrders);
-                    }).catch(function (err) {
+                    },
+                    function (err) {
                         console.error('[MyOrders] Failed to load orders:', err);
                         hideStatus();
                         showError('Could not load your orders right now. Please try again.');
-                    });
+                    }
+                );
             }
 
-            // Match checkout.html: poll until window.MairFirebase is ready before Firestore queries.
             var _fbPoll = setInterval(function () {
                 if (window.MairFirebase) {
                     clearInterval(_fbPoll);
                     window.MairFirebase.onAuthStateChanged(handleAuthAndLoadOrders);
                 }
             }, 100);
+
+            window.addEventListener('beforeunload', stopOrdersListener);
 
             const mobileMenuBtn = document.getElementById('mobile-menu-btn');
             const mobileMenu = document.getElementById('mobile-menu');

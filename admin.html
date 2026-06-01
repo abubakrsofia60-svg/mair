@@ -90,6 +90,9 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
 
 .ssel{background:var(--graphite);border:1px solid var(--border);padding:5px 9px;color:var(--cream);font-size:11px;font-family:'Jost',sans-serif;cursor:pointer;outline:none;}
 .ssel:focus{border-color:var(--rose);}
+.track-inp{background:var(--graphite);border:1px solid var(--border);padding:5px 8px;color:var(--cream);font-family:'Jost',sans-serif;font-size:11px;outline:none;width:min(160px,100%);min-width:100px;}
+.track-inp:focus{border-color:var(--rose);}
+.track-cell{display:flex;flex-direction:column;gap:6px;min-width:140px;}
 .btn-g{background:none;border:1px solid var(--border);color:var(--mauve);font-family:'Cinzel',serif;font-size:9px;letter-spacing:.2em;padding:6px 12px;cursor:pointer;transition:all .15s;}
 .btn-g:hover{border-color:var(--cream);color:var(--cream);}
 
@@ -309,7 +312,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
     <button class="chip" onclick="filterOrders('cancelled',this)">Cancelled</button>
   </div>
   <div class="tw">
-    <div class="th"><h3>Orders</h3><input class="srch" type="text" placeholder="Search name or email…" oninput="searchOrders(this.value)"/></div>
+    <div class="th"><h3>Orders</h3><input class="srch" type="text" placeholder="Search order #, name or email…" oninput="searchOrders(this.value)"/></div>
     <div id="orders-body"></div>
   </div>
 </div>
@@ -710,25 +713,54 @@ function renderOrders(){
   const body=document.getElementById('orders-body');
   let data=allOrders;
   if(activeF!=='all')data=data.filter(o=>o.status===activeF);
-  if(searchQ){const q=searchQ.toLowerCase();data=data.filter(o=>(o.customerName||'').toLowerCase().includes(q)||(o.userEmail||'').toLowerCase().includes(q)||o.id.includes(q));}
+  if(searchQ){const q=searchQ.toLowerCase();data=data.filter(o=>(o.customerName||'').toLowerCase().includes(q)||(o.userEmail||'').toLowerCase().includes(q)||o.id.includes(q)||String(o.orderNumber||'').includes(q)||orderLabel(o).toLowerCase().includes(q));}
   if(!data.length){body.innerHTML=emp('No orders found');return;}
-  body.innerHTML=`<table><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th><th>Date</th><th>Actions</th></tr></thead><tbody>${data.map(o=>`
+  body.innerHTML=`<table><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th><th>Date</th><th>Tracking</th><th>Actions</th></tr></thead><tbody>${data.map(o=>{
+    const st=normStatus(o.status);
+    const oid=String(o.id||'').replace(/'/g,'\\\'');
+    return `
     <tr>
-      <td class="oid">#${o.id.slice(-6).toUpperCase()}</td>
+      <td class="oid">${esc(orderLabel(o))}</td>
       <td><div style="font-weight:500">${esc(o.customerName||'—')}</div><div style="font-size:11px;color:var(--mauve)">${esc(o.userEmail||'')}</div></td>
       <td style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold)">₹${(o.total||0).toLocaleString('en-IN')}</td>
-      <td><span class="badge badge-${o.status||'pending'}">${o.status||'pending'}</span></td>
+      <td><span class="badge badge-${st}">${statusLabel(st)}</span></td>
       <td style="font-size:11px;color:var(--mauve)">${fmtDate(o.createdAt)}</td>
-      <td><div style="display:flex;gap:6px;align-items:center">
-        <select class="ssel" onchange="updStatus('${o.id}',this.value)">
-          <option value="pending" ${o.status==='pending'?'selected':''}>Pending</option>
-          <option value="shipped" ${o.status==='shipped'?'selected':''}>Shipped</option>
-          <option value="delivered" ${o.status==='delivered'?'selected':''}>Delivered</option>
-          <option value="cancelled" ${o.status==='cancelled'?'selected':''}>Cancelled</option>
-        </select>
-        <button class="btn-g" onclick="viewOrder('${o.id}')">View</button>
+      <td><div class="track-cell">
+        <input class="track-inp" type="text" id="track-${o.id}" value="${esc(o.trackingLink||'')}" placeholder="Tracking URL or #"/>
+        <button class="btn-g" type="button" onclick="saveTracking('${oid}')">Save tracking</button>
       </div></td>
-    </tr>`).join('')}</tbody></table>`;
+      <td><div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
+        <select class="ssel" onchange="updStatus('${oid}',this.value)">
+          <option value="pending" ${st==='pending'?'selected':''}>Pending</option>
+          <option value="shipped" ${st==='shipped'?'selected':''}>Shipped</option>
+          <option value="delivered" ${st==='delivered'?'selected':''}>Delivered</option>
+          <option value="cancelled" ${st==='cancelled'?'selected':''}>Cancelled</option>
+        </select>
+        <button class="btn-g" onclick="viewOrder('${oid}')">View</button>
+      </div></td>
+    </tr>`;}).join('')}</tbody></table>`;
+}
+function orderLabel(o){
+  if(o&&o.orderNumber!=null&&o.orderNumber!=='')return '#'+o.orderNumber;
+  return '#'+String(o.id||'').slice(-6).toUpperCase();
+}
+function normStatus(s){return s==='paid'?'pending':(s||'pending');}
+function statusLabel(s){return{pending:'Pending',shipped:'Shipped',delivered:'Delivered',cancelled:'Cancelled'}[s]||(s?s.charAt(0).toUpperCase()+s.slice(1):'Pending');}
+async function saveTracking(id){
+  const inp=document.getElementById('track-'+id)||document.querySelector('[id="track-'+id+'"]');
+  if(!inp)return;
+  const trackingLink=inp.value.trim();
+  try{
+    const res=await fetch('/api/admin-order-status',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({id,trackingLink})
+    });
+    const payload=await res.json().catch(()=>({}));
+    if(!res.ok) throw new Error(payload.error||'Update failed');
+    const o=allOrders.find(x=>x.id===id);if(o)o.trackingLink=trackingLink;
+    toast('Tracking saved','ok');
+  }catch(e){toast('Tracking save failed','err');}
 }
 async function updStatus(id,status){
   try{
@@ -739,7 +771,7 @@ async function updStatus(id,status){
     });
     const payload=await res.json().catch(()=>({}));
     if(!res.ok) throw new Error(payload.error||'Update failed');
-    const o=allOrders.find(x=>x.id===id);if(o)o.status=status;renderOrders();upBadges();renderDash();toast('Status → '+status,'ok');
+    const o=allOrders.find(x=>x.id===id);if(o)o.status=status;renderOrders();upBadges();renderDash();toast('Status → '+statusLabel(status),'ok');
   }
   catch(e){toast('Update failed','err');}
 }
@@ -747,13 +779,16 @@ function filterOrders(f,btn){activeF=f;document.querySelectorAll('.chip').forEac
 function searchOrders(q){searchQ=q;renderOrders();}
 function viewOrder(id){
   const o=allOrders.find(x=>x.id===id);if(!o)return;
-  const a=o.shippingAddress||{},items=o.items||[];
+  const a=o.shippingAddress||{},items=o.items||[],st=normStatus(o.status);
+  const track=o.trackingLink?`<a href="${esc(trackingHref(o.trackingLink))}" target="_blank" rel="noopener" style="color:var(--blush);word-break:break-all">${esc(o.trackingLink)}</a>`:'—';
   document.getElementById('om-body').innerHTML=`
     <div class="dg">
+      <div class="db"><div class="lbl">Order</div><div class="val">${esc(orderLabel(o))}</div></div>
       <div class="db"><div class="lbl">Customer</div><div class="val">${esc(o.customerName||'—')}</div></div>
       <div class="db"><div class="lbl">Email</div><div class="val" style="font-size:12px;word-break:break-all">${esc(o.userEmail||'—')}</div></div>
       <div class="db"><div class="lbl">Phone</div><div class="val">${esc(o.phone||'—')}</div></div>
-      <div class="db"><div class="lbl">Status</div><div class="val"><span class="badge badge-${o.status||'pending'}">${o.status||'pending'}</span></div></div>
+      <div class="db"><div class="lbl">Status</div><div class="val"><span class="badge badge-${st}">${statusLabel(st)}</span></div></div>
+      <div class="db"><div class="lbl">Tracking</div><div class="val">${track}</div></div>
       <div class="db"><div class="lbl">Total</div><div class="val" style="font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--gold)">₹${(o.total||0).toLocaleString('en-IN')}</div></div>
       <div class="db"><div class="lbl">Date</div><div class="val">${fmtDate(o.createdAt)}</div></div>
       <div class="db df"><div class="lbl">Address</div><div class="val">${[a.address,a.city,a.zip,a.country].filter(Boolean).join(', ')||'—'}</div></div>
@@ -859,14 +894,21 @@ function renderDash(){
   document.getElementById('s-prod').textContent=adminProds.length+staticProds.length;
   const recent=allOrders.slice(0,5),body=document.getElementById('dash-orders');
   if(!recent.length){body.innerHTML=emp('No orders yet');return;}
-  body.innerHTML=`<table><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th><th>Date</th></tr></thead><tbody>${recent.map(o=>`
+  body.innerHTML=`<table><thead><tr><th>Order</th><th>Customer</th><th>Total</th><th>Status</th><th>Date</th></tr></thead><tbody>${recent.map(o=>{
+    const st=normStatus(o.status);
+    return `
     <tr style="cursor:pointer" onclick="viewOrder('${o.id}')">
-      <td class="oid">#${o.id.slice(-6).toUpperCase()}</td>
+      <td class="oid">${esc(orderLabel(o))}</td>
       <td>${esc(o.customerName||'—')}</td>
       <td style="font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold)">₹${(o.total||0).toLocaleString('en-IN')}</td>
-      <td><span class="badge badge-${o.status||'pending'}">${o.status||'pending'}</span></td>
+      <td><span class="badge badge-${st}">${statusLabel(st)}</span></td>
       <td style="font-size:11px;color:var(--mauve)">${fmtDate(o.createdAt)}</td>
-    </tr>`).join('')}</tbody></table>`;
+    </tr>`;}).join('')}</tbody></table>`;
+}
+function trackingHref(link){
+  const t=String(link||'').trim();
+  if(!t)return '#';
+  return /^https?:\/\//i.test(t)?t:'https://'+t;
 }
 function upBadges(){
   const p=allOrders.filter(o=>o.status==='pending').length,pb=document.getElementById('pb');
@@ -885,7 +927,21 @@ function showPage(id,btn){
 
 // UTILS
 function setDate(){document.getElementById('dash-date')&&(document.getElementById('dash-date').textContent=new Date().toLocaleDateString('en-IN',{weekday:'long',year:'numeric',month:'long',day:'numeric'}));}
-function fmtDate(ts){if(!ts)return'—';const d=ts.toDate?ts.toDate():new Date(ts);return d.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'});}
+function parseTimestamp(ts){
+  if(!ts)return null;
+  if(typeof ts.toDate==='function'){try{return ts.toDate();}catch(e){}}
+  if(ts instanceof Date&&!isNaN(ts.getTime()))return ts;
+  if(typeof ts==='number'){const d=new Date(ts);return isNaN(d.getTime())?null:d;}
+  if(typeof ts==='string'){const d=new Date(ts);return isNaN(d.getTime())?null:d;}
+  if(ts.seconds!=null){return new Date(ts.seconds*1000);}
+  if(ts._seconds!=null){return new Date(ts._seconds*1000);}
+  return null;
+}
+function fmtDate(ts){
+  const d=parseTimestamp(ts);
+  if(!d||isNaN(d.getTime()))return'—';
+  return d.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+}
 function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function ldr(){return`<div class="loader"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>`;}
 function emp(m){return`<div class="empty"><p>${m}</p></div>`;}
