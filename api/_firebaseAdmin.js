@@ -1,5 +1,8 @@
 const admin = require('firebase-admin');
-const { normalizePrivateKey } = require('../lib/normalizePrivateKey');
+const {
+  normalizePrivateKey,
+  logPrivateKeyPrefix,
+} = require('../lib/normalizePrivateKey');
 
 function parseServiceAccountJson(raw) {
   if (!raw) return null;
@@ -15,10 +18,12 @@ function parseServiceAccountJson(raw) {
     try {
       const parsed = JSON.parse(c);
       if (parsed && parsed.project_id && parsed.client_email && parsed.private_key) {
+        const privateKey = normalizePrivateKey(parsed.private_key);
+        logPrivateKeyPrefix(privateKey, 'api (FIREBASE_SERVICE_ACCOUNT_JSON)');
         return {
           projectId: parsed.project_id,
           clientEmail: parsed.client_email,
-          privateKey: normalizePrivateKey(parsed.private_key),
+          privateKey,
         };
       }
     } catch (e) {}
@@ -32,10 +37,15 @@ function getServiceAccountFromEnv() {
     parseServiceAccountJson(process.env.FIREBASE_SERVICE_ACCOUNT);
   if (jsonAccount) return jsonAccount;
 
+  const privateKey = normalizePrivateKey(
+    process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY
+  );
+  logPrivateKeyPrefix(privateKey, 'api (FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY)');
+
   return {
     projectId: process.env.FIREBASE_SERVICE_ACCOUNT_PROJECT_ID,
     clientEmail: process.env.FIREBASE_SERVICE_ACCOUNT_CLIENT_EMAIL,
-    privateKey: normalizePrivateKey(process.env.FIREBASE_SERVICE_ACCOUNT_PRIVATE_KEY),
+    privateKey,
   };
 }
 
@@ -49,15 +59,17 @@ function ensureAdminApp() {
     );
   }
 
-  admin.initializeApp({
-    credential: admin.credential.cert({
-      projectId,
-      clientEmail,
-      privateKey,
-    }),
-  });
+  if (!admin.apps.length) {
+    admin.initializeApp({
+      credential: admin.credential.cert({
+        projectId,
+        clientEmail,
+        privateKey,
+      }),
+    });
+  }
+
   return admin;
 }
 
-module.exports = { admin, ensureAdminApp, normalizePrivateKey };
-
+module.exports = { admin, ensureAdminApp, normalizePrivateKey, logPrivateKeyPrefix };
