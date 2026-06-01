@@ -1,5 +1,6 @@
 const crypto = require('crypto');
 const { admin, ensureAdminApp } = require('./_firebaseAdmin');
+const { getRazorpayKeySecret } = require('../lib/razorpayEnv');
 
 async function getNextOrderNumber(db) {
   const counterRef = db.collection('metadata').doc('orderCounter');
@@ -57,9 +58,9 @@ module.exports = async (req, res) => {
       return res.status(400).json({ error: 'Missing required payment fields.' });
     }
 
-    const keySecret = process.env.RAZORPAY_KEY_SECRET;
+    const keySecret = getRazorpayKeySecret();
     if (!keySecret) {
-      return res.status(500).json({ error: 'Razorpay secret is not configured.' });
+      return res.status(500).json({ error: 'Razorpay secret is not configured. Set RAZORPAY_KEY_SECRET.' });
     }
 
     const expected = crypto

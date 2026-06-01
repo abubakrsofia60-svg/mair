@@ -1,8 +1,9 @@
 const Razorpay = require('razorpay');
+const { getRazorpayKeyId, getRazorpayKeySecret } = require('../lib/razorpayEnv');
 
 function getRazorpayClient() {
-  const keyId = process.env.RAZORPAY_KEY_ID;
-  const keySecret = process.env.RAZORPAY_KEY_SECRET;
+  const keyId = getRazorpayKeyId();
+  const keySecret = getRazorpayKeySecret();
 
   if (!keyId || !keySecret) {
     throw new Error('Razorpay env missing. Set RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET.');
@@ -54,4 +55,3 @@ module.exports = async (req, res) => {
     return res.status(500).json({ error: err?.description || err?.message || 'Failed to create order.' });
   }
 };
-
