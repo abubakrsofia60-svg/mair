@@ -56,12 +56,16 @@ const firebaseConfig = {
                 await loadScript(src);
             }
 
-            if (!firebase.apps.length) {
-                firebase.initializeApp(firebaseConfig);
+            // Ensure default app exists (named apps e.g. on shop.html must not block auth).
+            let app;
+            try {
+                app = firebase.app();
+            } catch (e) {
+                app = firebase.initializeApp(firebaseConfig);
             }
 
-            const auth = firebase.auth();
-            const db = firebase.firestore();
+            const auth = firebase.auth(app);
+            const db = firebase.firestore(app);
 
             // ── Auth helpers ────────────────────────────────────
             const googleProvider = new firebase.auth.GoogleAuthProvider();
