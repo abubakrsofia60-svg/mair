@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="google-site-verification" content="Uw6PxNWksg3xKVFiwGBPRntx-tkdEEZF_FPGTP1mtRI" />
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/abubakrsofia60-svg/mair/main/assets/logo.png">
+    <link rel="apple-touch-icon" href="https://raw.githubusercontent.com/abubakrsofia60-svg/mair/main/assets/logo.png">
     <title>Mair Store | Handcrafted Rings, Jewellery & Clothing</title>
     <meta name="description" content="Shop handcrafted rings, jewellery and clothing at Mair Store. Unique artisan rings, necklaces, apparel and wearable art — made in small batches.">
     <link rel="canonical" href="https://www.mairstore.com/">
@@ -124,7 +126,7 @@
 <body class="bg-black text-beige">
     <!-- Announcement Bar -->
     <div id="announce-bar" class="announce-bar w-full text-center py-2 px-4" style="background:var(--graphite);color:var(--blush);">
-        Free shipping on orders above ₹999 &nbsp;·&nbsp; Every piece is one-of-one, yours forever &nbsp;·&nbsp; Custom commissions: limited slots open
+        Every piece is one-of-one, yours forever &nbsp;·&nbsp; Custom commissions: limited slots open
     </div>
     <!-- Navbar -->
     <nav id="main-nav" class="fixed top-0 w-full z-50 bg-black/95 backdrop-blur-sm border-b border-gray-900">
@@ -361,7 +363,7 @@
                         <span class="heading-serif text-3xl font-bold text-beige">3</span>
                     </div>
                     <h3 class="heading-serif text-2xl font-bold mb-4">Yours Forever</h3>
-                    <p class="text-gray-400">Packed with care, shipped to you. No two pieces in the world are the same.</p>
+                    <p class="text-gray-400">Your custom wearable artwork is complete, carefully packed, and ready to make its way to you.</p>
                 </div>
             </div>
             <p class="text-center mt-12" style="color:var(--mauve);font-weight:300;font-size:14px;">Custom commissions take 2&ndash;4 weeks. We take 50% upfront and keep you in the loop throughout.</p>
@@ -542,10 +544,27 @@
         setInterval(() => goToSlide((currentSlide + 1) % slides.length), 5000);
 
         // Email signup
-        function handleEmailSignup(e) {
+        async function handleEmailSignup(e) {
             e.preventDefault();
-            document.getElementById('email-thanks').style.display = 'block';
-            document.getElementById('email-signup').value = '';
+            const thanks = document.getElementById('email-thanks');
+            const emailInput = document.getElementById('email-signup');
+            const email = emailInput.value.trim();
+            if (!email) return;
+            try {
+                if (window.MairFirebase && window.MairFirebase.db) {
+                    await window.MairFirebase.db.collection('waitlistSignups').add({
+                        email: email,
+                        source: 'home',
+                        joinedAt: firebase.firestore.FieldValue.serverTimestamp()
+                    });
+                }
+                thanks.style.display = 'block';
+                emailInput.value = '';
+            } catch (err) {
+                console.warn('[waitlist] home signup failed:', err);
+                thanks.textContent = 'Something went wrong. Please try again.';
+                thanks.style.display = 'block';
+            }
         }
 
         // Header spacing (announcement + fixed nav)

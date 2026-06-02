@@ -252,6 +252,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
   <button class="nl" onclick="showPage('users',this)"><span class="ic">◌</span>Users</button>
   <button class="nl" onclick="showPage('orders',this)"><span class="ic">◻</span>Orders<span class="nbadge" id="pb" style="display:none">0</span></button>
   <button class="nl" onclick="showPage('contacts',this)"><span class="ic">◁</span>Messages<span class="nbadge" id="cb" style="display:none">0</span></button>
+  <button class="nl" onclick="showPage('waitlist',this)"><span class="ic">◎</span>Waitlist Signups<span class="nbadge" id="wb" style="display:none">0</span></button>
   <div class="spacer"></div>
   <div class="uchip">
     <div class="av" id="uav">A</div>
@@ -326,6 +327,15 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
     <button class="chip" onclick="filterContacts('read',this)">Read</button>
   </div>
   <div class="cg" id="contacts-body"></div>
+</div>
+
+<!-- WAITLIST -->
+<div class="page" id="page-waitlist">
+  <div class="ph"><div><div class="ph-sub">Growth</div><h2>Waitlist Signups</h2></div><button class="btn-ic" onclick="loadWaitlist()">↻ Refresh</button></div>
+  <div class="tw">
+    <div class="th"><h3>Early Access Emails</h3></div>
+    <div id="waitlist-body"></div>
+  </div>
 </div>
 
 <!-- USERS -->
@@ -423,7 +433,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
 const ADMIN_EMAIL='wear.mair@gmail.com';
 firebase.initializeApp({apiKey:"AIzaSyAfip-f44oUeJqPYKN0lwv-RCTAxImjgWg",authDomain:"mair-website.firebaseapp.com",projectId:"mair-website",storageBucket:"mair-website.firebasestorage.app",messagingSenderId:"281825471767",appId:"1:281825471767:web:3650721418f9e33af5db52"});
 const auth=firebase.auth(),db=firebase.firestore();
-let allOrders=[],allContacts=[],allUsers=[],adminProds=[],staticProds=[],activeF='all',searchQ='',listingTab='all',editId=null,editIsStatic=false;
+let allOrders=[],allContacts=[],allWaitlist=[],allUsers=[],adminProds=[],staticProds=[],activeF='all',searchQ='',listingTab='all',editId=null,editIsStatic=false;
 const ORDERS_COLLECTION='orders';
 
 // AUTH
@@ -449,7 +459,7 @@ function ferr(c){return({'auth/wrong-password':'Incorrect password.','auth/user-
 document.getElementById('lp').addEventListener('keydown',e=>{if(e.key==='Enter')doLogin();});
 
 // LOAD
-async function loadAll(){await Promise.all([loadOrders(),loadContacts(),loadUsers(),loadAdminProds()]);loadStaticProds();renderDash();}
+async function loadAll(){await Promise.all([loadOrders(),loadContacts(),loadWaitlist(),loadUsers(),loadAdminProds()]);loadStaticProds();renderDash();}
 
 // STATIC PRODUCTS
 function loadStaticProds(){
@@ -858,6 +868,32 @@ async function deleteContact(id){
   }catch(e){toast('Delete failed: '+e.message,'err');}
 }
 
+// WAITLIST
+async function loadWaitlist(){
+  const body=document.getElementById('waitlist-body');
+  if(body) body.innerHTML=ldr();
+  try{
+    const snap=await db.collection('waitlistSignups').orderBy('joinedAt','desc').get();
+    allWaitlist=snap.docs.map(d=>({id:d.id,...d.data()}));
+    renderWaitlist();
+    upBadges();
+  }catch(e){
+    if(body) body.innerHTML=errS('Could not load waitlist signups: '+e.message);
+    console.error(e);
+  }
+}
+function renderWaitlist(){
+  const body=document.getElementById('waitlist-body');
+  if(!body) return;
+  if(!allWaitlist.length){body.innerHTML=emp('No waitlist signups yet');return;}
+  body.innerHTML=`<table><thead><tr><th>Email</th><th>Source</th><th>Joined</th></tr></thead><tbody>${allWaitlist.map(w=>`
+    <tr>
+      <td style="font-size:12px;color:var(--blush)">${esc(w.email||'—')}</td>
+      <td>${esc(w.source||'unknown')}</td>
+      <td style="font-size:11px;color:var(--mauve)">${fmtDate(w.joinedAt||w.createdAt)}</td>
+    </tr>`).join('')}</tbody></table>`;
+}
+
 // USERS
 async function loadUsers(){
   const body=document.getElementById('users-body');
@@ -915,6 +951,8 @@ function upBadges(){
   pb.textContent=p;pb.style.display=p?'inline-flex':'none';
   const unread=allContacts.filter(c=>!c.read).length,cb=document.getElementById('cb');
   cb.textContent=unread;cb.style.display=unread?'inline-flex':'none';
+  const wc=document.getElementById('wb');
+  if(wc){wc.textContent=allWaitlist.length;wc.style.display=allWaitlist.length?'inline-flex':'none';}
 }
 
 // NAV
