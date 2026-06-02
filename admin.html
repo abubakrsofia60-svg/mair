@@ -873,8 +873,10 @@ async function loadWaitlist(){
   const body=document.getElementById('waitlist-body');
   if(body) body.innerHTML=ldr();
   try{
-    const snap=await db.collection('waitlistSignups').orderBy('joinedAt','desc').get();
-    allWaitlist=snap.docs.map(d=>({id:d.id,...d.data()}));
+    const res=await fetch('/api/waitlist-signups');
+    const payload=await res.json().catch(()=>({}));
+    if(!res.ok) throw new Error(payload.error||'Could not load waitlist signups.');
+    allWaitlist=Array.isArray(payload.signups)?payload.signups:[];
     renderWaitlist();
     upBadges();
   }catch(e){
