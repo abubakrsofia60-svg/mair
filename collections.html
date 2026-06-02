@@ -277,16 +277,7 @@
   <p class="footer-copy">© 2026 mair. — No mass production. No restocks.</p>
 </footer>
 
-<!-- Firebase for drop list -->
-<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore-compat.js"></script>
 <script>
-(function(){
-  const cfg={apiKey:"AIzaSyAfip-f44oUeJqPYKN0lwv-RCTAxImjgWg",authDomain:"mair-website.firebaseapp.com",projectId:"mair-website",storageBucket:"mair-website.firebasestorage.app",messagingSenderId:"281825471767",appId:"1:281825471767:web:3650721418f9e33af5db52"};
-  try{if(!firebase.apps.find(a=>a.name==='cl'))firebase.initializeApp(cfg,'cl');}catch(e){}
-  window._clDb=firebase.app('cl').firestore();
-})();
-
 // COUNTDOWN — target 30 days from first visit (stored in sessionStorage)
 (function(){
   let target=sessionStorage.getItem('mairDropTarget');
@@ -312,13 +303,13 @@ async function joinDropList(e){
   if(!email){msg.textContent='Please enter a valid email.';msg.className='drop-msg err';return;}
   btn.disabled=true;btn.textContent='Joining…';msg.textContent='';
   try{
-    if(window._clDb){
-      await window._clDb.collection('waitlistSignups').add({
-        email,
-        source:'collections',
-        joinedAt:firebase.firestore.FieldValue.serverTimestamp()
-      });
-    }
+    const res=await fetch('/api/waitlist-signup',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email,source:'collections'})
+    });
+    const payload=await res.json().catch(()=>({}));
+    if(!res.ok) throw new Error(payload.error||'Could not save signup.');
     msg.textContent="You're on the list.";msg.className='drop-msg ok';
     document.getElementById('drop-email').value='';
   }catch(err){

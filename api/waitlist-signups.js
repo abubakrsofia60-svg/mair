@@ -8,12 +8,17 @@ module.exports = async (req, res) => {
   try {
     ensureAdminApp();
     const db = admin.firestore();
-    const snap = await db
+    const waitlistSnap = await db
       .collection('waitlistSignups')
       .orderBy('joinedAt', 'desc')
       .get();
+    const legacyDropSnap = await db
+      .collection('dropList')
+      .orderBy('joinedAt', 'desc')
+      .get()
+      .catch(() => null);
 
-    const signups = snap.docs.map((d) => {
+    const signups = waitlistSnap.docs.map((d) => {
       const data = d.data() || {};
       const joinedAt = data.joinedAt?.toDate
         ? data.joinedAt.toDate().toISOString()
@@ -25,6 +30,26 @@ module.exports = async (req, res) => {
         joinedAt,
       };
     });
+
+    if (legacyDropSnap && !legacyDropSnap.empty) {
+      legacyDropSnap.docs.forEach((d) => {
+        const data = d.data() || {};
+        const joinedAt = data.joinedAt?.toDate
+          ? data.joinedAt.toDate().toISOString()
+          : data.joinedAt || null;
+        signups.push({
+          id: d.id,
+          email: data.email || '',
+          source: data.source || 'collections-legacy',
+          joinedAt,
+        });
+      });
+      signups.sort((a, b) => {
+        const aTs = a.joinedAt ? new Date(a.joinedAt).getTime() : 0;
+        const bTs = b.joinedAt ? new Date(b.joinedAt).getTime() : 0;
+        return bTs - aTs;
+      });
+    }
 
     return res.status(200).json({ signups });
   } catch (err) {

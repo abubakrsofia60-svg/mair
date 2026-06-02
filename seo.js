@@ -42,6 +42,8 @@
     document.title = title;
     upsertMeta('name', 'description', description);
     upsertLink('canonical', pageUrl);
+    upsertLink('icon', SITE_URL + '/favicon.ico');
+    upsertLink('shortcut icon', SITE_URL + '/favicon.ico');
 
     upsertMeta('property', 'og:type', 'website');
     upsertMeta('property', 'og:site_name', 'Mair Store');

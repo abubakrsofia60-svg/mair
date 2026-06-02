@@ -551,13 +551,14 @@
             const email = emailInput.value.trim();
             if (!email) return;
             try {
-                if (window.MairFirebase && window.MairFirebase.db) {
-                    await window.MairFirebase.db.collection('waitlistSignups').add({
-                        email: email,
-                        source: 'home',
-                        joinedAt: firebase.firestore.FieldValue.serverTimestamp()
-                    });
-                }
+                const res = await fetch('/api/waitlist-signup', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email: email, source: 'home' })
+                });
+                const payload = await res.json().catch(function () { return {}; });
+                if (!res.ok) throw new Error(payload.error || 'Could not save signup.');
+                thanks.textContent = "You're in. We'll reach out when something new drops.";
                 thanks.style.display = 'block';
                 emailInput.value = '';
             } catch (err) {
