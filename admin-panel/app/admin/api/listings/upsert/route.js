@@ -51,7 +51,7 @@ export async function POST(req) {
     const payload = {
       name: String(name),
       price: Number(price),
-      category: category ? String(category) : 'other',
+      category: category ? (String(category) === 'apparel' ? 'clothing' : String(category)) : 'other',
       description: description ? String(description) : '',
       images: newUrls,
       image: newUrls[0] || '',

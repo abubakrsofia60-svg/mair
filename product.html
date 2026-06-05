@@ -95,16 +95,6 @@
             transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
         }
         .contact-modal.open { opacity: 1; visibility: visible; }
-        /* Ring Size Guide Modal */
-        .size-modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:200;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;}
-        .size-modal-overlay.open{opacity:1;visibility:visible;}
-        .size-modal{background:var(--charcoal);border:1px solid rgba(255,255,255,.08);max-width:520px;width:100%;padding:40px 36px;position:relative;font-family:'Jost',sans-serif;}
-        .size-modal h3{font-family:'Cinzel',serif;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--blush);margin-bottom:20px;}
-        .size-modal p{font-size:13px;color:var(--blush);line-height:1.8;margin-bottom:20px;font-weight:300;}
-        .size-modal table{width:100%;border-collapse:collapse;margin-bottom:20px;}
-        .size-modal th{font-family:'Cinzel',serif;font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:var(--mauve);text-align:left;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08);}
-        .size-modal td{font-size:12px;color:var(--cream);padding:10px 0;border-bottom:1px solid rgba(255,255,255,.04);}
-        .size-modal-close{position:absolute;top:16px;right:20px;background:none;border:none;color:var(--mauve);font-size:20px;cursor:pointer;line-height:1;padding:4px;}  .size-modal-close:hover{color:var(--cream);}
         #copy-notification { transition: opacity 0.3s ease-in-out; }
     </style>
     <script src="products_clustered.js"></script>
@@ -294,6 +284,7 @@
             </div>
             <img src="Mair%20Website%20ABUBAKAR/Size%20chart/ring-size-chart.jpg" alt="Ring Size Chart" class="w-full mb-4" onerror="this.src='Mair%20Website%20ABUBAKAR/Size%20chart/size-chart.jpg'">
             <p class="text-gray-400 text-sm" style="line-height:1.8;">Measure your finger circumference in cm. Full Finger Flame &amp; Med rings fit 6–8 cm. Full Finger Small rings fit 4–6 cm. For the best fit, measure at the end of the day when fingers are slightly larger.</p>
+            <p class="text-gray-400 text-sm mt-4" style="line-height:1.8;">Not sure about your size? <a href="contact.html" class="text-metallic hover-fade underline">Contact us</a> and we can help you get the best fit.</p>
         </div>
     </div>
 
@@ -477,19 +468,6 @@
                     cta.className = cartBtn.className;
                     cta.style.cssText = cartBtn.style.cssText.replace('rgba(245,240,235,0.3)', 'rgba(196,147,138,0.5)') + ';color:var(--blush);text-decoration:none;';
                     cartBtn.replaceWith(cta);
-                }
-            }
-            // Ring size guide button
-            if (currentProduct && window._RING_CATS && window._RING_CATS.has(currentProduct.category)) {
-                const actions = document.getElementById('product-actions');
-                if (actions && !document.getElementById('size-guide-btn')) {
-                    const btn = document.createElement('button');
-                    btn.id = 'size-guide-btn';
-                    btn.textContent = 'Ring Size Guide';
-                    btn.className = 'w-full font-label min-h-[44px] flex items-center justify-center';
-                    btn.style.cssText = 'background:transparent;color:var(--mauve);border:1px solid rgba(155,123,123,0.3);font-size:9px;letter-spacing:0.25em;padding:14px;cursor:pointer;';
-                    btn.onclick = () => document.getElementById('size-modal-overlay').classList.add('open');
-                    actions.appendChild(btn);
                 }
             }
         });
@@ -720,41 +698,6 @@
             });
         });
 
-    </script>
-
-    <!-- Ring Size Guide Modal -->
-    <div class="size-modal-overlay" id="size-modal-overlay" onclick="closeSizeGuide(event)">
-      <div class="size-modal" role="dialog" aria-modal="true" aria-label="Ring Size Guide">
-        <button class="size-modal-close" onclick="document.getElementById('size-modal-overlay').classList.remove('open')" aria-label="Close">×</button>
-        <h3>Ring Size Guide</h3>
-        <p>Wrap a thin strip of paper around your finger at the knuckle. Mark where it overlaps, then measure the length in millimetres. Use the table below to find your size.</p>
-        <table>
-          <thead>
-            <tr>
-              <th>Circumference (mm)</th>
-              <th>Finger Size</th>
-              <th>Fits</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>45 – 50 mm</td><td>XS</td><td>Pinky / Slim index</td></tr>
-            <tr><td>51 – 55 mm</td><td>S</td><td>Ring / Middle (slim)</td></tr>
-            <tr><td>56 – 60 mm</td><td>M</td><td>Index / Middle</td></tr>
-            <tr><td>61 – 65 mm</td><td>L</td><td>Middle / Thumb</td></tr>
-            <tr><td>66 – 72 mm</td><td>XL</td><td>Thumb / Wide bands</td></tr>
-          </tbody>
-        </table>
-        <p style="font-size:11px;color:var(--mauve);margin-bottom:0;">Full finger armour rings fit most fingers (4 – 8 cm). If you're between sizes or want a snug vs. loose fit, message us before ordering.</p>
-      </div>
-    </div>
-
-    <script>
-      window._RING_CATS = new Set(['full-finger-flame','full-finger-med','full-finger-small','other-rings']);
-      function closeSizeGuide(e) {
-        if (e.target === document.getElementById('size-modal-overlay')) {
-          document.getElementById('size-modal-overlay').classList.remove('open');
-        }
-      }
     </script>
 </body>
 

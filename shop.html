@@ -189,7 +189,7 @@
             <p class="font-label mb-3" style="font-size:9px;color:var(--mauve);">Browse All</p>
             <h1 class="heading-serif text-3xl md:text-5xl lg:text-7xl mb-4 md:mb-6">Shop</h1>
             <p class="text-base md:text-xl lg:text-2xl text-gray-300 max-w-3xl mx-auto">
-                Every piece painted by hand. Every piece made once. Once it's gone, it's gone.
+                A curated collection of wearable art, jewelry, and objects of character.
             </p>
         </div>
     </section>
@@ -316,6 +316,20 @@
     <script>
         // ─── Full finger ring categories (grouped together) ────────────────────
         const FULL_FINGER_CATS = new Set(['full-finger-flame', 'full-finger-med', 'full-finger-small']);
+        const CLOTHING_CATS = new Set(['clothing', 'apparel']);
+
+        function normalizeCategory(cat) {
+            if (cat === 'apparel') return 'clothing';
+            return cat || '';
+        }
+
+        function matchesCategory(productCategory, filter) {
+            const cat = normalizeCategory(productCategory);
+            if (filter === 'all') return true;
+            if (filter === 'full-finger-rings') return FULL_FINGER_CATS.has(cat);
+            if (filter === 'clothing') return CLOTHING_CATS.has(cat);
+            return cat === filter;
+        }
 
         // Commission-only products — no cart, custom CTA
         const COMMISSION_IDS = new Set([
@@ -380,15 +394,7 @@ const grid = document.getElementById('product-grid');
             // Get all products from the clustered product array
             const allProducts = (typeof PRODUCTS !== 'undefined' ? PRODUCTS : []);
 
-            let filtered;
-            if (filter === 'all') {
-                filtered = allProducts;
-            } else if (filter === 'full-finger-rings') {
-                // Merge flame + med + small into one view
-                filtered = allProducts.filter(p => FULL_FINGER_CATS.has(p.category));
-            } else {
-                filtered = allProducts.filter(p => p.category === filter);
-            }
+            let filtered = allProducts.filter(p => matchesCategory(p.category, filter));
 
             filtered = filtered.filter(p => !shouldHideProduct(p));
 
@@ -477,7 +483,7 @@ const grid = document.getElementById('product-grid');
                         name:        p.name || 'Mair Piece',
                         price:       String(p.price || ''),
                         image:       p.image || '',
-                        category:    p.category || 'other',
+                        category:    normalizeCategory(p.category) || 'other',
                         description: p.description || '',
                         shoppable:   p.shoppable !== false,
                         soldOut:     !!p.soldOut,

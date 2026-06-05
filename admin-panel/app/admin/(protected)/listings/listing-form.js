@@ -14,7 +14,7 @@ const CATEGORIES = [
   'leather-bands',
   'lighter-case',
   'clay',
-  'apparel',
+  'clothing',
   'other',
 ];
 
@@ -26,7 +26,9 @@ export default function ListingForm({ initial }) {
   const [id] = useState(initial?.id || null);
   const [name, setName] = useState(initial?.name || '');
   const [price, setPrice] = useState(initial?.price || '');
-  const [category, setCategory] = useState(initial?.category || 'other');
+  const [category, setCategory] = useState(
+    initial?.category === 'apparel' ? 'clothing' : (initial?.category || 'other')
+  );
   const [description, setDescription] = useState(initial?.description || '');
   const [shoppable, setShoppable] = useState(initial?.shoppable !== false);
   const [soldOut, setSoldOut] = useState(!!initial?.soldOut);

@@ -296,7 +296,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
     <button class="chip" onclick="filterByCategory('leather-bands',this)">Leather Bands</button>
     <button class="chip" onclick="filterByCategory('lighter-case',this)">Lighter Cases</button>
     <button class="chip" onclick="filterByCategory('clay',this)">Clay</button>
-    <button class="chip" onclick="filterByCategory('apparel',this)">Apparel</button>
+    <button class="chip" onclick="filterByCategory('clothing',this)">Clothing</button>
     <button class="chip" onclick="filterByCategory('other',this)">Other</button>
   </div>
   <div id="prod-body"></div>
@@ -377,7 +377,7 @@ td{padding:13px 20px;font-size:13px;vertical-align:middle;}
         </optgroup>
         <optgroup label="Wearables">
           <option value="clay">Clay Pieces</option>
-          <option value="apparel">Apparel</option>
+          <option value="clothing">Clothing</option>
         </optgroup>
         <option value="other">Other</option>
       </select>
@@ -490,7 +490,7 @@ function renderProds(){
   if(listingTab==='admin') data=adminProds;
   else if(listingTab==='catalog') data=visibleStaticProds;
   else data=[...adminProds,...visibleStaticProds];
-  if(categoryFilter&&categoryFilter!=='all') data=data.filter(p=>p.category===categoryFilter);
+  if(categoryFilter&&categoryFilter!=='all') data=data.filter(p=>matchesCategory(p.category,categoryFilter));
   if(!data.length){body.innerHTML=`<div class="empty"><p>No listings found.</p></div>`;return;}
   body.innerHTML=`<div class="pg">${data.map(p=>{
     const isAdmin=p._src==='admin';
@@ -513,6 +513,14 @@ function renderProds(){
   }).join('')}</div>`;
 }
 
+const CLOTHING_CATS=new Set(['clothing','apparel']);
+function normalizeCategory(cat){return cat==='apparel'?'clothing':(cat||'');}
+function matchesCategory(productCategory,filter){
+  const cat=normalizeCategory(productCategory);
+  if(filter==='all')return true;
+  if(filter==='clothing')return CLOTHING_CATS.has(cat);
+  return cat===filter;
+}
 let categoryFilter='all';
 function filterByCategory(c,btn){
   categoryFilter=c;
@@ -557,7 +565,7 @@ function editProd(id, isStatic){
   document.getElementById('pm-title').textContent= isStatic ? 'Edit Static Listing' : 'Edit Listing';
   document.getElementById('pm-name').value=p.title||p.name||'';
   document.getElementById('pm-price').value=p.price||'';
-  document.getElementById('pm-cat').value=p.category||'other';
+  document.getElementById('pm-cat').value=normalizeCategory(p.category)||'other';
   document.getElementById('pm-desc').value=p.description||'';
   document.getElementById('pm-shop').checked=p.shoppable!==false;
   document.getElementById('pm-sold').checked=!!p.soldOut;
@@ -649,7 +657,7 @@ async function saveProd(){
   try{
     const data={
       name, price:Number(price),
-      category:document.getElementById('pm-cat').value,
+      category:normalizeCategory(document.getElementById('pm-cat').value),
       description:document.getElementById('pm-desc').value.trim(),
       images:modalImages,
       image:modalImages[0]||'',  // first image = cover for backward compat
