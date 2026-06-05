@@ -373,7 +373,13 @@
                             price: String(d.price ?? currentProduct?.price ?? ''),
                             image: d.image || currentProduct?.image || '',
                             images: d.images || currentProduct?.images || [],
-                            category: d.category || currentProduct?.category || '',
+                            category: (function () {
+                                const raw = String(d.category || currentProduct?.category || '').trim();
+                                if (raw === 'apparel') return 'clothing';
+                                if (raw) return raw;
+                                if (String(doc.id).startsWith('clothing-')) return 'clothing';
+                                return raw;
+                            })(),
                             description: d.description || currentProduct?.description || '',
                             shoppable: d.shoppable !== false,
                             soldOut: !!d.soldOut

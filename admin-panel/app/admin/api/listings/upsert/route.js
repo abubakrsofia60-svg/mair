@@ -51,7 +51,14 @@ export async function POST(req) {
     const payload = {
       name: String(name),
       price: Number(price),
-      category: category ? (String(category) === 'apparel' ? 'clothing' : String(category)) : 'other',
+      category: (() => {
+        const raw = category ? String(category).trim() : '';
+        if (raw === 'apparel') return 'clothing';
+        if (raw) return raw;
+        const docId = id ? String(id) : '';
+        if (docId.startsWith('clothing-')) return 'clothing';
+        return 'other';
+      })(),
       description: description ? String(description) : '',
       images: newUrls,
       image: newUrls[0] || '',

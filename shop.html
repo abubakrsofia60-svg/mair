@@ -318,13 +318,17 @@
         const FULL_FINGER_CATS = new Set(['full-finger-flame', 'full-finger-med', 'full-finger-small']);
         const CLOTHING_CATS = new Set(['clothing', 'apparel']);
 
-        function normalizeCategory(cat) {
-            if (cat === 'apparel') return 'clothing';
-            return cat || '';
+        function resolveProductCategory(product) {
+            const raw = String(product?.category || '').trim();
+            if (raw === 'apparel') return 'clothing';
+            if (raw) return raw;
+            const id = String(product?.id || '');
+            if (id.startsWith('clothing-')) return 'clothing';
+            return 'other';
         }
 
-        function matchesCategory(productCategory, filter) {
-            const cat = normalizeCategory(productCategory);
+        function matchesCategory(product, filter) {
+            const cat = resolveProductCategory(product);
             if (filter === 'all') return true;
             if (filter === 'full-finger-rings') return FULL_FINGER_CATS.has(cat);
             if (filter === 'clothing') return CLOTHING_CATS.has(cat);
@@ -352,7 +356,7 @@
             const price = product.price ? `₹${Number(product.price).toLocaleString('en-IN')}` : 'Price list available';
             const name = product.title || 'Mair Piece';
             const id = product.id;
-            const cat = product.category || '';
+            const cat = resolveProductCategory(product);
             const encodedId = encodeURIComponent(id);
             const isSoldOut = !!product.soldOut;
 
@@ -394,7 +398,7 @@ const grid = document.getElementById('product-grid');
             // Get all products from the clustered product array
             const allProducts = (typeof PRODUCTS !== 'undefined' ? PRODUCTS : []);
 
-            let filtered = allProducts.filter(p => matchesCategory(p.category, filter));
+            let filtered = allProducts.filter(p => matchesCategory(p, filter));
 
             filtered = filtered.filter(p => !shouldHideProduct(p));
 
@@ -483,7 +487,7 @@ const grid = document.getElementById('product-grid');
                         name:        p.name || 'Mair Piece',
                         price:       String(p.price || ''),
                         image:       p.image || '',
-                        category:    normalizeCategory(p.category) || 'other',
+                        category:    resolveProductCategory({ id: d.id, category: p.category }),
                         description: p.description || '',
                         shoppable:   p.shoppable !== false,
                         soldOut:     !!p.soldOut,

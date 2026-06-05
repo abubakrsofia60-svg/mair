@@ -473,9 +473,28 @@ async function loadAdminProds(){
   try{
     const snap=await db.collection('adminProducts').orderBy('createdAt','desc').get();
     adminProds=snap.docs.map(d=>({id:d.id,...d.data(),_src:'admin'}));
+    await repairClothingCategories();
     renderProds();
     document.getElementById('s-prod').textContent=(adminProds.length+staticProds.length);
   }catch(e){console.error(e);}
+}
+async function repairClothingCategories(){
+  const broken=adminProds.filter(p=>p.id.startsWith('clothing-')&&!String(p.category||'').trim());
+  if(!broken.length)return;
+  try{
+    const batch=db.batch();
+    broken.forEach(p=>{
+      batch.update(db.collection('adminProducts').doc(p.id),{
+        category:'clothing',
+        updatedAt:firebase.firestore.FieldValue.serverTimestamp()
+      });
+      p.category='clothing';
+    });
+    await batch.commit();
+    toast(`Fixed ${broken.length} clothing categor${broken.length===1?'y':'ies'} in Firestore`,'ok');
+  }catch(e){
+    console.warn('Could not repair clothing categories:',e);
+  }
 }
 
 function renderProds(){
@@ -490,7 +509,7 @@ function renderProds(){
   if(listingTab==='admin') data=adminProds;
   else if(listingTab==='catalog') data=visibleStaticProds;
   else data=[...adminProds,...visibleStaticProds];
-  if(categoryFilter&&categoryFilter!=='all') data=data.filter(p=>matchesCategory(p.category,categoryFilter));
+  if(categoryFilter&&categoryFilter!=='all') data=data.filter(p=>matchesCategory(p,categoryFilter));
   if(!data.length){body.innerHTML=`<div class="empty"><p>No listings found.</p></div>`;return;}
   body.innerHTML=`<div class="pg">${data.map(p=>{
     const isAdmin=p._src==='admin';
@@ -502,7 +521,7 @@ function renderProds(){
       <div class="pc-bd">
         <div class="pc-src ${isAdmin?'admin-src':''}">${isAdmin?'Admin Created':'Static Catalog'}</div>
         <div class="pc-name">${esc(name)}${(isAdmin&&!p.shoppable)?'<span class="hidden-tag">hidden</span>':''}${p.soldOut?'<span class="hidden-tag">sold out</span>':''}${p._deletedStatic?'<span class="hidden-tag">deleted</span>':''}</div>
-        <div class="pc-cat">${esc(p.category||'—')}</div>
+        <div class="pc-cat">${esc(resolveProductCategory(p)||'—')}</div>
         <div class="pc-price">${price}</div>
         <div class="pc-ac">
           <button class="btn-edit" onclick="editProd('${p.id}',${!isAdmin})">Edit</button>
@@ -514,9 +533,17 @@ function renderProds(){
 }
 
 const CLOTHING_CATS=new Set(['clothing','apparel']);
-function normalizeCategory(cat){return cat==='apparel'?'clothing':(cat||'');}
-function matchesCategory(productCategory,filter){
-  const cat=normalizeCategory(productCategory);
+function resolveProductCategory(product){
+  const raw=String(product?.category||'').trim();
+  if(raw==='apparel')return 'clothing';
+  if(raw)return raw;
+  const id=String(product?.id||'');
+  if(id.startsWith('clothing-'))return 'clothing';
+  return 'other';
+}
+function normalizeCategory(cat){return resolveProductCategory({category:cat});}
+function matchesCategory(product,filter){
+  const cat=resolveProductCategory(product);
   if(filter==='all')return true;
   if(filter==='clothing')return CLOTHING_CATS.has(cat);
   return cat===filter;
@@ -565,7 +592,7 @@ function editProd(id, isStatic){
   document.getElementById('pm-title').textContent= isStatic ? 'Edit Static Listing' : 'Edit Listing';
   document.getElementById('pm-name').value=p.title||p.name||'';
   document.getElementById('pm-price').value=p.price||'';
-  document.getElementById('pm-cat').value=normalizeCategory(p.category)||'other';
+  document.getElementById('pm-cat').value=resolveProductCategory(p);
   document.getElementById('pm-desc').value=p.description||'';
   document.getElementById('pm-shop').checked=p.shoppable!==false;
   document.getElementById('pm-sold').checked=!!p.soldOut;
@@ -697,7 +724,7 @@ async function delProd(id){
   try{
     await db.collection('adminProducts').doc(id).set({
       name:s.title||s.name||'',
-      category:s.category||'other',
+      category:resolveProductCategory(s),
       price:Number(s.price||0),
       image:s.image||s.cover||'',
       images:(s.gallery&&s.gallery.length)?s.gallery:[s.image||s.cover].filter(Boolean),
