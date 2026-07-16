@@ -644,7 +644,7 @@ function addImgFromUrl(){
 }
 document.getElementById('img-url-inp').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();addImgFromUrl();}});
 
-// Upload files via Cloudinary (Next.js admin-panel API)
+// Upload files directly to Cloudinary (signed via /api/cloudinary-sign)
 async function uploadImgFiles(files){
   if(!files||!files.length)return;
   const prog=document.getElementById('upload-prog');
@@ -652,12 +652,28 @@ async function uploadImgFiles(files){
   let done=0;
   for(const file of files){
     try{
+      const signRes=await fetch('/api/cloudinary-sign',{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({folder:'listings'}),
+      });
+      const sign=await signRes.json().catch(()=> ({}));
+      if(!signRes.ok) throw new Error(sign?.error||'Could not get upload signature');
+
       const fd=new FormData();
       fd.set('file',file);
-      const res=await fetch('/admin/api/cloudinary/upload',{method:'POST',body:fd,credentials:'include'});
+      fd.set('api_key',sign.apiKey);
+      fd.set('timestamp',String(sign.timestamp));
+      fd.set('signature',sign.signature);
+      fd.set('folder',sign.folder||'listings');
+
+      const res=await fetch(`https://api.cloudinary.com/v1_1/${sign.cloudName}/image/upload`,{
+        method:'POST',
+        body:fd,
+      });
       const payload=await res.json().catch(()=> ({}));
-      if(!res.ok) throw new Error(payload?.error||'Upload failed');
-      modalImages.push(payload.url);
+      if(!res.ok) throw new Error(payload?.error?.message||payload?.error||'Upload failed');
+      modalImages.push(payload.secure_url||payload.url);
       done++;
       prog.textContent=`Uploading ${done} / ${files.length}…`;
       renderImgMgr();
