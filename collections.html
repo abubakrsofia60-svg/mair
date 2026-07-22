@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="/favicon.ico">
     <link rel="shortcut icon" href="/favicon.ico">
-<title>Collections | Mair Store — Handcrafted Rings, Jewellery & Clothing</title>
-<meta name="description" content="Explore Mair Store collections — handcrafted rings, jewellery and clothing. Limited drops, no mass production.">
+<title>FIFA'26 Collection | Mair Store</title>
+<meta name="description" content="FIFA'26 drop — hand-painted lighter cases featuring Lamine Yamal, Haaland, Messi, and The GOAT #10. Limited pieces, no restocks.">
 <link rel="canonical" href="https://www.mairstore.com/collections">
 <meta property="og:url" content="https://www.mairstore.com/collections">
 <meta property="og:image" content="https://raw.githubusercontent.com/abubakrsofia60-svg/mair/main/assets/logo.png">
@@ -59,15 +59,7 @@
   .hero-title{font-family:'Cinzel',serif;font-size:clamp(2.8rem,9vw,8rem);font-weight:600;letter-spacing:.1em;line-height:1;color:var(--cream);margin-bottom:28px;animation:fadeUp .8s .1s ease both;}
   .hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(1rem,2.5vw,1.4rem);letter-spacing:.1em;color:var(--blush);margin-bottom:16px;animation:fadeUp .8s .2s ease both;}
   .hero-early{font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.4em;text-transform:uppercase;color:var(--mauve);animation:fadeUp .8s .3s ease both;}
-
-  /* COUNTDOWN */
-  .countdown-section{padding:60px 24px;text-align:center;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
-  .countdown-label{font-family:'Cinzel',serif;font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:var(--mauve);margin-bottom:32px;}
-  .countdown{display:flex;align-items:flex-start;justify-content:center;gap:clamp(16px,4vw,48px);}
-  .countdown-unit{display:flex;flex-direction:column;align-items:center;gap:8px;}
-  .countdown-num{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,8vw,6rem);font-weight:300;line-height:1;color:var(--cream);min-width:2ch;text-align:center;}
-  .countdown-sep{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,8vw,6rem);font-weight:300;color:var(--mauve);opacity:.4;align-self:flex-start;line-height:1;}
-  .countdown-lbl{font-family:'Cinzel',serif;font-size:7px;letter-spacing:.3em;text-transform:uppercase;color:var(--mauve);}
+  .hero{min-height:72svh;}
 
   /* EMAIL CAPTURE */
   .drop-section{padding:100px 24px;text-align:center;}
@@ -95,6 +87,26 @@
   .phil-quote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.4rem,3.5vw,2.4rem);font-weight:300;line-height:1.6;color:var(--cream);max-width:640px;margin:0 auto;letter-spacing:.03em;}
   .phil-quote em{font-style:italic;color:var(--blush);}
   .phil-rule{font-family:'Cinzel',serif;font-size:9px;letter-spacing:.5em;text-transform:uppercase;color:var(--mauve);margin-top:36px;}
+
+  /* CURRENT DROP */
+  .drop-live{padding:100px 24px;border-top:1px solid var(--border);}
+  .drop-live-header{text-align:center;margin-bottom:56px;}
+  .drop-live-eyebrow{font-family:'Cinzel',serif;font-size:9px;letter-spacing:.4em;text-transform:uppercase;color:var(--mauve);margin-bottom:16px;}
+  .drop-live-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,6vw,4rem);font-weight:300;color:var(--cream);letter-spacing:.04em;}
+  .drop-live-sub{font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.12em;color:var(--blush);margin-top:16px;font-weight:300;}
+  .drop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;max-width:1100px;margin:0 auto;}
+  @media(max-width:900px){.drop-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:480px){.drop-grid{grid-template-columns:1fr;}}
+  .drop-card{display:block;text-decoration:none;color:inherit;background:var(--graphite);position:relative;overflow:hidden;}
+  .drop-card-img{aspect-ratio:3/4;overflow:hidden;background:var(--charcoal);}
+  .drop-card-img img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .7s ease;display:block;}
+  .drop-card:hover .drop-card-img img{transform:scale(1.04);}
+  .drop-card-meta{padding:18px 16px 22px;}
+  .drop-card-cat{font-family:'Cinzel',serif;font-size:7px;letter-spacing:.3em;text-transform:uppercase;color:var(--mauve);margin-bottom:8px;}
+  .drop-card-title{font-family:'Cormorant Garamond',serif;font-size:1.15rem;font-weight:300;color:var(--cream);line-height:1.25;}
+  .drop-card-price{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--dusty-rose);margin-top:8px;}
+  .drop-card-cta{margin-top:14px;font-family:'Cinzel',serif;font-size:8px;letter-spacing:.28em;text-transform:uppercase;color:var(--cream);opacity:.55;transition:opacity .2s;}
+  .drop-card:hover .drop-card-cta{opacity:1;}
 
   /* ARCHIVE */
   .archive{padding:100px 24px;border-top:1px solid var(--border);}
@@ -162,30 +174,71 @@
 
 <!-- HERO -->
 <section class="hero">
-  <p class="hero-eyebrow">mair. — limited drops only</p>
-  <h1 class="hero-title">NEXT DROP<br>LOADING</h1>
-  <p class="hero-sub">No mass production. No restocks.</p>
-  <p class="hero-early">You're early.</p>
+  <p class="hero-eyebrow">mair. — new drop live</p>
+  <h1 class="hero-title">FIFA'26</h1>
+  <p class="hero-sub">Hand-painted lighter cases. Four pieces. No restocks.</p>
+  <p class="hero-early"><a href="#fifa26" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(155,123,123,.5);padding-bottom:2px;">Shop the drop ↓</a></p>
 </section>
 
-<!-- COUNTDOWN -->
-<section class="countdown-section">
-  <p class="countdown-label">Next drop in</p>
-  <div class="countdown">
-    <div class="countdown-unit"><span class="countdown-num" id="cd-d">30</span><span class="countdown-lbl">Days</span></div>
-    <span class="countdown-sep">:</span>
-    <div class="countdown-unit"><span class="countdown-num" id="cd-h">00</span><span class="countdown-lbl">Hours</span></div>
-    <span class="countdown-sep">:</span>
-    <div class="countdown-unit"><span class="countdown-num" id="cd-m">00</span><span class="countdown-lbl">Mins</span></div>
-    <span class="countdown-sep">:</span>
-    <div class="countdown-unit"><span class="countdown-num" id="cd-s">00</span><span class="countdown-lbl">Secs</span></div>
+<!-- FIFA'26 DROP -->
+<section class="drop-live" id="fifa26">
+  <div class="drop-live-header">
+    <p class="drop-live-eyebrow">Current drop</p>
+    <h2 class="drop-live-title">FIFA'26</h2>
+    <p class="drop-live-sub">Lamine · Haaland · Messi · The GOAT #10</p>
+  </div>
+  <div class="drop-grid">
+    <a class="drop-card" href="product.html?id=aqEGy7ngytX49mX5kH8K">
+      <div class="drop-card-img">
+        <img src="https://res.cloudinary.com/dmttk1syj/image/upload/v1784212268/listings/kazejyxz20kzliwnk3bj.jpg" alt="LAMINE YAMAL SPAIN FIFA'26" loading="lazy">
+      </div>
+      <div class="drop-card-meta">
+        <p class="drop-card-cat">Lighter Case</p>
+        <h3 class="drop-card-title">LAMINE YAMAL SPAIN FIFA'26</h3>
+        <p class="drop-card-price">₹2,626</p>
+        <p class="drop-card-cta">View piece →</p>
+      </div>
+    </a>
+    <a class="drop-card" href="product.html?id=G3e7858BK0uRHWrV1bNT">
+      <div class="drop-card-img">
+        <img src="https://res.cloudinary.com/dmttk1syj/image/upload/v1784212164/listings/na7ge9xq3counv3ncqpr.jpg" alt="HAALAND Norway FIFA'26" loading="lazy">
+      </div>
+      <div class="drop-card-meta">
+        <p class="drop-card-cat">Lighter Case</p>
+        <h3 class="drop-card-title">HAALAND Norway FIFA'26</h3>
+        <p class="drop-card-price">₹2,626</p>
+        <p class="drop-card-cta">View piece →</p>
+      </div>
+    </a>
+    <a class="drop-card" href="product.html?id=qdBHpJ7MnqQ3Lgvuw2ae">
+      <div class="drop-card-img">
+        <img src="https://res.cloudinary.com/dmttk1syj/image/upload/v1784212095/listings/ohvtqm7uuejf1c7vocni.jpg" alt="MESSI FIFA'26" loading="lazy">
+      </div>
+      <div class="drop-card-meta">
+        <p class="drop-card-cat">Lighter Case</p>
+        <h3 class="drop-card-title">MESSI FIFA'26</h3>
+        <p class="drop-card-price">₹2,626</p>
+        <p class="drop-card-cta">View piece →</p>
+      </div>
+    </a>
+    <a class="drop-card" href="product.html?id=MbLUo8WMXXj5mwLW5HJ0">
+      <div class="drop-card-img">
+        <img src="https://res.cloudinary.com/dmttk1syj/image/upload/v1784212020/listings/o3fxi6ggthdwncgj5j66.jpg" alt="The GOAT #10 FIFA'26" loading="lazy">
+      </div>
+      <div class="drop-card-meta">
+        <p class="drop-card-cat">Lighter Case</p>
+        <h3 class="drop-card-title">The GOAT #10 — FIFA'26</h3>
+        <p class="drop-card-price">₹2,626</p>
+        <p class="drop-card-cta">View piece →</p>
+      </div>
+    </a>
   </div>
 </section>
 
 <!-- EMAIL CAPTURE -->
 <section class="drop-section">
-  <p class="drop-label">Early access</p>
-  <p class="drop-title">Get early access before the drop</p>
+  <p class="drop-label">Stay early</p>
+  <p class="drop-title">Get notified before the next drop</p>
   <form class="email-form" id="drop-form" onsubmit="joinDropList(event)">
     <input class="email-inp" type="email" id="drop-email" placeholder="your@email.com" required autocomplete="email"/>
     <button class="email-btn" type="submit" id="drop-btn">Join the Drop List</button>
@@ -274,22 +327,6 @@
 </footer>
 
 <script>
-// COUNTDOWN — target 30 days from first visit (stored in sessionStorage)
-(function(){
-  let target=sessionStorage.getItem('mairDropTarget');
-  if(!target){target=Date.now()+30*24*60*60*1000;sessionStorage.setItem('mairDropTarget',target);}
-  target=Number(target);
-  const d=document.getElementById('cd-d'),h=document.getElementById('cd-h'),m=document.getElementById('cd-m'),s=document.getElementById('cd-s');
-  function pad(n){return String(Math.max(0,n)).padStart(2,'0');}
-  function tick(){
-    const diff=Math.max(0,target-Date.now());
-    const days=Math.floor(diff/86400000),hrs=Math.floor((diff%86400000)/3600000),mins=Math.floor((diff%3600000)/60000),secs=Math.floor((diff%60000)/1000);
-    d.textContent=pad(days);h.textContent=pad(hrs);m.textContent=pad(mins);s.textContent=pad(secs);
-    if(diff>0)setTimeout(tick,1000);
-  }
-  tick();
-})();
-
 // EMAIL CAPTURE
 async function joinDropList(e){
   e.preventDefault();
