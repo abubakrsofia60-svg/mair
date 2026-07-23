@@ -1,0 +1,6 @@
+# Keep product photos off Vercel CDN — serve from Cloudinary instead.
+# These folders were the main source of Edge Request spikes.
+mair website final/**
+Mair Website ABUBAKAR/**
+Mair Website ABUBAKAR copy/**
+WhatsApp Image*

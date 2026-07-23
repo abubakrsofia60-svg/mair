@@ -17,11 +17,14 @@ require('dotenv').config({ path: require('path').resolve(__dirname, '../.env.loc
 /* eslint-disable no-console */
 
 const path = require('path');
+const fs = require('fs');
 
 const {
   normalizePrivateKey,
   logPrivateKeyPrefix,
 } = require('../lib/normalizePrivateKey');
+
+const REPO_ROOT = path.resolve(__dirname, '..');
 
 function isCloudinaryUrl(url) {
   return typeof url === 'string' && url.includes('res.cloudinary.com');
@@ -43,11 +46,41 @@ function inferFilenameFromUrl(url) {
   try {
     const u = new URL(url);
     const base = u.pathname.split('/').filter(Boolean).pop() || 'image';
-    // strip query-ish suffixes if any slipped in
     return base.split('?')[0].split('#')[0] || 'image';
   } catch {
-    return 'image';
+    const base = String(url || '')
+      .split('/')
+      .filter(Boolean)
+      .pop();
+    try {
+      return decodeURIComponent(base || 'image').split('?')[0] || 'image';
+    } catch {
+      return base || 'image';
+    }
   }
+}
+
+function resolveLocalFile(rawUrl) {
+  if (typeof rawUrl !== 'string') return null;
+  const trimmed = rawUrl.trim();
+  if (!trimmed || /^https?:\/\//i.test(trimmed)) return null;
+
+  const relative = trimmed.replace(/^\/+/, '').replace(/\\/g, '/');
+  const candidates = [];
+
+  try {
+    candidates.push(decodeURIComponent(relative));
+  } catch {
+    /* ignore */
+  }
+  candidates.push(relative);
+
+  for (const candidate of [...new Set(candidates)]) {
+    const abs = path.resolve(REPO_ROOT, candidate);
+    if (!abs.startsWith(REPO_ROOT)) continue;
+    if (fs.existsSync(abs) && fs.statSync(abs).isFile()) return abs;
+  }
+  return null;
 }
 
 function getStorageBuckets() {
@@ -66,9 +99,6 @@ function toDownloadUrls(rawUrl) {
   if (trimmed.startsWith('https://')) return [trimmed];
 
   // Legacy Firestore docs may store Firebase Storage object paths instead of full URLs.
-  // Try both:
-  // 1) keep existing URL-encoded chars and replace "/" => "%2F"
-  // 2) decode once and then encode fully (handles mixed encodings robustly)
   const relativePath = trimmed.replace(/^\/+/, '').replace(/\\/g, '/');
   const encodedAsIs = relativePath.split('/').join('%2F');
 
@@ -92,12 +122,17 @@ function toDownloadUrls(rawUrl) {
   return urls;
 }
 
-async function downloadToBuffer(urlOrUrls) {
+async function loadImageBuffer(url) {
+  const localPath = resolveLocalFile(url);
+  if (localPath) {
+    return fs.readFileSync(localPath);
+  }
+
   if (typeof fetch !== 'function') {
     throw new Error('Global fetch() is not available. Use Node 18+.');
   }
 
-  const candidates = Array.isArray(urlOrUrls) ? urlOrUrls : [urlOrUrls];
+  const candidates = toDownloadUrls(url);
   let lastError = null;
 
   for (const candidate of candidates) {
@@ -109,7 +144,7 @@ async function downloadToBuffer(urlOrUrls) {
     lastError = `Download failed (${res.status}) ${candidate}`;
   }
 
-  throw new Error(lastError || `Download failed for ${candidates.join(', ')}`);
+  throw new Error(lastError || `Could not load image: ${url}`);
 }
 
 async function main() {
@@ -228,8 +263,7 @@ async function main() {
           continue;
         }
 
-        const downloadUrls = toDownloadUrls(url);
-        const buffer = await downloadToBuffer(downloadUrls);
+        const buffer = await loadImageBuffer(url);
         const uploaded = await uploadImageBuffer({
           buffer,
           filename: inferFilenameFromUrl(url),
