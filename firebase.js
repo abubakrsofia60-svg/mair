@@ -96,7 +96,7 @@ const firebaseConfig = {
                     throw new Error('You must be signed in to save your phone number.');
                 }
                 const idToken = await user.getIdToken();
-                const res = await fetch('/api/save-user-profile', {
+                const res = await fetch('/api/user-profile', {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',

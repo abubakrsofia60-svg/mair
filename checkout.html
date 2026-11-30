@@ -566,10 +566,10 @@
                 applyDiscountBtn.disabled = true;
                 applyDiscountBtn.textContent = '…';
                 try {
-                    const res = await fetch('/api/apply-discount', {
+                    const res = await fetch('/api/discounts', {
                         method: 'POST',
                         headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ code: code, subtotal: subtotal }),
+                        body: JSON.stringify({ action: 'apply', code: code, subtotal: subtotal }),
                     });
                     const payload = await res.json().catch(function () { return {}; });
                     if (!res.ok || !payload.ok) {

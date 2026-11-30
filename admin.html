@@ -1027,7 +1027,7 @@ async function seedDiscountCodes(){
   const body=document.getElementById('discounts-body');
   if(body) body.innerHTML=ldr();
   try{
-    const res=await fetch('/api/seed-discount-codes',{method:'POST',credentials:'include'});
+    const res=await fetch('/api/discounts',{method:'POST',credentials:'include',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'seed'})});
     const payload=await res.json().catch(()=>({}));
     if(!res.ok) throw new Error(payload.error||'Could not seed codes.');
     const tests=payload.testCodes||(payload.unused||[]).slice(0,2);
@@ -1050,7 +1050,7 @@ async function loadDiscountCodes(){
   const body=document.getElementById('discounts-body');
   if(body) body.innerHTML=ldr();
   try{
-    const res=await fetch('/api/discount-codes',{credentials:'include'});
+    const res=await fetch('/api/discounts',{credentials:'include'});
     const payload=await res.json().catch(()=>({}));
     if(!res.ok) throw new Error(payload.error||'Could not load codes.');
     allDiscountCodes=Array.isArray(payload.codes)?payload.codes:[];
