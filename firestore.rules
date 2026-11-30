@@ -35,5 +35,9 @@ service cloud.firestore {
                             && request.resource.data.phone.size() >= 7;
       allow delete: if false;
     }
+    // Discount codes — admin SDK only (never client-readable)
+    match /discountCodes/{codeId} {
+      allow read, write: if false;
+    }
   }
 }

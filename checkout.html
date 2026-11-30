@@ -362,10 +362,28 @@
 
                     <div id="order-items" class="space-y-4 mb-5 max-h-72 overflow-y-auto pr-1"></div>
 
-                    <div class="border-t border-dim pt-4 space-y-2 text-sm text-muted">
+                    <div class="border-t border-dim pt-4 space-y-3 text-sm text-muted">
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest mb-1.5 text-metallic"
+                                for="discount-code">Discount Code</label>
+                            <div class="flex gap-2">
+                                <input id="discount-code" type="text" placeholder="MAIR25-XXXXXXXX"
+                                    class="flex-1 px-3 py-2.5 rounded text-sm min-h-[42px] bg-black border border-dim text-beige uppercase tracking-wider"
+                                    autocomplete="off" spellcheck="false">
+                                <button type="button" id="apply-discount-btn"
+                                    class="px-4 py-2.5 bg-white text-black text-xs uppercase tracking-widest font-bold hover:bg-gray-100 transition-colors shrink-0">
+                                    Apply
+                                </button>
+                            </div>
+                            <p id="discount-msg" class="text-xs mt-2 min-h-[16px]"></p>
+                        </div>
                         <div class="flex justify-between">
                             <span>Subtotal</span>
                             <span id="summary-subtotal" class="text-beige">₹0.00</span>
+                        </div>
+                        <div id="discount-row" class="hidden flex justify-between text-green-400">
+                            <span id="discount-label">Discount</span>
+                            <span id="summary-discount">−₹0.00</span>
                         </div>
                         <div class="flex justify-between">
                             <span>Shipping</span>
@@ -419,6 +437,14 @@
             const orderItemsEl = document.getElementById('order-items');
             const summarySubtotal = document.getElementById('summary-subtotal');
             const summaryTotal = document.getElementById('summary-total');
+            const discountRow = document.getElementById('discount-row');
+            const discountLabel = document.getElementById('discount-label');
+            const summaryDiscount = document.getElementById('summary-discount');
+            const discountMsg = document.getElementById('discount-msg');
+            const discountInput = document.getElementById('discount-code');
+            const applyDiscountBtn = document.getElementById('apply-discount-btn');
+
+            let appliedDiscount = null; // { code, percentOff, discountAmount, total, subtotal }
 
             // ── Redirect if cart is empty ────────────────────────────────
             if (!cart || !cart.items || cart.items.length === 0) {
@@ -508,10 +534,77 @@
                 </div>`;
                 }).join('');
 
-                const total = cart.getTotal();
-                summarySubtotal.textContent = formatINR(total);
-                summaryTotal.textContent = formatINR(total);
+                const subtotal = cart.getTotal();
+                summarySubtotal.textContent = formatINR(subtotal);
+                if (appliedDiscount && appliedDiscount.code) {
+                    discountRow.classList.remove('hidden');
+                    discountRow.classList.add('flex');
+                    discountLabel.textContent = 'Discount (' + appliedDiscount.percentOff + '% · ' + appliedDiscount.code + ')';
+                    summaryDiscount.textContent = '−' + formatINR(appliedDiscount.discountAmount);
+                    summaryTotal.textContent = formatINR(appliedDiscount.total);
+                } else {
+                    discountRow.classList.add('hidden');
+                    discountRow.classList.remove('flex');
+                    summaryTotal.textContent = formatINR(subtotal);
+                }
             }
+
+            function setDiscountMessage(msg, ok) {
+                discountMsg.textContent = msg || '';
+                discountMsg.className = 'text-xs mt-2 min-h-[16px] ' + (ok ? 'text-green-400' : 'text-red-400');
+            }
+
+            async function applyDiscountCode() {
+                const code = (discountInput.value || '').trim();
+                if (!code) {
+                    appliedDiscount = null;
+                    setDiscountMessage('Enter a discount code.', false);
+                    renderSummary();
+                    return;
+                }
+                const subtotal = cart.getTotal();
+                applyDiscountBtn.disabled = true;
+                applyDiscountBtn.textContent = '…';
+                try {
+                    const res = await fetch('/api/apply-discount', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ code: code, subtotal: subtotal }),
+                    });
+                    const payload = await res.json().catch(function () { return {}; });
+                    if (!res.ok || !payload.ok) {
+                        appliedDiscount = null;
+                        setDiscountMessage(payload.error || 'Invalid discount code.', false);
+                        renderSummary();
+                        return;
+                    }
+                    appliedDiscount = {
+                        code: payload.code,
+                        percentOff: payload.percentOff,
+                        discountAmount: payload.discountAmount,
+                        total: payload.total,
+                        subtotal: payload.subtotal,
+                    };
+                    discountInput.value = payload.code;
+                    setDiscountMessage(payload.percentOff + '% off applied. This code works once.', true);
+                    renderSummary();
+                } catch (err) {
+                    appliedDiscount = null;
+                    setDiscountMessage('Could not apply code. Try again.', false);
+                    renderSummary();
+                } finally {
+                    applyDiscountBtn.disabled = false;
+                    applyDiscountBtn.textContent = 'Apply';
+                }
+            }
+
+            applyDiscountBtn.addEventListener('click', applyDiscountCode);
+            discountInput.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    applyDiscountCode();
+                }
+            });
 
             // ── Form validation ──────────────────────────────────────────
             function validateForm() {
@@ -606,20 +699,29 @@
                     items: cart.items.map(function (item) {
                         return { id: item.id, name: item.name, quantity: item.quantity, price: item.price };
                     }),
-                    total: cart.getTotal(),
+                    subtotal: appliedDiscount ? appliedDiscount.subtotal : cart.getTotal(),
+                    discountCode: appliedDiscount ? appliedDiscount.code : null,
+                    discountAmount: appliedDiscount ? appliedDiscount.discountAmount : null,
+                    percentOff: appliedDiscount ? appliedDiscount.percentOff : null,
+                    total: appliedDiscount ? appliedDiscount.total : cart.getTotal(),
                 };
             }
 
             // ── Backend: create Razorpay order ──────────────────────────
             async function createRazorpayOrder(totalPaise) {
+                const body = {
+                    amount: totalPaise,
+                    currency: 'INR',
+                    receipt: 'mair_' + Date.now(),
+                };
+                if (appliedDiscount && appliedDiscount.code) {
+                    body.discountCode = appliedDiscount.code;
+                    body.subtotal = appliedDiscount.subtotal;
+                }
                 const res = await fetch('/api/create-order', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                        amount: totalPaise,
-                        currency: 'INR',
-                        receipt: 'mair_' + Date.now(),
-                    }),
+                    body: JSON.stringify(body),
                 });
 
                 const payload = await res.json().catch(function () { return {}; });
@@ -752,16 +854,22 @@
                     return;
                 }
 
-                const total = cart.getTotal();
-                if (total <= 0) {
+                const subtotal = cart.getTotal();
+                if (subtotal <= 0) {
                     showError('Order total must be greater than ₹0. If prices appear missing, go back and re-add items to cart.');
+                    return;
+                }
+
+                const payable = appliedDiscount ? Number(appliedDiscount.total) : subtotal;
+                if (payable <= 0) {
+                    showError('Payable total must be greater than ₹0.');
                     return;
                 }
 
                 const name = document.getElementById('full-name').value.trim();
                 const email = document.getElementById('email').value.trim();
                 const phone = document.getElementById('phone').value.trim();
-                const totalPaise = Math.round(total * 100); // convert ₹ to paise
+                const totalPaise = Math.round(payable * 100); // convert ₹ to paise
 
                 if (totalPaise < 100) {
                     showError('Minimum payment amount is ₹1.00.');
@@ -772,7 +880,7 @@
                 let createdOrderId = null;
 
                 try {
-                    // 1. Create server-side Razorpay order
+                    // 1. Create server-side Razorpay order (server re-validates discount)
                     const orderPayload = await createRazorpayOrder(totalPaise);
                     createdOrderId = orderPayload.order_id;
 
@@ -795,7 +903,9 @@
                             orderId: placedOrderId,
                             orderNumber: placedOrderNumber,
                             items: cart.items,
-                            total: cart.getTotal(),
+                            subtotal: subtotal,
+                            discountCode: appliedDiscount ? appliedDiscount.code : null,
+                            total: payable,
                         }));
                     } catch (e) { }
                     cart.clearCart();

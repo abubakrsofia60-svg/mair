@@ -1,6 +1,10 @@
 const crypto = require('crypto');
 const { admin, ensureAdminApp } = require('./_firebaseAdmin');
 const { getRazorpayKeySecret } = require('../lib/razorpayEnv');
+const {
+  normalizeDiscountCode,
+  computeDiscountedTotal,
+} = require('../lib/discountHelpers');
 
 async function getNextOrderNumber(db) {
   const counterRef = db.collection('metadata').doc('orderCounter');
@@ -52,6 +56,10 @@ module.exports = async (req, res) => {
       orderNotes,
       items,
       total,
+      subtotal,
+      discountCode,
+      discountAmount,
+      percentOff,
     } = body;
 
     if (!razorpayOrderId || !paymentId || !signature) {
@@ -88,6 +96,7 @@ module.exports = async (req, res) => {
       return res.status(400).json({ error: 'Missing order details.' });
     }
 
+    const normalizedCode = normalizeDiscountCode(discountCode);
     const orderNumber = await getNextOrderNumber(db);
     const payment = {
       razorpay_payment_id: paymentId,
@@ -95,22 +104,86 @@ module.exports = async (req, res) => {
       razorpay_signature: signature,
     };
 
-    const orderRef = await db.collection('orders').add({
-      userId: String(userId),
-      userEmail: userEmail || '',
-      customerName: customerName || '',
-      phone: phone || '',
-      shippingAddress: shippingAddress || {},
-      orderNotes: orderNotes || '',
-      items,
-      total: Number(total) || 0,
-      orderNumber,
-      status: 'pending',
-      trackingLink: '',
-      payment,
-      createdAt: admin.firestore.FieldValue.serverTimestamp(),
-      updatedAt: admin.firestore.FieldValue.serverTimestamp(),
-    });
+    const orderRef = db.collection('orders').doc();
+    let appliedDiscount = null;
+
+    try {
+      await db.runTransaction(async (tx) => {
+        if (normalizedCode) {
+          const codeRef = db.collection('discountCodes').doc(normalizedCode);
+          const snap = await tx.get(codeRef);
+          if (!snap.exists) {
+            throw Object.assign(new Error('Invalid discount code.'), { status: 400 });
+          }
+          const data = snap.data() || {};
+          if (data.used) {
+            throw Object.assign(new Error('This discount code has already been used.'), {
+              status: 409,
+            });
+          }
+
+          const pct = Number(data.percentOff) || Number(percentOff) || 25;
+          const sub = Number(subtotal);
+          const discounted =
+            Number.isFinite(sub) && sub > 0
+              ? computeDiscountedTotal(sub, pct)
+              : Number(total);
+          const finalDiscountAmount =
+            Number(discountAmount) ||
+            (Number.isFinite(sub) && discounted != null
+              ? Math.round((sub - discounted) * 100) / 100
+              : null);
+
+          appliedDiscount = {
+            code: normalizedCode,
+            percentOff: pct,
+            subtotal: Number.isFinite(sub) ? sub : null,
+            discountAmount: finalDiscountAmount,
+            total: discounted != null ? discounted : Number(total) || 0,
+          };
+
+          tx.update(codeRef, {
+            used: true,
+            usedAt: admin.firestore.FieldValue.serverTimestamp(),
+            usedBy: String(userId),
+            usedEmail: userEmail || '',
+            orderId: orderRef.id,
+            orderNumber,
+          });
+        }
+
+        const finalTotal = appliedDiscount
+          ? Number(appliedDiscount.total)
+          : Number(total) || 0;
+
+        tx.set(orderRef, {
+          userId: String(userId),
+          userEmail: userEmail || '',
+          customerName: customerName || '',
+          phone: phone || '',
+          shippingAddress: shippingAddress || {},
+          orderNotes: orderNotes || '',
+          items,
+          subtotal: appliedDiscount?.subtotal ?? (Number(subtotal) || null),
+          discountCode: appliedDiscount?.code || null,
+          discountPercent: appliedDiscount?.percentOff || null,
+          discountAmount: appliedDiscount?.discountAmount || null,
+          total: finalTotal,
+          orderNumber,
+          status: 'pending',
+          trackingLink: '',
+          payment,
+          createdAt: admin.firestore.FieldValue.serverTimestamp(),
+          updatedAt: admin.firestore.FieldValue.serverTimestamp(),
+        });
+      });
+    } catch (err) {
+      const status = Number(err?.status) || 500;
+      return res.status(status).json({
+        success: false,
+        error: err?.message || 'Failed to save order.',
+      });
+    }
 
     return res.status(200).json({
       success: true,

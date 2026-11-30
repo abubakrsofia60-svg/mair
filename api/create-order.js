@@ -1,5 +1,10 @@
 const Razorpay = require('razorpay');
+const { admin, ensureAdminApp } = require('./_firebaseAdmin');
 const { getRazorpayKeyId, getRazorpayKeySecret } = require('../lib/razorpayEnv');
+const {
+  normalizeDiscountCode,
+  computeDiscountedTotal,
+} = require('../lib/discountHelpers');
 
 function getRazorpayClient() {
   const keyId = getRazorpayKeyId();
@@ -24,8 +29,48 @@ module.exports = async (req, res) => {
   }
 
   try {
-    const { amount, currency = 'INR', receipt } = req.body || {};
-    const amountPaise = Number(amount);
+    const {
+      amount,
+      currency = 'INR',
+      receipt,
+      discountCode,
+      subtotal,
+    } = req.body || {};
+
+    let amountPaise = Number(amount);
+    let appliedCode = null;
+    let percentOff = null;
+
+    const normalizedCode = normalizeDiscountCode(discountCode);
+    if (normalizedCode) {
+      const sub = Number(subtotal);
+      if (!Number.isFinite(sub) || sub <= 0) {
+        return res.status(400).json({ error: 'Subtotal is required when using a discount code.' });
+      }
+
+      ensureAdminApp();
+      const snap = await admin
+        .firestore()
+        .collection('discountCodes')
+        .doc(normalizedCode)
+        .get();
+
+      if (!snap.exists) {
+        return res.status(400).json({ error: 'Invalid discount code.' });
+      }
+      const data = snap.data() || {};
+      if (data.used) {
+        return res.status(409).json({ error: 'This discount code has already been used.' });
+      }
+
+      percentOff = Number(data.percentOff) || 25;
+      const discounted = computeDiscountedTotal(sub, percentOff);
+      if (discounted == null) {
+        return res.status(400).json({ error: 'Could not apply discount code.' });
+      }
+      amountPaise = Math.round(discounted * 100);
+      appliedCode = normalizedCode;
+    }
 
     if (!Number.isFinite(amountPaise) || !Number.isInteger(amountPaise)) {
       return res.status(400).json({ error: 'Amount must be an integer in paise.' });
@@ -39,6 +84,9 @@ module.exports = async (req, res) => {
       amount: amountPaise,
       currency: String(currency || 'INR'),
       receipt: receipt ? String(receipt) : `rcpt_${Date.now()}`,
+      notes: appliedCode
+        ? { discountCode: appliedCode, percentOff: String(percentOff) }
+        : undefined,
     });
 
     return res.status(200).json({
@@ -46,6 +94,8 @@ module.exports = async (req, res) => {
       order_id: order.id,
       amount: order.amount,
       currency: order.currency,
+      discountCode: appliedCode,
+      percentOff,
     });
   } catch (err) {
     const status = Number(err?.statusCode || err?.status || 500);

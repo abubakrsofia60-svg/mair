@@ -1,2 +1,5 @@
 .env.local
 .env
+
+discount-codes-25off.txt
+lib/discountCodeList.js
