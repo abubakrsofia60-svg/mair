@@ -271,6 +271,10 @@
                     <label for="auth-email">Email</label>
                     <input type="email" id="auth-email" name="email" autocomplete="email" required>
                 </div>
+                <div class="auth-field" id="auth-phone-field" style="display:none;">
+                    <label for="auth-phone">Phone Number *</label>
+                    <input type="tel" id="auth-phone" name="phone" autocomplete="tel" placeholder="+91 98765 43210" inputmode="tel">
+                </div>
                 <div class="auth-field">
                     <label for="auth-password">Password</label>
                     <input type="password" id="auth-password" name="password" autocomplete="current-password" required>
@@ -296,17 +300,35 @@
 
     function setSubmitLoading(loading) {
         const btn = document.getElementById('auth-submit-btn');
+        const form = document.getElementById('auth-email-form');
         if (loading) {
             btn.disabled = true;
             btn.innerHTML = `<span class="auth-spinner"></span> Please wait…`;
         } else {
             btn.disabled = false;
-            btn.textContent = currentTab === 'signin' ? 'Sign In' : 'Create Account';
+            if (form && form.dataset.mode === 'complete-phone') {
+                btn.textContent = 'Save Phone Number';
+            } else {
+                btn.textContent = currentTab === 'signin' ? 'Sign In' : 'Create Account';
+            }
         }
+    }
+
+    function isValidPhone(phone) {
+        const digits = String(phone || '').replace(/\D/g, '');
+        return digits.length >= 7 && digits.length <= 15;
+    }
+
+    function resetCompletePhoneMode() {
+        const form = document.getElementById('auth-email-form');
+        if (form) form.dataset.mode = '';
+        const passwordField = document.getElementById('auth-password')?.closest('.auth-field');
+        if (passwordField) passwordField.style.display = '';
     }
 
     function switchTab(tab) {
         currentTab = tab;
+        resetCompletePhoneMode();
         document.querySelectorAll('.auth-tab').forEach(t => {
             t.classList.toggle('active', t.dataset.tab === tab);
         });
@@ -316,6 +338,13 @@
             tab === 'signin' ? 'current-password' : 'new-password';
         document.getElementById('auth-forgot-link').style.display =
             tab === 'signin' ? '' : 'none';
+        const phoneField = document.getElementById('auth-phone-field');
+        const phoneInput = document.getElementById('auth-phone');
+        if (phoneField) phoneField.style.display = tab === 'signup' ? '' : 'none';
+        if (phoneInput) {
+            phoneInput.required = tab === 'signup';
+            if (tab !== 'signup') phoneInput.value = '';
+        }
         clearError();
     }
 
@@ -328,6 +357,7 @@
     function closeModal() {
         backdrop.classList.remove('open');
         document.body.style.overflow = '';
+        resetCompletePhoneMode();
         clearError();
     }
 
@@ -341,10 +371,38 @@
     });
 
     // ── Auth Actions ──────────────────────────────────────────
+    function enterCompletePhoneMode(user) {
+        currentTab = 'signup';
+        document.querySelectorAll('.auth-tab').forEach(t => {
+            t.classList.toggle('active', t.dataset.tab === 'signup');
+        });
+        const phoneField = document.getElementById('auth-phone-field');
+        const phoneInput = document.getElementById('auth-phone');
+        if (phoneField) phoneField.style.display = '';
+        if (phoneInput) {
+            phoneInput.required = true;
+            phoneInput.focus();
+        }
+        document.getElementById('auth-email').value = (user && user.email) || '';
+        document.getElementById('auth-password').closest('.auth-field').style.display = 'none';
+        document.getElementById('auth-forgot-link').style.display = 'none';
+        document.getElementById('auth-submit-btn').textContent = 'Save Phone Number';
+        document.getElementById('auth-email-form').dataset.mode = 'complete-phone';
+        setError('Phone number is required to finish signing up.');
+    }
+
     document.getElementById('auth-google-btn').addEventListener('click', async () => {
         clearError();
         try {
-            await window.MairFirebase.signInWithGoogle();
+            const cred = await window.MairFirebase.signInWithGoogle();
+            const user = cred && cred.user;
+            if (user) {
+                const profile = await window.MairFirebase.getUserProfile(user.uid);
+                if (!profile || !isValidPhone(profile.phone)) {
+                    enterCompletePhoneMode(user);
+                    return;
+                }
+            }
             closeModal();
         } catch (err) {
             setError(friendlyError(err));
@@ -367,16 +425,48 @@
     document.getElementById('auth-email-form').addEventListener('submit', async e => {
         e.preventDefault();
         clearError();
+        const form = e.target;
         const email = document.getElementById('auth-email').value.trim();
         const password = document.getElementById('auth-password').value;
+        const phone = document.getElementById('auth-phone').value.trim();
+
+        // Google users completing phone only
+        if (form.dataset.mode === 'complete-phone') {
+            if (!isValidPhone(phone)) {
+                setError('Please enter a valid phone number.');
+                return;
+            }
+            setSubmitLoading(true);
+            try {
+                const user = window.MairFirebase.currentUser();
+                if (!user) { setError('Please sign in again.'); return; }
+                await window.MairFirebase.saveUserPhone(user.uid, phone, {
+                    email: user.email || email,
+                    displayName: user.displayName || '',
+                });
+                form.dataset.mode = '';
+                document.getElementById('auth-password').closest('.auth-field').style.display = '';
+                closeModal();
+            } catch (err) {
+                setError(friendlyError(err));
+            } finally {
+                setSubmitLoading(false);
+            }
+            return;
+        }
+
         if (!email || !password) { setError('Please fill in all fields.'); return; }
+        if (currentTab === 'signup' && !isValidPhone(phone)) {
+            setError('Please enter a valid phone number.');
+            return;
+        }
 
         setSubmitLoading(true);
         try {
             if (currentTab === 'signin') {
                 await window.MairFirebase.signInWithEmail(email, password);
             } else {
-                await window.MairFirebase.signUpWithEmail(email, password);
+                await window.MairFirebase.signUpWithEmail(email, password, phone);
             }
             closeModal();
         } catch (err) {

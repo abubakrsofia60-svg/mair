@@ -78,8 +78,59 @@ const firebaseConfig = {
                 return auth.signInWithEmailAndPassword(email, password);
             }
 
-            async function signUpWithEmail(email, password) {
-                return auth.createUserWithEmailAndPassword(email, password);
+            async function signUpWithEmail(email, password, phone) {
+                const cred = await auth.createUserWithEmailAndPassword(email, password);
+                if (phone && cred.user) {
+                    await saveUserPhone(cred.user.uid, phone, {
+                        email: cred.user.email || email,
+                        displayName: cred.user.displayName || '',
+                    });
+                }
+                return cred;
+            }
+
+            async function saveUserPhone(uid, phone, extra) {
+                if (!uid || !phone) return;
+                const user = auth.currentUser;
+                if (!user || user.uid !== uid) {
+                    throw new Error('You must be signed in to save your phone number.');
+                }
+                const idToken = await user.getIdToken();
+                const res = await fetch('/api/save-user-profile', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        Authorization: `Bearer ${idToken}`,
+                    },
+                    body: JSON.stringify({
+                        phone: String(phone).trim(),
+                        email: (extra && extra.email) || user.email || '',
+                        displayName: (extra && extra.displayName) || user.displayName || '',
+                    }),
+                });
+                const payload = await res.json().catch(() => ({}));
+                if (!res.ok) {
+                    throw new Error(payload.error || 'Failed to save phone number.');
+                }
+                return payload;
+            }
+
+            async function getUserProfile(uid) {
+                if (!uid) return null;
+                const user = auth.currentUser;
+                if (!user || user.uid !== uid) return null;
+                try {
+                    const idToken = await user.getIdToken();
+                    const res = await fetch('/api/user-profile', {
+                        headers: { Authorization: `Bearer ${idToken}` },
+                    });
+                    const payload = await res.json().catch(() => ({}));
+                    if (!res.ok) return null;
+                    return payload.profile || null;
+                } catch (err) {
+                    console.warn('[MairFirebase] getUserProfile failed:', err?.message || err);
+                    return null;
+                }
             }
 
             async function sendPasswordReset(email) {
@@ -97,6 +148,8 @@ const firebaseConfig = {
                 signInWithGoogle,
                 signInWithEmail,
                 signUpWithEmail,
+                saveUserPhone,
+                getUserProfile,
                 sendPasswordReset,
                 signOutUser,
                 /** Returns the currently signed-in user, or null */
